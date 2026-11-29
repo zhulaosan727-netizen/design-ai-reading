@@ -1577,5 +1577,27 @@
     "cover": "covers/most-ai-design-skills-do-nothing.svg",
     "accent": "#8C6A1A",
     "tint": "#ECE7DE"
+  },
+  {
+    "slug": "web-losing-its-personality",
+    "title_zh": "网页正在失去性格",
+    "title_en": "The web is losing its personality",
+    "author": "Ahmad Shadeed",
+    "author_role": "独立设计师（兼写代码），《Debugging CSS》作者；亦以 Defensive CSS、RTL Styling 101 等技术写作知名",
+    "source": "https://ishadeed.com/article/web-personality/",
+    "date": "2026-11-26",
+    "added": "2026-11-29",
+    "tags": [
+      "审美",
+      "个性",
+      "反模式",
+      "内容优先",
+      "品牌"
+    ],
+    "dek": "一镜模糊，谁的落地页都认不出来",
+    "category": "独特审美",
+    "cover": "covers/web-losing-its-personality.svg",
+    "accent": "#6A3E8A",
+    "tint": "#EAE5EF"
   }
 ]

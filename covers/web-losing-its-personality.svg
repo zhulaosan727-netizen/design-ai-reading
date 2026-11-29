@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#6A3E8A">
+  <!-- 读本 cover system v1 · No.73 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.73 · 独特审美</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">A UNIQUE FACE</text>
+
+  <!-- repeated one-shot landing pages: eyebrow, gradient-bar headline, two buttons, three equal cards -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".55" stroke-linecap="round" stroke-linejoin="round">
+    <!-- page 1 -->
+    <rect x="100" y="150" width="200" height="280" rx="3"/>
+    <rect x="160" y="172" width="80" height="14" rx="7"/>
+    <path d="M124 204 H276" stroke-width="7" stroke-opacity=".28"/>
+    <path d="M148 224 H252" stroke-width="2"/>
+    <rect x="132" y="248" width="62" height="20" rx="2"/>
+    <rect x="206" y="248" width="62" height="20" rx="2"/>
+    <rect x="118" y="288" width="50" height="70" rx="2"/>
+    <rect x="175" y="288" width="50" height="70" rx="2"/>
+    <rect x="232" y="288" width="50" height="70" rx="2"/>
+    <!-- page 2 -->
+    <rect x="330" y="150" width="200" height="280" rx="3"/>
+    <rect x="390" y="172" width="80" height="14" rx="7"/>
+    <path d="M354 204 H506" stroke-width="7" stroke-opacity=".28"/>
+    <path d="M378 224 H482" stroke-width="2"/>
+    <rect x="362" y="248" width="62" height="20" rx="2"/>
+    <rect x="436" y="248" width="62" height="20" rx="2"/>
+    <rect x="348" y="288" width="50" height="70" rx="2"/>
+    <rect x="405" y="288" width="50" height="70" rx="2"/>
+    <rect x="462" y="288" width="50" height="70" rx="2"/>
+    <!-- page 3 -->
+    <rect x="560" y="150" width="200" height="280" rx="3"/>
+    <rect x="620" y="172" width="80" height="14" rx="7"/>
+    <path d="M584 204 H736" stroke-width="7" stroke-opacity=".28"/>
+    <path d="M608 224 H712" stroke-width="2"/>
+    <rect x="592" y="248" width="62" height="20" rx="2"/>
+    <rect x="666" y="248" width="62" height="20" rx="2"/>
+    <rect x="578" y="288" width="50" height="70" rx="2"/>
+    <rect x="635" y="288" width="50" height="70" rx="2"/>
+    <rect x="692" y="288" width="50" height="70" rx="2"/>
+  </g>
+
+  <!-- faint fourth average, receding -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.3" stroke-opacity=".28" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="790" y="168" width="160" height="224" rx="3"/>
+    <rect x="838" y="186" width="64" height="11" rx="5"/>
+    <path d="M810 212 H930" stroke-width="5" stroke-opacity=".18"/>
+    <path d="M828 228 H912" stroke-width="1.6"/>
+    <rect x="816" y="248" width="48" height="16" rx="2"/>
+    <rect x="876" y="248" width="48" height="16" rx="2"/>
+    <rect x="808" y="280" width="40" height="56" rx="2"/>
+    <rect x="854" y="280" width="40" height="56" rx="2"/>
+    <rect x="900" y="280" width="40" height="56" rx="2"/>
+  </g>
+
+  <!-- accent: a distinctive, bag-like merged header+hero — not the average skeleton -->
+  <g fill="none" stroke="#6A3E8A" stroke-width="2.2" stroke-opacity=".9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- coffee-bag silhouette as the page itself -->
+    <path d="M820 430
+             C820 418 828 410 844 410
+             H1070
+             C1086 410 1094 418 1094 430
+             V610
+             C1094 628 1078 640 1060 640
+             H854
+             C836 640 820 628 820 610
+             Z"/>
+    <!-- top ribbon fold -->
+    <path d="M844 410 V430 H1070 V410" stroke-width="1.8"/>
+    <path d="M930 410 V448" stroke-width="1.6" stroke-opacity=".7"/>
+    <!-- typographic block, left-heavy, no eyebrow pill -->
+    <path d="M848 468 H1008" stroke-width="3.2"/>
+    <path d="M848 490 H978" stroke-width="1.8"/>
+    <path d="M848 508 H946" stroke-width="1.8"/>
+    <!-- a single action, not twin buttons -->
+    <rect x="848" y="528" width="78" height="22" rx="2"/>
+    <!-- uneven modules: a hint-photo square and a long menu list, not three equal cards -->
+    <rect x="848" y="564" width="52" height="52" rx="2"/>
+    <path d="M916 572 H1060"/>
+    <path d="M916 588 H1038"/>
+    <path d="M916 604 H1050"/>
+  </g>
+
+  <!-- a short path from the average row toward the unique page -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".4" stroke-linecap="round">
+    <path d="M660 470 C700 470 760 470 820 500"/>
+  </g>
+
+  <g font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".45">
+    <text x="430" y="456" text-anchor="middle">ONE-SHOT AVERAGE</text>
+    <text x="957" y="656" text-anchor="middle" fill="#6A3E8A" fill-opacity=".85">CONTENT · BRAND · TOUCH</text>
+  </g>
+
+  <text x="60" y="708" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">The web is losing its personality</text>
+  <text x="1140" y="708" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">ISHADEED.COM</text>
+</svg>

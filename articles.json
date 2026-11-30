@@ -1599,5 +1599,27 @@
     "cover": "covers/web-losing-its-personality.svg",
     "accent": "#6A3E8A",
     "tint": "#EAE5EF"
+  },
+  {
+    "slug": "mirror-mode-designing-beside-production",
+    "title_zh": "在镜子上画",
+    "title_en": "Mirror mode",
+    "author": "Matt Ström-Awn",
+    "author_role": "设计领导者、设计师与工程师；2022–2024 年任 Stripe 设计总监（Design Director），带领增长、onboarding、开发者体验、移动端、Dashboard 与设计系统团队；2024–2025 年任 Copilot Money 设计负责人（Head of Design）。亦为 W3C Design Tokens Community Group 创始成员与编辑",
+    "source": "https://mattstromawn.com/writing/mirror-mode/",
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "tags": [
+      "工作流",
+      "原型",
+      "生产环境",
+      "分支",
+      "垫片"
+    ],
+    "dek": "沙盒贴着真代码长，合入只撕小块",
+    "category": "AI 设计工作流",
+    "cover": "covers/mirror-mode-designing-beside-production.svg",
+    "accent": "#1A5A8C",
+    "tint": "#E1E9F1"
   }
 ]

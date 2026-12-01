@@ -1621,5 +1621,27 @@
     "cover": "covers/mirror-mode-designing-beside-production.svg",
     "accent": "#1A5A8C",
     "tint": "#E1E9F1"
+  },
+  {
+    "slug": "spec-first-component-authoring-harness",
+    "title_zh": "别让它猜，让它查",
+    "title_en": "A Spec-first Component Authoring Harness",
+    "author": "Nathan Curtis",
+    "author_role": "EightShapes 联合创始人（2006 年与 Dan Brown 在华盛顿特区附近创立），设计系统顾问；2009 年出版《Modular Web Design》；正开发规格优先（spec-first）工具 Spectacular",
+    "source": "https://nathanacurtis.substack.com/p/a-spec-first-component-authoring",
+    "date": "2026-11-20",
+    "added": "2026-12-01",
+    "tags": [
+      "Skill",
+      "规格",
+      "设计系统",
+      "校验",
+      "挽具"
+    ],
+    "dek": "一次糊涂，写成下次的查表",
+    "category": "提示词与 Skill",
+    "cover": "covers/spec-first-component-authoring-harness.svg",
+    "accent": "#1A7A68",
+    "tint": "#DFEBE7"
   }
 ]

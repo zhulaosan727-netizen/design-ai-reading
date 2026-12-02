@@ -1643,5 +1643,27 @@
     "cover": "covers/spec-first-component-authoring-harness.svg",
     "accent": "#1A7A68",
     "tint": "#DFEBE7"
+  },
+  {
+    "slug": "design-feedback-for-ai-agents",
+    "title_zh": "把走形圈给它看",
+    "title_en": "Design Feedback for AI Agents",
+    "author": "Luke Wroblewski",
+    "author_role": "数字产品设计师与作者，从业逾三十年；著有《Mobile First》（2011）、《Web Form Design》（2008）、《Site-Seeing》（2002）；正在开发面向设计与编码代理的产品 Intent",
+    "source": "https://www.lukew.com/ff/2170/design-feedback-for-ai-agents",
+    "date": "2026-11-03",
+    "added": "2026-12-02",
+    "tags": [
+      "设计系统",
+      "代理",
+      "视觉反馈",
+      "工作流",
+      "Intent"
+    ],
+    "dek": "设计系统只负责前九成",
+    "category": "AI 设计工作流",
+    "cover": "covers/design-feedback-for-ai-agents.svg",
+    "accent": "#C23618",
+    "tint": "#F1E5E2"
   }
 ]

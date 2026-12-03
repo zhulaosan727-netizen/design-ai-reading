@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#9C2E62">
+  <!-- 读本 cover system v1 · No.77 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.77 · AI 设计工作流</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">THE OPENING MOVE</text>
+
+  <!-- left: a polished prototype that looks finished — the opening move -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.7" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="160" y="200" width="280" height="360" rx="5"/>
+    <path d="M160 236 H440" stroke-opacity=".4"/>
+    <circle cx="182" cy="218" r="4" stroke-opacity=".35"/>
+    <circle cx="198" cy="218" r="4" stroke-opacity=".35"/>
+    <circle cx="214" cy="218" r="4" stroke-opacity=".35"/>
+    <path d="M184 268 H396" stroke-width="1.8" stroke-opacity=".55"/>
+    <path d="M184 292 H330" stroke-opacity=".4"/>
+    <rect x="184" y="320" width="112" height="88" rx="3" stroke-opacity=".5"/>
+    <rect x="308" y="320" width="112" height="88" rx="3" stroke-opacity=".5"/>
+    <path d="M198 348 H280" stroke-opacity=".3"/>
+    <path d="M198 368 H252" stroke-opacity=".25"/>
+    <path d="M322 348 H404" stroke-opacity=".3"/>
+    <path d="M322 368 H376" stroke-opacity=".25"/>
+    <path d="M184 428 H396" stroke-opacity=".28"/>
+    <path d="M184 452 H396" stroke-opacity=".25"/>
+    <path d="M184 476 H340" stroke-opacity=".25"/>
+    <rect x="184" y="508" width="96" height="28" rx="3" stroke-opacity=".55"/>
+  </g>
+
+  <!-- center: several directions, same system, different layouts -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.55" stroke-opacity=".55" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M440 380 C500 380 520 245 560 245"/>
+    <path d="M440 380 C500 380 520 395 560 395"/>
+    <path d="M440 380 C500 380 520 545 560 545"/>
+
+    <rect x="560" y="180" width="150" height="130" rx="4"/>
+    <path d="M576 206 H694" stroke-opacity=".35"/>
+    <rect x="576" y="222" width="118" height="36" rx="2" stroke-opacity=".4"/>
+    <path d="M576 270 H694" stroke-opacity=".28"/>
+    <path d="M576 288 H650" stroke-opacity=".28"/>
+
+    <rect x="560" y="330" width="150" height="130" rx="4"/>
+    <rect x="576" y="348" width="48" height="96" rx="2" stroke-opacity=".4"/>
+    <path d="M638 358 H694" stroke-opacity=".35"/>
+    <path d="M638 380 H694" stroke-opacity=".28"/>
+    <rect x="638" y="400" width="56" height="36" rx="2" stroke-opacity=".35"/>
+
+    <rect x="560" y="480" width="150" height="130" rx="4"/>
+    <path d="M576 508 H694" stroke-opacity=".32"/>
+    <rect x="576" y="526" width="54" height="60" rx="2" stroke-opacity=".35"/>
+    <rect x="640" y="526" width="54" height="60" rx="2" stroke-opacity=".35"/>
+  </g>
+
+  <!-- right: the chosen direction is shaped until it has a point of view -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.7" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M710 395 C760 395 790 380 820 360"/>
+    <rect x="820" y="200" width="230" height="360" rx="5"/>
+    <path d="M820 236 H1050" stroke-opacity=".4"/>
+    <circle cx="842" cy="218" r="4" stroke-opacity=".35"/>
+    <circle cx="858" cy="218" r="4" stroke-opacity=".35"/>
+    <circle cx="874" cy="218" r="4" stroke-opacity=".35"/>
+    <path d="M844 268 H1010" stroke-width="1.8" stroke-opacity=".55"/>
+    <path d="M844 292 H960" stroke-opacity=".4"/>
+    <rect x="844" y="320" width="88" height="200" rx="3" stroke-opacity=".5"/>
+    <path d="M858 348 H916" stroke-opacity=".3"/>
+    <path d="M858 368 H900" stroke-opacity=".25"/>
+    <rect x="948" y="320" width="82" height="70" rx="3" stroke-opacity=".45"/>
+    <rect x="948" y="406" width="82" height="70" rx="3" stroke-opacity=".45"/>
+    <path d="M844 540 H1010" stroke-opacity=".28"/>
+  </g>
+
+  <!-- accent: distinctive last-mile craft — a motion they would insist on, a control treatment of their own -->
+  <g fill="none" stroke="#9C2E62" stroke-width="2.1" stroke-opacity=".9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M932 520 C972 520 1000 500 1020 454"/>
+    <path d="M1008 466 L1020 454 L1030 466" stroke-width="2"/>
+    <rect x="948" y="492" width="82" height="28" rx="14"/>
+    <path d="M868 470 C868 454 892 454 892 470 C892 486 868 482 868 470"/>
+    <path d="M880 458 V482"/>
+  </g>
+
+  <g font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".45">
+    <text x="300" y="184" text-anchor="middle">PROTOTYPE</text>
+    <text x="635" y="164" text-anchor="middle">DIRECTIONS</text>
+    <text x="935" y="184" text-anchor="middle">POINT OF VIEW</text>
+  </g>
+
+  <text x="60" y="708" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="28" fill="#1B2B26">What it takes to build great products now</text>
+  <text x="1140" y="708" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">FIGMA BLOG</text>
+</svg>

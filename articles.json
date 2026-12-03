@@ -1665,5 +1665,27 @@
     "cover": "covers/design-feedback-for-ai-agents.svg",
     "accent": "#C23618",
     "tint": "#F1E5E2"
+  },
+  {
+    "slug": "what-it-takes-to-build-great-products-now",
+    "title_zh": "原型只是开场",
+    "title_en": "What it takes to build great products now",
+    "author": "Paige Costello",
+    "author_role": "Figma 产品副总裁（VP of Product），负责 Editor 业务组与 Figma Design；加入 Figma 前，曾任 Asana 核心产品负责人及 AI 业务负责人（Head of AI），并在 Intercom、Intuit 担任领导职务",
+    "source": "https://www.figma.com/blog/what-it-takes-to-build-great-products-now/",
+    "date": "2026-09-24",
+    "added": "2026-12-03",
+    "tags": [
+      "工作流",
+      "方向",
+      "辨识度",
+      "原型",
+      "设计系统"
+    ],
+    "dek": "可点还不等于能上，先走宽再长出辨识度",
+    "category": "AI 设计工作流",
+    "cover": "covers/what-it-takes-to-build-great-products-now.svg",
+    "accent": "#9C2E62",
+    "tint": "#F0E4E8"
   }
 ]

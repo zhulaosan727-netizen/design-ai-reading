@@ -1687,5 +1687,27 @@
     "cover": "covers/what-it-takes-to-build-great-products-now.svg",
     "accent": "#9C2E62",
     "tint": "#F0E4E8"
+  },
+  {
+    "slug": "prevent-design-system-drift",
+    "title_zh": "看起来对，线可能已经断了",
+    "title_en": "How to prevent drift in your design system",
+    "author": "TJ Pitre",
+    "author_role": "Figma 负责 AI 与设计系统的产品架构师（Product Architect for AI and Design Systems）；Southleft 创始人。文中自述从业逾十五年，长期在他人的设计系统里工作",
+    "source": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+    "date": "2026-12-03",
+    "added": "2026-12-04",
+    "tags": [
+      "设计系统",
+      "漂移",
+      "令牌",
+      "组件复用",
+      "校验"
+    ],
+    "dek": "颜色对了，还不等于还连着令牌",
+    "category": "AI 设计工作流",
+    "cover": "covers/prevent-design-system-drift.svg",
+    "accent": "#8A4A18",
+    "tint": "#F0E6DF"
   }
 ]

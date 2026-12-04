@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#8A4A18">
+  <!-- 读本 cover system v1 · No.78 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.78 · AI 设计工作流</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">LOST BINDINGS</text>
+
+  <!-- two visually identical buttons -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.7" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="200" y="230" width="240" height="88" rx="8"/>
+    <path d="M236 274 H404" stroke-width="1.8" stroke-opacity=".55"/>
+    <rect x="760" y="230" width="240" height="88" rx="8"/>
+    <path d="M796 274 H964" stroke-width="1.8" stroke-opacity=".55"/>
+  </g>
+
+  <!-- appearance is the same -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".4" stroke-linecap="round">
+    <path d="M500 262 H700"/>
+    <path d="M500 290 H700"/>
+  </g>
+
+  <!-- shared token well -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.7" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="470" y="508" width="260" height="64" rx="4"/>
+    <circle cx="506" cy="540" r="8" stroke-opacity=".55"/>
+    <circle cx="694" cy="540" r="8" stroke-opacity=".35"/>
+  </g>
+
+  <!-- left binding: intact, accent -->
+  <g fill="none" stroke="#8A4A18" stroke-width="2.1" stroke-opacity=".9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M320 318 V470 C320 504 360 540 498 540"/>
+    <circle cx="320" cy="318" r="4"/>
+    <circle cx="498" cy="540" r="4"/>
+  </g>
+
+  <!-- right: the line breaks; a raw hex chip takes its place and never reaches the token -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".28" stroke-linecap="round">
+    <path d="M880 450 V470 C880 504 840 540 702 540"/>
+  </g>
+  <g fill="none" stroke="#8A4A18" stroke-width="2.1" stroke-opacity=".9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M880 318 V392"/>
+    <circle cx="880" cy="318" r="4"/>
+    <rect x="820" y="404" width="120" height="36" rx="3"/>
+  </g>
+
+  <g font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".45">
+    <text x="320" y="210" text-anchor="middle">BOUND</text>
+    <text x="600" y="246" text-anchor="middle">APPEARANCE</text>
+    <text x="880" y="210" text-anchor="middle">DRIFTED</text>
+    <text x="880" y="428" text-anchor="middle">RAW HEX</text>
+    <text x="600" y="546" text-anchor="middle">TOKEN</text>
+  </g>
+
+  <text x="60" y="708" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="28" fill="#1B2B26">How to prevent drift in your design system</text>
+  <text x="1140" y="708" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">FIGMA BLOG</text>
+</svg>

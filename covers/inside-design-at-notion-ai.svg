@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#8A2848">
+  <!-- 读本 cover system v1: paper / grid / mono label / line-art motif / one accent -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.79 · AI 设计工作流</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">THINK TOGETHER</text>
+
+  <!-- motif: quality as a still outer frame; the in-between is redrawn inside.
+       Left = solitary stack (lonely huge PR). Right = people and an agent around one shared page.
+       Accent = the shared page and the lines that keep taste in the room. -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.7" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <!-- still standard: outer frame that does not move -->
+    <rect x="96" y="130" width="1008" height="500" rx="2"/>
+
+    <!-- lonely path: one node, a tall stack of pages -->
+    <circle cx="250" cy="300" r="16"/>
+    <rect x="200" y="360" width="100" height="16"/>
+    <rect x="208" y="380" width="100" height="16"/>
+    <rect x="216" y="400" width="100" height="16"/>
+    <rect x="224" y="420" width="100" height="16"/>
+    <rect x="232" y="440" width="100" height="16"/>
+    <rect x="240" y="460" width="100" height="16"/>
+    <rect x="248" y="480" width="100" height="16"/>
+    <path d="M250 316 V360"/>
+  </g>
+  <text x="200" y="524" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">ALONE · HUGE PR</text>
+
+  <!-- accent: a shared page, teammates, and an agent in the same thread -->
+  <g fill="none" stroke="#8A2848" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- shared page -->
+    <rect x="620" y="250" width="340" height="280" rx="4"/>
+    <path d="M620 292 H960"/>
+    <path d="M656 336 H900"/>
+    <path d="M656 368 H860"/>
+    <path d="M656 400 H888"/>
+    <path d="M656 432 H820"/>
+    <!-- comment ticks on the page: the agent posts in the thread -->
+    <path d="M980 320 H1048"/>
+    <path d="M980 352 H1032"/>
+    <path d="M980 384 H1040"/>
+    <rect x="968" y="304" width="14" height="14" rx="2"/>
+    <rect x="968" y="336" width="14" height="14" rx="2"/>
+    <rect x="968" y="368" width="14" height="14" rx="2"/>
+  </g>
+  <g fill="none" stroke="#8A2848" stroke-width="2" stroke-linecap="round">
+    <!-- four people around the page -->
+    <circle cx="620" cy="220" r="16"/>
+    <circle cx="960" cy="220" r="16"/>
+    <circle cx="580" cy="430" r="16"/>
+    <circle cx="790" cy="560" r="16"/>
+    <path d="M620 236 V250"/>
+    <path d="M960 236 V250"/>
+    <path d="M596 430 H620"/>
+    <path d="M790 544 V530"/>
+    <!-- agent: dashed circle, also at the table -->
+    <circle cx="1060" cy="430" r="16" stroke-dasharray="5 4"/>
+    <path d="M1044 430 H960"/>
+  </g>
+  <circle cx="1060" cy="430" r="5" fill="#8A2848"/>
+  <text x="620" y="600" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#8A2848">SHARED PAGE · TASTE IN THE ROOM</text>
+
+  <text x="60" y="708" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">Inside design at Notion</text>
+  <text x="1140" y="708" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">DESIGNER FUND</text>
+</svg>

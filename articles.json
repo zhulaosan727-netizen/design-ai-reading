@@ -1709,5 +1709,27 @@
     "cover": "covers/prevent-design-system-drift.svg",
     "accent": "#8A4A18",
     "tint": "#F0E6DF"
+  },
+  {
+    "slug": "inside-design-at-notion-ai",
+    "title_zh": "中间可以换，标准不能丢",
+    "title_en": "“Everything’s changed and nothing’s changed”: Inside design at Notion",
+    "author": "Designer Fund（访谈 Notion 设计团队）",
+    "author_role": "案例研究。受访者包括 Notion 前设计负责人（former head of design）Randy Hunt、设计工程师（design engineer）Geoffrey Litt、产品设计师 Brian Lovin 与 Andrew Shen、UX 写作者兼内容设计师（UX writer and content designer）Jeslyn Kim 等。文中亦提到 CEO Ivan Zhao、CTO Max Schoening 与设计招聘负责人 Chris Andrews",
+    "source": "https://designerfund.substack.com/p/ai-design-notion",
+    "date": "2026-12-03",
+    "added": "2026-12-05",
+    "tags": [
+      "协作",
+      "品味",
+      "原型",
+      "代理",
+      "工作流"
+    ],
+    "dek": "质量标准还在，换的是中间那些步骤",
+    "category": "AI 设计工作流",
+    "cover": "covers/inside-design-at-notion-ai.svg",
+    "accent": "#8A2848",
+    "tint": "#F1E4E6"
   }
 ]

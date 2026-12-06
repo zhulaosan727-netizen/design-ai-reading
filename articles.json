@@ -1731,5 +1731,27 @@
     "cover": "covers/inside-design-at-notion-ai.svg",
     "accent": "#8A2848",
     "tint": "#F1E4E6"
+  },
+  {
+    "slug": "what-i-check-before-shipping-ai-generated-ui",
+    "title_zh": "先跟一遍再发",
+    "title_en": "What I check before shipping AI-generated UI",
+    "author": "Karl Koch",
+    "author_role": "DuckDuckGo 设计工程师（Design Engineer）。正在该司建立设计工程实践（Design Engineering practice），负责 AI 辅助搜索回答的设计与前端，并参与浏览器体验的细节。英丹背景的设计师与开发者",
+    "source": "https://karlkoch.me/writing/what-i-check-before-shipping-ai-generated-ui/",
+    "date": "2026-12-01",
+    "added": "2026-12-06",
+    "tags": [
+      "评审",
+      "代理",
+      "交互",
+      "无障碍",
+      "生产就绪"
+    ],
+    "dek": "画面像了，还要能讲清点下去以后",
+    "category": "AI 设计工作流",
+    "cover": "covers/what-i-check-before-shipping-ai-generated-ui.svg",
+    "accent": "#3C4E8A",
+    "tint": "#E4E8F2"
   }
 ]

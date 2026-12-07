@@ -1753,5 +1753,27 @@
     "cover": "covers/what-i-check-before-shipping-ai-generated-ui.svg",
     "accent": "#3C4E8A",
     "tint": "#E4E8F2"
+  },
+  {
+    "slug": "introducing-kstack",
+    "title_zh": "先说这是什么活",
+    "title_en": "Introducing kstack",
+    "author": "Karl Koch",
+    "author_role": "DuckDuckGo 创始设计工程师（Founding Design Engineer）。正在该司建立设计工程实践（Design Engineering practice），英丹背景的设计师与开发者；同时也在做一套面向设计工程的 d×e 技能（skills）与课程",
+    "source": "https://karlkoch.me/writing/introducing-kstack/",
+    "date": "2026-12-04",
+    "added": "2026-12-07",
+    "tags": [
+      "Skills",
+      "剧本",
+      "设计工程",
+      "工作流",
+      "提示词"
+    ],
+    "dek": "技能越攒越多，先用平时的话说这件活",
+    "category": "提示词与 Skill",
+    "cover": "covers/introducing-kstack.svg",
+    "accent": "#C15A16",
+    "tint": "#F0E5E0"
   }
 ]

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#C15A16">
+  <!-- 读本 cover system v1: paper / grid / mono label / line-art motif / one accent -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.81 · 提示词与 Skill</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">THE ORDER MATTERS</text>
+
+  <!-- motif: a job described in ordinary words, routed through a stack of playbooks
+       in the right order. Accent = the route the router actually chose. -->
+
+  <!-- left: the informal job, a settings page that just feels cramped -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.7" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="100" y="170" width="280" height="420" rx="2"/>
+    <path d="M100 218 H380"/>
+    <circle cx="126" cy="194" r="6"/>
+    <circle cx="148" cy="194" r="6"/>
+    <circle cx="170" cy="194" r="6"/>
+    <!-- cramped settings rows -->
+    <rect x="128" y="248" width="224" height="36" rx="2"/>
+    <rect x="128" y="300" width="224" height="36" rx="2"/>
+    <rect x="128" y="352" width="224" height="36" rx="2"/>
+    <rect x="128" y="404" width="224" height="36" rx="2"/>
+    <rect x="128" y="456" width="224" height="36" rx="2"/>
+    <path d="M148 266 H300"/>
+    <path d="M148 318 H280"/>
+    <path d="M148 370 H292"/>
+    <path d="M148 422 H270"/>
+    <path d="M148 474 H286"/>
+    <!-- a toggle on one row -->
+    <rect x="300" y="308" width="32" height="18" rx="9"/>
+    <circle cx="312" cy="317" r="6"/>
+  </g>
+  <text x="128" y="240" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">SETTINGS · FEELS CRAMPED</text>
+
+  <!-- center: the stack of playbooks, most unused this time -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".45" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="500" y="168" width="200" height="44" rx="2"/>
+    <rect x="500" y="224" width="200" height="44" rx="2"/>
+    <rect x="500" y="280" width="200" height="44" rx="2"/>
+    <rect x="500" y="336" width="200" height="44" rx="2"/>
+    <rect x="500" y="392" width="200" height="44" rx="2"/>
+    <rect x="500" y="448" width="200" height="44" rx="2"/>
+    <rect x="500" y="504" width="200" height="44" rx="2"/>
+  </g>
+  <text x="516" y="196" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".4">SHAPE</text>
+  <text x="516" y="252" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".4">BUILD</text>
+  <text x="516" y="308" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".4">POLISH</text>
+  <text x="516" y="364" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".4">HARDEN</text>
+  <text x="516" y="420" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".4">SYSTEM</text>
+  <text x="516" y="476" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".4">DESLOP</text>
+  <text x="516" y="532" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".4">REVIEW</text>
+
+  <!-- right: the ordered route this job actually needs -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.7" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="820" y="200" width="250" height="64" rx="2"/>
+    <rect x="820" y="300" width="250" height="64" rx="2"/>
+    <rect x="820" y="400" width="250" height="64" rx="2"/>
+    <circle cx="848" cy="232" r="10"/>
+    <circle cx="848" cy="332" r="10"/>
+    <circle cx="848" cy="432" r="10"/>
+  </g>
+  <text x="868" y="228" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".7">1  REAL CONTENT</text>
+  <text x="868" y="246" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".45">WHAT PEOPLE CHANGE</text>
+  <text x="868" y="328" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".7">2  HIERARCHY</text>
+  <text x="868" y="346" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".45">WHAT TO KEEP</text>
+  <text x="868" y="428" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".7">3  REVIEW</text>
+  <text x="868" y="446" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".45">WHERE THEY GET STUCK</text>
+
+  <!-- accent route: ordinary words in, selected playbooks, ordered work out -->
+  <g fill="none" stroke="#C15A16" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M380 430 H500"/>
+    <path d="M492 422 L500 430 L492 438"/>
+    <!-- highlight the chosen slabs: build, deslop, review (a cramped-page route) -->
+    <rect x="500" y="224" width="200" height="44" rx="2"/>
+    <rect x="500" y="448" width="200" height="44" rx="2"/>
+    <rect x="500" y="504" width="200" height="44" rx="2"/>
+    <path d="M700 246 C760 246, 760 232, 820 232"/>
+    <path d="M700 470 C760 470, 760 332, 820 332"/>
+    <path d="M700 526 C760 526, 760 432, 820 432"/>
+  </g>
+  <circle cx="380" cy="430" r="5" fill="#C15A16"/>
+  <text x="500" y="150" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#C15A16">AUTO · PICKS THE ORDER</text>
+
+  <text x="60" y="708" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">Introducing kstack</text>
+  <text x="1140" y="708" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">KARL KOCH</text>
+</svg>

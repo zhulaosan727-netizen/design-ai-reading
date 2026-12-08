@@ -1775,5 +1775,27 @@
     "cover": "covers/introducing-kstack.svg",
     "accent": "#C15A16",
     "tint": "#F0E5E0"
+  },
+  {
+    "slug": "claudisation-of-design",
+    "title_zh": "默认也是拍板",
+    "title_en": "The Claudisation of Design",
+    "author": "Nassos Kappa",
+    "author_role": "伦敦产品设计负责人（Product Design Leader）。现领导 Global Relay App 与 UC 产品线的 UX / 产品设计（面向全球银行、对冲基金与政府的受监管通信平台）；带领十余名设计师与一名设计经理，覆盖二十多个小队、伦敦与温哥华两地；同时亲手做一款 AI 助手。写 Designverse 通讯，讨论设计、决策与责任归属",
+    "source": "https://nassoskappa.substack.com/p/the-claudisation-of-design",
+    "date": "2026-12-05",
+    "added": "2026-12-08",
+    "tags": [
+      "独特审美",
+      "默认审美",
+      "Claudisation",
+      "决策归属",
+      "评审"
+    ],
+    "dek": "奶油底和眉标，都是你放行的决定",
+    "category": "独特审美",
+    "cover": "covers/claudisation-of-design.svg",
+    "accent": "#6B3B8A",
+    "tint": "#EBE5EF"
   }
 ]

@@ -1797,5 +1797,26 @@
     "cover": "covers/claudisation-of-design.svg",
     "accent": "#6B3B8A",
     "tint": "#EBE5EF"
+  },
+  {
+    "slug": "ai-art-directed-blog-posts",
+    "title_zh": "主意不能外包",
+    "title_en": "A(I)rt-Directed Blog Posts",
+    "author": "Jim Nielsen",
+    "author_role": "网页设计师、前端工程师与写作者（Web designer, front-end engineer, and writer），二十多年网页经验。现任 AI 与代码原生电子表格创业公司 Quadratic 的创始工程师（Founding Engineer）；2022 年曾任 Remix 设计总监（Director of Design）。长期在个人博客写设计、软件与网页手艺，多篇文章登上 Hacker News 首页",
+    "source": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+    "date": "2026-12-02",
+    "added": "2026-12-09",
+    "tags": [
+      "独特审美",
+      "艺术指导",
+      "编辑判断",
+      "克制"
+    ],
+    "dek": "模型会把页面打扮满，却替不了那一个视觉主意",
+    "category": "独特审美",
+    "cover": "covers/ai-art-directed-blog-posts.svg",
+    "accent": "#1F6B4A",
+    "tint": "#E0EBE5"
   }
 ]

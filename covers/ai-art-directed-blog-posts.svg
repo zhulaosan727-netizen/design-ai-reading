@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#1F6B4A">
+  <!-- 读本 cover system v1 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.83 · 独特审美</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">EXECUTION IS CHEAP · JUDGMENT ISN&#8217;T</text>
+
+  <!-- LEFT: the plain post, writing first (230–440) -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="230" y="170" width="210" height="420" rx="3"/>
+    <path d="M254 226 H372" stroke-width="3"/>
+    <path d="M254 262 H416"/>
+    <path d="M254 284 H404"/>
+    <path d="M254 306 H416"/>
+    <path d="M254 328 H384"/>
+    <path d="M254 362 H416"/>
+    <path d="M254 384 H398"/>
+    <path d="M254 406 H416"/>
+    <path d="M254 428 H360"/>
+    <path d="M254 462 H416"/>
+    <path d="M254 484 H402"/>
+    <path d="M254 506 H416"/>
+    <path d="M254 528 H340"/>
+  </g>
+  <text x="230" y="150" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">01 · THE POST</text>
+  <text x="230" y="620" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">WRITE &amp; PUBLISH FIRST</text>
+
+  <!-- MIDDLE: one-shot LLM art direction, styled to death (475–710) -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="475" y="170" width="235" height="420" rx="10"/>
+    <path d="M495 204 H555" stroke-dasharray="5 4"/>
+    <circle cx="682" cy="200" r="5"/>
+    <path d="M495 240 H690" stroke-width="3"/>
+    <path d="M495 264 H630" stroke-width="3"/>
+    <rect x="495" y="290" width="90" height="26" rx="13"/>
+    <rect x="595" y="290" width="66" height="26" rx="13"/>
+    <rect x="495" y="340" width="60" height="62" rx="8"/>
+    <rect x="563" y="340" width="60" height="62" rx="8"/>
+    <rect x="631" y="340" width="60" height="62" rx="8"/>
+    <circle cx="525" cy="364" r="8"/>
+    <circle cx="593" cy="364" r="8"/>
+    <circle cx="661" cy="364" r="8"/>
+    <rect x="495" y="424" width="196" height="58" rx="8"/>
+    <path d="M511 444 H590"/>
+    <path d="M511 462 H660"/>
+    <path d="M495 506 H690"/>
+    <path d="M507 534 H555"/>
+    <path d="M569 534 H617"/>
+    <path d="M631 534 H679"/>
+  </g>
+  <text x="475" y="150" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">02 · ONE-SHOT</text>
+  <text x="475" y="620" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">STYLED LIKE A LANDING PAGE</text>
+
+  <!-- RIGHT: restrained art direction — few ingredients, one idea in accent (745–965) -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="745" y="170" width="220" height="420" rx="3"/>
+    <path d="M769 214 H885" stroke-width="3"/>
+    <path d="M769 238 H860" stroke-width="3"/>
+    <path d="M769 478 H941"/>
+    <path d="M769 500 H925"/>
+    <path d="M769 522 H941"/>
+    <path d="M769 544 H895"/>
+  </g>
+  <!-- the one hero: an accent mark that carries the post's idea -->
+  <g fill="none" stroke="#1F6B4A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="855" cy="358" r="52"/>
+    <path d="M855 306 V410"/>
+    <path d="M803 358 H907"/>
+  </g>
+  <g fill="none" stroke="#1B2B26" stroke-width="1.2" stroke-opacity=".35">
+    <circle cx="855" cy="358" r="78" stroke-dasharray="3 6"/>
+  </g>
+  <text x="745" y="150" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">03 · RESTRAINED</text>
+  <text x="745" y="620" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1F6B4A">ONE IDEA, FEW INGREDIENTS</text>
+
+  <!-- arrows between stages -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M446 380 H469"/>
+    <path d="M463 374 L469 380 L463 386"/>
+    <path d="M716 380 H739"/>
+    <path d="M733 374 L739 380 L733 386"/>
+  </g>
+
+  <text x="60" y="708" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">A(I)rt-Directed Blog Posts</text>
+  <text x="1140" y="708" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">JIM NIELSEN</text>
+</svg>

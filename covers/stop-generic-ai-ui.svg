@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#7A8C2E">
+  <!-- 读本 cover system v1 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.84 · 独特审美</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">SHOW BEFORE YOU BUILD</text>
+
+  <!-- LEFT: short rules file -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="120" y="180" width="200" height="300" rx="3"/>
+    <path d="M144 220 H260" stroke-width="2.5"/>
+    <path d="M144 256 H276"/>
+    <path d="M144 280 H248"/>
+    <path d="M144 304 H268"/>
+    <path d="M144 340 H220"/>
+    <path d="M144 364 H256"/>
+    <path d="M144 388 H240"/>
+    <path d="M144 424 H200"/>
+  </g>
+  <text x="120" y="160" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">01 · RULES</text>
+  <text x="120" y="510" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">SHORT · ALWAYS ON</text>
+
+  <!-- CENTER: three reference frames -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="400" y="200" width="120" height="90" rx="2"/>
+    <path d="M416 228 H488"/>
+    <path d="M416 248 H472"/>
+    <rect x="416" y="262" width="36" height="16" rx="2"/>
+    <rect x="460" y="262" width="36" height="16" rx="2"/>
+
+    <rect x="540" y="200" width="120" height="90" rx="2"/>
+    <path d="M556 228 H628"/>
+    <path d="M556 248 H612"/>
+    <circle cx="580" cy="274" r="10"/>
+    <circle cx="612" cy="274" r="10"/>
+
+    <rect x="470" y="320" width="120" height="90" rx="2"/>
+    <path d="M486 348 H558"/>
+    <path d="M486 368 H542"/>
+    <rect x="486" y="382" width="88" height="14" rx="2"/>
+  </g>
+  <text x="400" y="180" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">02 · REFERENCES</text>
+  <text x="400" y="440" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">3–5 · WITH NOTES</text>
+
+  <!-- RIGHT: compare loop — output vs reference -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="760" y="200" width="140" height="180" rx="3"/>
+    <path d="M780 236 H860"/>
+    <path d="M780 258 H840"/>
+    <rect x="780" y="280" width="44" height="44" rx="4"/>
+    <rect x="836" y="280" width="44" height="44" rx="4"/>
+    <rect x="780" y="340" width="100" height="20" rx="4"/>
+
+    <rect x="940" y="200" width="140" height="180" rx="3"/>
+    <path d="M960 236 H1040"/>
+    <path d="M960 258 H1020"/>
+    <rect x="960" y="280" width="44" height="44" rx="4"/>
+    <rect x="1016" y="280" width="44" height="44" rx="4"/>
+    <rect x="960" y="340" width="100" height="20" rx="4"/>
+  </g>
+  <!-- accent: diff marks + loop -->
+  <g fill="none" stroke="#7A8C2E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M900 250 H940"/>
+    <path d="M930 244 L940 250 L930 256"/>
+    <path d="M830 420 C830 470, 1010 470, 1010 420"/>
+    <path d="M1002 430 L1010 420 L1018 430"/>
+    <circle cx="850" cy="300" r="6"/>
+    <circle cx="1030" cy="300" r="6"/>
+  </g>
+  <text x="760" y="180" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">03 · COMPARE</text>
+  <text x="760" y="510" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#7A8C2E">SCREENSHOT · FIX · AGAIN</text>
+
+  <!-- flow arrows -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".45" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 330 H390"/>
+    <path d="M380 324 L390 330 L380 336"/>
+    <path d="M600 360 H750"/>
+    <path d="M740 354 L750 360 L740 366"/>
+  </g>
+
+  <text x="60" y="710" font-family="Instrument Serif,serif" font-style="italic" font-size="30" fill="#1B2B26">How to stop AI coding agents from producing generic UI</text>
+  <text x="1140" y="710" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">Supertaster</text>
+</svg>

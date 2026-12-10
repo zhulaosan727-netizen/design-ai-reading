@@ -1818,5 +1818,26 @@
     "cover": "covers/ai-art-directed-blog-posts.svg",
     "accent": "#1F6B4A",
     "tint": "#E0EBE5"
+  },
+  {
+    "slug": "stop-generic-ai-ui",
+    "title_zh": "先给它看，再让它改",
+    "title_en": "How to stop AI coding agents from producing generic UI",
+    "author": "Jeffrey Li",
+    "author_role": "设计工程师（Design engineer）、App Studio 主理人；曾在加拿大邮政（Canada Post）担任产品设计师，主导线上产品设计。现为 Supertaster 创始人，专注把个人设计品味做成 Agent 可用的参考库与工作流",
+    "source": "https://supertaster.me/blog/stop-generic-ai-ui",
+    "date": "2026-12-02",
+    "added": "2026-12-10",
+    "tags": [
+      "独特审美",
+      "参考图",
+      "Skill",
+      "对照循环"
+    ],
+    "dek": "规则能禁止，参考才能给方向",
+    "category": "独特审美",
+    "cover": "covers/stop-generic-ai-ui.svg",
+    "accent": "#7A8C2E",
+    "tint": "#E6E9DF"
   }
 ]

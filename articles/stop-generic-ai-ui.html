@@ -1,0 +1,154 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>先给它看，再让它改 · 读本</title><link rel="stylesheet" href="../assets/style.css"></head><body class="article" style="--tint:#E6E9DF">
+<section class="opening"><div class="t"><a class="mono" href="../index.html">← 读本 · 目录</a><div><div class="mono">No. 84 · 独特审美 / 参考图 / Skill / 对照循环</div><h1>先给它看，再让它改</h1><div class="en">How to stop AI coding agents from producing generic UI</div></div>
+<dl class="meta mono"><dt>作者</dt><dd>Jeffrey Li</dd><dt>身份</dt><dd>设计工程师（Design engineer）、App Studio 主理人；曾在加拿大邮政（Canada Post）担任产品设计师，主导线上产品设计。现为 Supertaster 创始人，专注把个人设计品味做成 Agent 可用的参考库与工作流</dd><dt>日期</dt><dd>2026-12-02</dd><dt>原文</dt><dd><a href="https://supertaster.me/blog/stop-generic-ai-ui">supertaster.me ↗</a></dd></dl><a class="readorig" href="https://supertaster.me/blog/stop-generic-ai-ui" target="_blank" rel="noopener">阅读原文 →</a></div>
+<figure class="cover"><img src="../covers/stop-generic-ai-ui.svg" alt="How to stop AI coding agents from producing generic UI 封面"></figure>
+</section>
+<article class="body">
+<p class="notice">深度精讲：这不是译文，而是编者按「通用脸不是形容词能治的，是输入太稀」这个视角重写的讲解。原文是 Jeffrey Li 于 2026 年 12 月 2 日发表的《How to stop AI coding agents from producing generic UI》，讲清楚为什么编码 Agent 会交出同一张脸，以及规则文件、设计 Skill、真实参考图、截图对照循环各自管哪一层。完整论述请点上方「阅读原文」。</p>
+<nav class="toc"><div class="mono">本篇目录</div><ol>
+<li>三句话结论</li>
+<li>为什么 AI 做的界面都长一个样</li>
+<li>三种手段：规则、Skill、真参考</li>
+<li>怎么把截图喂给 Agent</li>
+<li>关掉环：截图对照循环</li>
+<li>对照表：四种投入方式</li>
+<li>可直接用的会话模板</li>
+<li>落地清单</li>
+<li>放到作品集和读本封面上会怎样</li>
+<li>原文还没回答的问题</li>
+<li>和读本相关篇怎么排</li>
+</ol></nav>
+
+<h2>01 三句话结论</h2>
+<p><b>第一，Agent 交出「通用脸」，不是因为它笨，而是因为你几乎没给它任何视觉输入。</b>你说「做一个落地页」，它只能返回训练数据里最常见的落地页：居中英雄区、渐变、三列圆角卡片、熟悉的无衬线。</p>
+<p><b>第二，治通用脸要靠三类输入叠在一起：短规则文件、设计 Skill、你自己的真实参考图。</b>规则能禁止和要求；Skill 能把默认值从「平均」挪到「有人想过」；只有参考图能告诉它「我们家」长什么样。</p>
+<p><b>第三，写完代码不等于设计完——Agent 必须把自己的输出截下来，跟参考并排放，列出具体差异，再改两三轮。</b>只写不看，就是在盲画。</p>
+
+<div class="note"><p>编者点评：读本里讲「躲开 AI 审美」的篇目很多，这一篇的贡献是把解法拆成可执行的四段：规则 → Skill → 参考 → 对照循环。Zhu 用 AI 搭站已经一年，最容易卡在「提示词写得越来越长，页面还是那张脸」——这篇说：别再堆形容词，把东西放进它眼前。</p></div>
+
+<h2>02 为什么 AI 做的界面都长一个样</h2>
+<p>Li 的解释很直白：模型被问到「落地页」、又没有更多方向时，会吐出概率最高的那张。三个因素会把这件事变得更糟：</p>
+<ul>
+<li><b>提示词几乎不携带视觉信息。</b>「干净、现代」（clean and modern）几乎能匹配任何东西。</li>
+<li><b>默认值会叠加。</b>流行组件库和它们的默认主题出现在海量代码里，Agent 会先伸手去拿。</li>
+<li><b>Agent 常常看不见。</b>如果它写完代码却从不渲染、不截图，它永远不知道页面实际长什么样。</li>
+</ul>
+<p>所以解法不是更聪明的形容词，而是两件事：<b>具体的输入</b>，以及<b>检查自己工作的办法</b>。</p>
+
+<h2>03 三种手段：规则、Skill、真参考</h2>
+<p>规则文件、设计 Skill、真实参考，各自解决不同的缺口，最好一起用。</p>
+<table>
+<tr><th>手段</th><th>它做什么</th><th>它停在哪里</th></tr>
+<tr><td>规则文件（rules file）</td><td>每次会话都会读到的持久约束，例如从 <code>CLAUDE.md</code> 或 Cursor rules 引用一份设计约定</td><td>文字能禁止、能要求，但没法「给看」</td></tr>
+<tr><td>设计 Skill</td><td>打包好的设计指令，把 Agent 从默认审美上拽开</td><td>装同一个 Skill 的人，会得到同一种「非默认」</td></tr>
+<tr><td>真实参考（real references）</td><td>具体作品的截图，让 Agent 在动手前先看</td><td>需要你先收集，并写清「借什么」</td></tr>
+</table>
+<p><b>规则文件最便宜。</b>写下字号阶梯、间距单位、颜色，以及你永远不要的东西。短到 Agent 能读完。</p>
+<p><b>设计 Skill 是 2026 年的热门答案。</b>文中举例 Hallmark、Impeccable、anti-ui-slop。如果你暂时没有自己的设计主张可喂，装一个「有人想过」的默认，总好过「没人想过」的默认。</p>
+<p><b>真实参考做了前两者做不到的事。</b>通用 Skill 给所有人同一种非默认；你自己的参考才给 Agent「我们」。目标如果只是「别太通用」，Skill 可能够用；目标如果是「像我们」，它必须看见「我们」。</p>
+
+<div class="note"><p>编者点评：这和读本里「Skill 大多没用」（No.72）并不矛盾。Vadym Grin 说的是：装了却不尝、不对照，等于没装。Li 说的是：Skill 把你从最差默认里拉出来，但「像我们」仍然要靠参考。两篇合起来就是——Skill 是地板，参考才是屋顶。</p></div>
+
+<h2>04 怎么把截图喂给 Agent</h2>
+<p>现在的编码 Agent 大多能读图。做法是：把图片放到它打得开的地方，并写清每一张要借什么。</p>
+<ol>
+<li>为当前任务收集 <b>三到五张</b>截图。再多，方向会糊。</li>
+<li>放进仓库（例如 <code>references/</code>），或直接附在对话里。</li>
+<li>每张写一行备注：「这张只借间距和字号阶梯，颜色别管。」</li>
+<li>要求 Agent <b>先打开并描述</b>这些参考，再写任何代码。描述能暴露它有没有看对。</li>
+<li>让它动手时，说清每个决定来自哪张参考。</li>
+</ol>
+<p>单仓库的文件夹对一个项目够用。跨很多项目、很多 Agent 时，参考会被复制得到处都是、很快过期。Li 提到一种更长线的做法：用 MCP 接一个参考库，让 Agent 在动手前先检索、先看图、再说它用了哪些——这是他做 Supertaster 的产品动机。对读本读者，先把「三到五张 + 备注」跑通，比先上产品更重要。</p>
+
+<h2>05 关掉环：截图对照循环</h2>
+<p>只写代码的 Agent 是在盲画。关掉环的办法是让它看自己建出来的东西：</p>
+<ol>
+<li>让 Agent 跑起应用，对页面截图（多数 Agent 环境都有浏览器自动化）。</li>
+<li>要求它把截图和参考并排放，用具体维度列差异：标题大小、行长、内边距、对比度、对齐。</li>
+<li>只改最大的三处差异，再截一次。</li>
+<li>两三轮后你自己看。Agent 对「够接近」的判断，通常比你松。</li>
+</ol>
+<p>两条提醒：</p>
+<ul>
+<li>对照的是<b>具体品质</b>（间距、层级），不是整页临摹。目标是借结构，不是复制别人的页面。</li>
+<li>至少看两个宽度。Agent 往往只验证它碰巧渲染的那一个尺寸。</li>
+</ul>
+
+<h2>06 对照表：四种投入方式</h2>
+<table>
+<tr><th></th><th>只堆形容词</th><th>只有规则 / Skill</th><th>有参考、无对照</th><th>参考 + 对照循环</th></tr>
+<tr><td>你给什么</td><td>「高级一点」「像 Linear」</td><td>禁止名单 + 通用审美包</td><td>3–5 张图 + 备注</td><td>图 + 备注 + 截图再比</td></tr>
+<tr><td>Agent 看见什么</td><td>几乎没有视觉</td><td>文字约束</td><td>具体画面</td><td>画面 + 自己的输出</td></tr>
+<tr><td>典型结果</td><td>还是平均脸</td><td>不那么通用，但仍像「装了同款 Skill 的人」</td><td>方向对了，细节漂移</td><td>方向和细节都能收</td></tr>
+<tr><td>适合</td><td>快速试运气</td><td>还没有自己的参考库</td><td>第一次建立「我们」</td><td>要发布、要像品牌</td></tr>
+</table>
+
+<h2>07 可直接用的会话模板</h2>
+<p>下面不是原文逐字提示词，而是按 Li 的四段结构整理的可改写模板。</p>
+<pre><code>【开工前：人准备好】
+1. 规则文件（≤40 行）：字号阶梯、间距、颜色 token、永不使用的类名/字体。
+2. 本任务参考 3–5 张，每张一行「借什么 / 不借什么」。
+3. 一句话目标：这页要让人感觉像【我们】的哪一面？
+
+【会话开场】
+先打开 references/ 里的这些图并逐张描述你看到的层级、字号对比、留白和密度。
+描述完等我确认。在我确认之前不要写代码。
+每张图的借用说明：
+- ref-01.png：只借标题层级和左右边距，颜色忽略
+- ref-02.png：只借卡片圆角与描边，不要借插画风格
+- ref-03.png：只借主按钮的重量感
+
+【确认后】
+按确认过的描述实现。每个关键视觉决定要注明来自哪张参考。
+禁止：默认 indigo/purple 渐变、Inter 全家桶无对比、三列圆角功能卡堆砌。
+必须：使用我们规则文件里的 token 与字体。
+
+【对照循环】
+1) 启动页面并截图（桌面 + 窄屏）。
+2) 与 ref-01/02/03 并排，列出标题大小、行长、padding、对比、对齐上的具体差异。
+3) 只修差异最大的三项，再截一次。
+4) 两轮后停下，等我评审。</code></pre>
+
+<h2>08 落地清单</h2>
+<ul>
+<li>有没有一份短到能读完的规则文件？</li>
+<li>若还没有自己的参考，有没有先装一个「有人想过」的设计 Skill 当地板？</li>
+<li>这个任务是不是只准备了 3–5 张参考，而不是一个情绪板坟场？</li>
+<li>每张参考有没有「借什么 / 不借什么」？</li>
+<li>Agent 动手前有没有先描述参考、并经你确认？</li>
+<li>它有没有把自己的输出截下来，跟参考比过具体维度？</li>
+<li>你有没有在两三个循环后亲自看，而不是信它的「差不多了」？</li>
+<li>对照的是间距和层级，还是在要求它临摹整页？</li>
+</ul>
+
+<h2>09 放到作品集和读本封面上会怎样</h2>
+<p><b>作品集案例页：</b>用 AI 生成案例视觉时，先放进你过往三个最满意的案例截图，并写「只借排版节奏，不借配色」。没有这一步，模型会给你又一张营销脸。</p>
+<p><b>个人站点 / azuredesign.cn：</b>把「永远不要」写进规则（例如禁止某几种 Tailwind 默认色、禁止某套字体组合），再放三张你认可的站点局部作参考。比在聊天里重复「不要 AI 味」有效得多。</p>
+<p><b>读本封面：</b>本篇封面画了三段：短规则文档 → 三张参考框 → 输出与参考并排、强调色标出差异与回环。对应原文的完整链条，而不是只画一个「禁止通用」的口号。</p>
+
+<div class="note"><p>编者点评：Li 同日还有一篇《Taste is not a moat. It is a record.》，把「品味」从玄学改写成可共享的记录：例子 + 理由 + 一致性。本篇是那篇的操作手册——记录若不能被 Agent 打开、对照，就还是锁在你脑子里的情绪。</p></div>
+
+<h2>10 原文还没回答的问题</h2>
+<ol>
+<li>三到五张参考，如何挑选才不会互相打架？原文给了数量，没给筛选标准。</li>
+<li>对照循环里，哪些差异该改、哪些该保留为「我们故意不同」？需要人的编辑判断。</li>
+<li>规则文件多长会开始被模型「读一半忘一半」？「短」的上限因模型而异。</li>
+<li>参考库用文件夹还是 MCP，对小团队的维护成本差多少？原文点到了，但没有对照实验。</li>
+<li>设计 Skill 与真实参考冲突时，以谁为准？实践里通常应以参考为准，但需要写进规则。</li>
+</ol>
+
+<h2>11 和读本相关篇怎么排</h2>
+<table>
+<tr><th>篇目</th><th>它解决的问题</th><th>和本篇的分工</th></tr>
+<tr><td>No.5 躲开 AI 审美默认值</td><td>识别默认套路</td><td>那一篇点名症状；本篇给出输入与对照的处方</td></tr>
+<tr><td>No.16 一张图胜过千个 token</td><td>用图把模型拉出默认</td><td>那一篇强调「给图」；本篇补上「给完还要对照」</td></tr>
+<tr><td>No.36 九种给 Agent 设计品味的方法</td><td>品味注入的菜单</td><td>那一篇列方法；本篇把其中「参考 + 闭环」写成可跑流程</td></tr>
+<tr><td>No.72 技能不会看，你得自己尝</td><td>Skill 装了不等于有效</td><td>那一篇警告空转；本篇说明 Skill 的正确位置：地板，不是终点</td></tr>
+<tr><td>No.76 把走形圈给它看</td><td>用设计反馈纠偏 Agent</td><td>那一篇讲反馈形态；本篇把反馈具体化为截图对照</td></tr>
+<tr><td>No.82 默认也是拍板</td><td>默认值需要主人</td><td>那一篇追问谁签字；本篇追问签字材料从哪来——规则、Skill、参考</td></tr>
+<tr><td>No.83 主意不能外包</td><td>编辑判断不能自动化</td><td>那一篇管「画什么主意」；本篇管「主意如何被 Agent 看见并执行」</td></tr>
+</table>
+
+<p><a class="readorig" href="https://supertaster.me/blog/stop-generic-ai-ui" target="_blank" rel="noopener">阅读原文 →</a></p>
+</article>
+</body></html>

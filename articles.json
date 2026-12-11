@@ -1839,5 +1839,26 @@
     "cover": "covers/stop-generic-ai-ui.svg",
     "accent": "#7A8C2E",
     "tint": "#E6E9DF"
+  },
+  {
+    "slug": "teaching-agents-design-system-harness",
+    "title_zh": "给它索引，别给手册",
+    "title_en": "Teaching agents your design system",
+    "author": "Sam Rose",
+    "author_role": "设计工程师（Design engineer），专注设计系统与面向人和编码 Agent 的前端工具；2021–2026 年任 Shopify Polaris 设计系统高级软件工程师，此前在 Indeed、IBM（Carbon）做设计系统",
+    "source": "https://samrose.me/blog/ds-harness/",
+    "date": "2026-12-07",
+    "added": "2026-12-11",
+    "tags": [
+      "提示词与 Skill",
+      "设计系统",
+      "AGENTS.md",
+      "评测"
+    ],
+    "dek": "文档贡献最大，工具要写明怎么用才有效",
+    "category": "提示词与 Skill",
+    "cover": "covers/teaching-agents-design-system-harness.svg",
+    "accent": "#1F5F8B",
+    "tint": "#E0E9F1"
   }
 ]

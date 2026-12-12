@@ -1860,5 +1860,26 @@
     "cover": "covers/teaching-agents-design-system-harness.svg",
     "accent": "#1F5F8B",
     "tint": "#E0E9F1"
+  },
+  {
+    "slug": "spot-ai-slop-agent-built-app",
+    "title_zh": "它说做完了，先打开屏幕",
+    "title_en": "How to spot AI slop in an app your agent built",
+    "author": "Andriy Yurchenko",
+    "author_role": "资深产品设计师与设计工程师，14 年经验，做过 AI、金融科技与云基础设施产品，目前以自由职业与 fractional 方式工作",
+    "source": "https://ayurchenko.xyz/writing/how-to-spot-ai-slop",
+    "date": "2026-12-08",
+    "added": "2026-12-12",
+    "tags": [
+      "AI 设计工作流",
+      "验收",
+      "编码 Agent",
+      "AI slop"
+    ],
+    "dek": "汇报说完成，不等于屏幕上真的发生了",
+    "category": "AI 设计工作流",
+    "cover": "covers/spot-ai-slop-agent-built-app.svg",
+    "accent": "#0F6E78",
+    "tint": "#DFEAEC"
   }
 ]

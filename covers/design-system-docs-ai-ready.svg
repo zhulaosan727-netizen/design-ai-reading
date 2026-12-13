@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#9A4E2A">
+  <!-- 读本 cover system v1 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.87 · 提示词与 Skill</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">WRITE THE ANSWER DOWN</text>
+
+  <!-- pipe: the plumbing, connected but carrying gaps -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".55" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 250 H250 V470 H400"/>
+    <path d="M100 290 H210 V510 H400"/>
+    <rect x="236" y="340" width="28" height="40"/>
+    <rect x="300" y="456" width="40" height="28"/>
+  </g>
+  <text x="100" y="232" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">MCP · LLMS.TXT</text>
+  <!-- gaps flowing through the pipe, drawn as hollow dashes -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".45" stroke-dasharray="6 8">
+    <path d="M112 270 H222"/>
+    <path d="M230 300 V450"/>
+    <path d="M262 490 H390"/>
+  </g>
+
+  <!-- doc page the agent reads -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="470" y="160" width="620" height="440" rx="3"/>
+    <path d="M470 206 H1090"/>
+  </g>
+  <text x="494" y="190" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">BUTTON · DOCS</text>
+
+  <!-- written answers: solid lines, labelled rules -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".7" stroke-linecap="round">
+    <path d="M560 250 H820"/>
+    <path d="M560 300 H860"/>
+    <path d="M560 350 H780"/>
+  </g>
+  <g font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".7">
+    <text x="494" y="254">MUST</text>
+    <text x="494" y="304">PROPS</text>
+    <text x="494" y="354">KEYS</text>
+  </g>
+
+  <!-- unwritten gaps: dashed empty slots -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".45" stroke-dasharray="5 6">
+    <rect x="560" y="392" width="300" height="34"/>
+    <rect x="560" y="446" width="380" height="34"/>
+    <rect x="560" y="500" width="240" height="34"/>
+  </g>
+  <g font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".45">
+    <text x="494" y="414">?</text>
+    <text x="494" y="468">?</text>
+    <text x="494" y="522">?</text>
+  </g>
+
+  <!-- accent: the pen writing the missing answer into a gap -->
+  <g fill="none" stroke="#9A4E2A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M590 410 H830"/>
+    <path d="M880 372 L930 322 L948 340 L898 390 Z"/>
+    <path d="M880 372 L874 396 L898 390"/>
+  </g>
+
+  <text x="60" y="710" font-family="Instrument Serif,serif" font-style="italic" font-size="30" fill="#1B2B26">How To Make Your Design System Documentation AI-Ready</text>
+  <text x="1140" y="710" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">Smashing Magazine</text>
+</svg>

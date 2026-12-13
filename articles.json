@@ -1881,5 +1881,26 @@
     "cover": "covers/spot-ai-slop-agent-built-app.svg",
     "accent": "#0F6E78",
     "tint": "#DFEAEC"
+  },
+  {
+    "slug": "design-system-docs-ai-ready",
+    "title_zh": "管道通了，水不一定干净",
+    "title_en": "How To Make Your Design System Documentation AI-Ready",
+    "author": "Luke Murphy",
+    "author_role": "zeroheight 首席设计倡导者（Lead Design Advocate），长期关注 DesignOps 与设计系统文档；发布了免费的设计系统文档 Agent 可读性审计工具 DS ARC",
+    "source": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+    "date": "2026-12-08",
+    "added": "2026-12-13",
+    "tags": [
+      "提示词与 Skill",
+      "设计系统文档",
+      "Agent 可读性",
+      "Smashing Magazine"
+    ],
+    "dek": "接好 MCP 只是铺好管道，答案要写在页面上",
+    "category": "提示词与 Skill",
+    "cover": "covers/design-system-docs-ai-ready.svg",
+    "accent": "#9A4E2A",
+    "tint": "#F0E5E0"
   }
 ]

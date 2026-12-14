@@ -1902,5 +1902,27 @@
     "cover": "covers/design-system-docs-ai-ready.svg",
     "accent": "#9A4E2A",
     "tint": "#F0E5E0"
+  },
+  {
+    "slug": "pino-email-client-linear-agent",
+    "title_zh": "离开一会儿，也能接着做",
+    "title_en": "Creating Pino — An email client with stacks",
+    "author": "Karri Saarinen",
+    "author_role": "Linear 联合创始人兼首席执行官；曾在 Airbnb 从事设计，参与设计系统与 Cereal 字体",
+    "source": "https://karrisaarinen.com/posts/creating-pino-an-email-client-with-stacks/",
+    "date": "2026-11-29",
+    "added": "2026-12-14",
+    "tags": [
+      "AI 设计工作流",
+      "项目状态",
+      "编码 Agent",
+      "反馈闭环",
+      "Linear"
+    ],
+    "dek": "AI 做第一版很快，难的是走开以后还能接上",
+    "category": "AI 设计工作流",
+    "cover": "covers/pino-email-client-linear-agent.svg",
+    "accent": "#A63A6B",
+    "tint": "#F0E4E8"
   }
 ]

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#3B3FA8">
+  <!-- 读本 cover system v1 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.89 · 独特审美</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">SAY WHY YOU LIKE IT</text>
+
+  <!-- left: 32 references, sorted into four places -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".6">
+    <rect x="120" y="160" width="52" height="40"/><rect x="184" y="160" width="52" height="40"/><rect x="248" y="160" width="52" height="40"/><rect x="312" y="160" width="52" height="40"/>
+    <rect x="120" y="212" width="52" height="40"/><rect x="184" y="212" width="52" height="40"/><rect x="248" y="212" width="52" height="40"/><rect x="312" y="212" width="52" height="40"/>
+    <rect x="120" y="264" width="52" height="40"/><rect x="184" y="264" width="52" height="40"/><rect x="248" y="264" width="52" height="40"/><rect x="312" y="264" width="52" height="40"/>
+    <rect x="120" y="316" width="52" height="40"/><rect x="184" y="316" width="52" height="40"/><rect x="248" y="316" width="52" height="40"/><rect x="312" y="316" width="52" height="40"/>
+    <rect x="120" y="368" width="52" height="40"/><rect x="184" y="368" width="52" height="40"/><rect x="248" y="368" width="52" height="40"/><rect x="312" y="368" width="52" height="40"/>
+    <rect x="120" y="420" width="52" height="40"/><rect x="184" y="420" width="52" height="40"/><rect x="248" y="420" width="52" height="40"/><rect x="312" y="420" width="52" height="40"/>
+    <rect x="120" y="472" width="52" height="40"/><rect x="184" y="472" width="52" height="40"/><rect x="248" y="472" width="52" height="40"/><rect x="312" y="472" width="52" height="40"/>
+    <rect x="120" y="524" width="52" height="40"/><rect x="184" y="524" width="52" height="40"/><rect x="248" y="524" width="52" height="40"/><rect x="312" y="524" width="52" height="40"/>
+  </g>
+  <!-- marks: canon = filled, supporting = half, near-miss = dashed, drop = cross -->
+  <g fill="#1B2B26" fill-opacity=".7">
+    <circle cx="146" cy="180" r="6"/><circle cx="338" cy="232" r="6"/><circle cx="210" cy="284" r="6"/><circle cx="274" cy="336" r="6"/>
+    <circle cx="146" cy="388" r="6"/><circle cx="338" cy="440" r="6"/><circle cx="210" cy="492" r="6"/><circle cx="274" cy="544" r="6"/>
+  </g>
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".7">
+    <circle cx="210" cy="180" r="6"/><circle cx="146" cy="232" r="6"/><circle cx="338" cy="284" r="6"/><circle cx="210" cy="336" r="6"/>
+    <circle cx="274" cy="388" r="6"/><circle cx="146" cy="440" r="6"/><circle cx="338" cy="492" r="6"/><circle cx="146" cy="544" r="6"/>
+  </g>
+  <g fill="#1B2B26" fill-opacity=".7">
+    <path d="M210 174 A6 6 0 0 1 210 186 Z"/><path d="M146 226 A6 6 0 0 1 146 238 Z"/><path d="M338 278 A6 6 0 0 1 338 290 Z"/><path d="M210 330 A6 6 0 0 1 210 342 Z"/>
+    <path d="M274 382 A6 6 0 0 1 274 394 Z"/><path d="M146 434 A6 6 0 0 1 146 446 Z"/><path d="M338 486 A6 6 0 0 1 338 498 Z"/><path d="M146 538 A6 6 0 0 1 146 550 Z"/>
+  </g>
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".6" stroke-dasharray="2 2">
+    <circle cx="274" cy="180" r="6"/><circle cx="274" cy="232" r="6"/><circle cx="146" cy="284" r="6"/><circle cx="338" cy="336" r="6"/><circle cx="210" cy="440" r="6"/>
+  </g>
+  <g stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".55" stroke-linecap="round">
+    <path d="M334 176 L342 184 M342 176 L334 184"/>
+  </g>
+  <g font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">
+    <text x="120" y="140">32 REFERENCES</text>
+    <text x="120" y="592">CANON · SUPPORTING · NEAR-MISS · DROP</text>
+  </g>
+
+  <!-- middle: one design broken down into named parts -->
+  <rect x="470" y="200" width="230" height="330" fill="none" stroke="#1B2B26" stroke-width="1.8" stroke-opacity=".75"/>
+  <g stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".55" stroke-linecap="round">
+    <path d="M494 240 H600" stroke-width="4" stroke-opacity=".65"/>
+    <path d="M494 262 H640"/>
+    <rect x="494" y="290" width="182" height="110" fill="none"/>
+    <path d="M494 400 L548 346 L586 378 L622 330 L676 400" fill="none" stroke-opacity=".6"/>
+    <circle cx="640" cy="312" r="8" fill="none" stroke-opacity=".6"/>
+    <path d="M494 424 H620"/><path d="M494 444 H580"/><path d="M494 464 H604"/>
+    <rect x="494" y="486" width="64" height="22" rx="11" fill="none" stroke-width="1.8"/>
+  </g>
+  <!-- leader lines to labels -->
+  <g stroke="#1B2B26" stroke-width="1" stroke-opacity=".45">
+    <path d="M600 240 H724"/><path d="M676 345 H724"/><path d="M620 424 H724"/><path d="M558 497 H724"/>
+  </g>
+  <g font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2" fill="#1B2B26" fill-opacity=".65">
+    <text x="730" y="244">TYPE</text>
+    <text x="730" y="349">IMAGE</text>
+    <text x="730" y="428">LAYOUT</text>
+    <text x="730" y="501">ACTION</text>
+  </g>
+  <!-- flow arrows -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".45" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M392 365 H446"/><path d="M438 359 L446 365 L438 371"/>
+    <path d="M812 365 H866"/><path d="M858 359 L866 365 L858 371"/>
+  </g>
+
+  <!-- right: the rules file; accent = the rule written from a note -->
+  <path d="M890 170 H1040 L1080 210 V590 H890 Z" fill="none" stroke="#1B2B26" stroke-width="1.8" stroke-opacity=".75" stroke-linejoin="round"/>
+  <path d="M1040 170 V210 H1080" fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".6" stroke-linejoin="round"/>
+  <text x="908" y="206" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2" fill="#1B2B26" fill-opacity=".65">TASTE RULES</text>
+  <g stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".5" stroke-linecap="round">
+    <path d="M908 250 H1056"/><path d="M908 272 H1020"/>
+    <path d="M908 312 H1044"/><path d="M908 334 H1000"/>
+    <path d="M908 444 H1050"/><path d="M908 466 H1012"/>
+    <path d="M908 506 H1036"/><path d="M908 528 H990"/>
+  </g>
+  <g fill="#3B3FA8">
+    <rect x="908" y="376" width="148" height="4"/>
+    <rect x="908" y="396" width="104" height="4"/>
+  </g>
+  <path d="M1064 378 L1070 384 L1082 368" fill="none" stroke="#3B3FA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- the loop returns: notes from the next page go back into the rules -->
+  <path d="M985 590 C985 630 600 636 420 612" fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".4" stroke-dasharray="4 7" stroke-linecap="round"/>
+
+  <text x="60" y="710" font-family="Instrument Serif,serif" font-style="italic" font-size="30" fill="#1B2B26">Design taste: how to acquire it</text>
+  <text x="1140" y="710" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">Syed Ibrahim</text>
+</svg>

@@ -1924,5 +1924,26 @@
     "cover": "covers/pino-email-client-linear-agent.svg",
     "accent": "#A63A6B",
     "tint": "#F0E4E8"
+  },
+  {
+    "slug": "design-taste-how-to-acquire-it",
+    "title_zh": "喜欢哪里，要说得出来",
+    "title_en": "Design taste: how to acquire it",
+    "author": "Syed Ibrahim",
+    "author_role": "AI 产品设计师与设计工程师，现任福特（Ford）高级产品设计师；有 10 年以上设计经验，曾在 GameStop NFT 任产品设计负责人，此前在菲亚特克莱斯勒（Fiat Chrysler）工作",
+    "source": "https://www.syedibrahim.me/blog/how-to-acquire-design-taste",
+    "date": "2026-12-12",
+    "added": "2026-12-15",
+    "tags": [
+      "独特审美",
+      "品味",
+      "设计拆解",
+      "规则沉淀"
+    ],
+    "dek": "AI 能拆解设计，留下哪一部分要你自己决定",
+    "category": "独特审美",
+    "cover": "covers/design-taste-how-to-acquire-it.svg",
+    "accent": "#3B3FA8",
+    "tint": "#E5E7F2"
   }
 ]

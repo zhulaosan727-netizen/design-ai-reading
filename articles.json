@@ -1945,5 +1945,26 @@
     "cover": "covers/design-taste-how-to-acquire-it.svg",
     "accent": "#3B3FA8",
     "tint": "#E5E7F2"
+  },
+  {
+    "slug": "prompts-for-building-better-interfaces",
+    "title_zh": "短提示，要带证据回来",
+    "title_en": "Prompts for Building Better Interfaces",
+    "author": "Emil Kowalski",
+    "author_role": "设计工程师（Design Engineer），现运营面向设计师与工程师的「AI for UI」课程与技能库；曾在 Linear 和 Vercel 参与产品与营销界面的视觉设计，也是 Sonner、Vaul 等开源组件的作者",
+    "source": "https://aiforui.dev/prompts",
+    "date": "2026-12-12",
+    "added": "2026-12-16",
+    "tags": [
+      "提示词与 Skill",
+      "提示词",
+      "界面打磨",
+      "验收"
+    ],
+    "dek": "好提示词不写步骤，而是换个角度，并要求交出证据",
+    "category": "提示词与 Skill",
+    "cover": "covers/prompts-for-building-better-interfaces.svg",
+    "accent": "#C2611F",
+    "tint": "#F0E5E0"
   }
 ]

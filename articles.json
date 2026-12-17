@@ -1966,5 +1966,26 @@
     "cover": "covers/prompts-for-building-better-interfaces.svg",
     "accent": "#C2611F",
     "tint": "#F0E5E0"
+  },
+  {
+    "slug": "design-skill-from-repeated-ui-fixes",
+    "title_zh": "改过的毛病，别再改第二遍",
+    "title_en": "Can Your AI Agent Use Feedback From the Last Design Review?",
+    "author": "John Ma",
+    "author_role": "Factory 产品设计师，有前端工程背景，至今仍自己写代码；此前在 Meta、Apollo.io、Scale AI 设计 AI 产品，创办过帮助早期创业者验证想法的工作室 Quadratic，并撰写分享设计师 AI 工作流的通讯 AI Artifact（本文由 Ileana Marcut 在 UX + AI 通讯中访谈整理）",
+    "source": "https://ileanamarcut.substack.com/p/can-your-ai-agent-use-feedback",
+    "date": "2026-12-08",
+    "added": "2026-12-17",
+    "tags": [
+      "提示词与 Skill",
+      "设计 Skill",
+      "设计评审",
+      "设计 Lint"
+    ],
+    "dek": "反复出现的评审意见，写成 Agent 每次都会读的规则",
+    "category": "提示词与 Skill",
+    "cover": "covers/design-skill-from-repeated-ui-fixes.svg",
+    "accent": "#9C7A1C",
+    "tint": "#ECE7DE"
   }
 ]

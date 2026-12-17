@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#9C7A1C">
+  <!-- 读本 cover system v1 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.91 · 提示词与 SKILL</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">REPEATED NOTES BECOME RULES</text>
+
+  <!-- left: the same review note, repeated in separate chats that fade away -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-linejoin="round">
+    <g stroke-opacity=".7"><path d="M110 170 H290 V232 H150 L132 250 V232 H110 Z"/></g>
+    <g stroke-opacity=".5"><path d="M130 262 H310 V324 H170 L152 342 V324 H130 Z"/></g>
+    <g stroke-opacity=".34"><path d="M110 354 H290 V416 H150 L132 434 V416 H110 Z"/></g>
+    <g stroke-opacity=".2"><path d="M130 446 H310 V508 H170 L152 526 V508 H130 Z"/></g>
+  </g>
+  <!-- identical note content in each bubble: a nested card -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.3">
+    <g stroke-opacity=".7"><rect x="128" y="184" width="44" height="34"/><rect x="138" y="192" width="24" height="18"/></g>
+    <g stroke-opacity=".5"><rect x="148" y="276" width="44" height="34"/><rect x="158" y="284" width="24" height="18"/></g>
+    <g stroke-opacity=".34"><rect x="128" y="368" width="44" height="34"/><rect x="138" y="376" width="24" height="18"/></g>
+    <g stroke-opacity=".2"><rect x="148" y="460" width="44" height="34"/><rect x="158" y="468" width="24" height="18"/></g>
+  </g>
+  <g stroke="#1B2B26" stroke-width="1.4" stroke-linecap="round">
+    <g stroke-opacity=".6"><path d="M186 194 H272M186 208 H250"/></g>
+    <g stroke-opacity=".42"><path d="M206 286 H292M206 300 H270"/></g>
+    <g stroke-opacity=".28"><path d="M186 378 H272M186 392 H250"/></g>
+    <g stroke-opacity=".16"><path d="M206 470 H292M206 484 H270"/></g>
+  </g>
+  <text x="110" y="580" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">SAME NOTE · NEW CHAT · LOST AGAIN</text>
+
+  <!-- connectors: repeated notes converge into one rule -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".45" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M296 201 C370 201 380 330 440 352"/>
+    <path d="M316 293 C380 293 390 340 440 356"/>
+    <path d="M296 385 C370 385 380 372 440 364"/>
+    <path d="M316 477 C380 477 390 390 440 370"/>
+  </g>
+
+  <!-- middle: one written rule with an id -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.8" stroke-opacity=".78" stroke-linejoin="round">
+    <rect x="450" y="200" width="300" height="330"/>
+  </g>
+  <path d="M450 246 H750" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".5"/>
+  <text x="470" y="230" font-family="IBM Plex Mono,monospace" font-size="15" fill="#1B2B26" fill-opacity=".85">## layout-no-card-in-card</text>
+  <g stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".5" stroke-linecap="round">
+    <path d="M470 276 H640"/>
+    <path d="M470 300 H710"/>
+    <path d="M470 324 H690"/>
+    <path d="M470 348 H600"/>
+  </g>
+  <!-- bad / good pair -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".6">
+    <rect x="470" y="380" width="120" height="120"/>
+    <rect x="486" y="402" width="88" height="78"/>
+    <rect x="500" y="424" width="60" height="40"/>
+  </g>
+  <path d="M482 392 L578 488" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".55"/>
+  <g fill="none" stroke="#9C7A1C" stroke-width="2">
+    <rect x="610" y="380" width="120" height="120"/>
+    <path d="M626 424 H714"/>
+  </g>
+  <g stroke="#9C7A1C" stroke-width="1.6" stroke-opacity=".85" stroke-linecap="round">
+    <path d="M626 446 H700M626 466 H684"/>
+  </g>
+  <text x="470" y="370" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">BAD</text>
+  <text x="610" y="370" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2" fill="#9C7A1C">GOOD</text>
+  <text x="450" y="580" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">ONE RULE · WITH AN ID</text>
+
+  <!-- arrow to the check -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M750 365 H812"/><path d="M804 359 L812 365 L804 371"/>
+  </g>
+
+  <!-- right: lint gate that catches the mistake before review -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".7">
+    <rect x="830" y="236" width="260" height="258"/>
+  </g>
+  <text x="848" y="264" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">LINT</text>
+  <g font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26">
+    <text x="848" y="304" fill-opacity=".7">12  border-black/5</text>
+    <text x="848" y="334" fill-opacity=".7">27  Card &gt; Card</text>
+    <text x="848" y="364" fill-opacity=".7">41  size={24}</text>
+  </g>
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".65" stroke-linecap="round">
+    <path d="M1050 294 l10 10 M1060 294 l-10 10"/>
+    <path d="M1050 324 l10 10 M1060 324 l-10 10"/>
+    <path d="M1050 354 l10 10 M1060 354 l-10 10"/>
+  </g>
+  <path d="M848 392 H1072" stroke="#1B2B26" stroke-width="1.2" stroke-opacity=".35" stroke-dasharray="3 5"/>
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M850 440 l10 10 l20 -22"/>
+  </g>
+  <text x="894" y="446" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".7">fixed before review</text>
+  <text x="830" y="580" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">CHECKED BY CODE</text>
+
+  <text x="60" y="710" font-family="Instrument Serif,serif" font-style="italic" font-size="30" fill="#1B2B26">Can Your AI Agent Use Feedback From the Last Design Review?</text>
+  <text x="1140" y="710" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">UX + AI · John Ma</text>
+</svg>

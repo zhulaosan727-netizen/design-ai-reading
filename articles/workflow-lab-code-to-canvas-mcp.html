@@ -1,0 +1,139 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>先拉回画布，再动生产代码 · 读本</title><link rel="stylesheet" href="../assets/style.css"></head><body class="article" style="--tint:#E0EBE6">
+<section class="opening"><div class="t"><a class="mono" href="../index.html">← 读本 · 目录</a><div><div class="mono">No. 92 · AI 设计工作流 / Figma MCP / Codex / 原型</div><h1>先拉回画布，再动生产代码</h1><div class="en">Workflow lab: From existing code to editable designs with MCP</div></div>
+<dl class="meta mono"><dt>作者</dt><dd>Oscar Watson-Smith</dd><dt>身份</dt><dd>Figma 开发者布道师（Developer Advocate）；原软件工程师，曾任 Datadog 与 Vanta 解决方案架构师</dd><dt>日期</dt><dd>2026-12-14</dd><dt>原文</dt><dd><a href="https://www.figma.com/blog/workflow-lab-mcp/">figma.com/blog ↗</a></dd></dl><a class="readorig" href="https://www.figma.com/blog/workflow-lab-mcp/" target="_blank" rel="noopener">阅读原文 →</a></div>
+<figure class="cover"><img src="../covers/workflow-lab-code-to-canvas-mcp.svg" alt="Workflow lab: From existing code to editable designs with MCP 封面"></figure>
+</section>
+<article class="body">
+<p class="notice">深度精讲：这不是译文，而是编者按「直接用 AI 写代码时，为什么容易丢掉多页面流程的全局视角，以及怎样用 Figma MCP 把线上页面反向拉回画布重整」这个视角重写的讲解。原文是 Figma 开发者布道师 Oscar Watson-Smith 于 2026 年 12 月 14 日在 Figma 官方博客 Workflow Lab 栏目发布的实操案例《Workflow lab: From existing code to editable designs with MCP》，以虚构应用 Tally 的新手引导改版为例，演示了 Codex 结合 Figma MCP 与代码层（Code Layers）的完整往返流程；完整图文与视频请点上方「阅读原文」。</p>
+<nav class="toc"><div class="mono">本篇目录</div><ol>
+<li>三句话结论</li>
+<li>直接写代码的盲区：每页都对，连起来却断了</li>
+<li>五步反向回路：代码 → 画布 → 评论 → 原型 → 真代码</li>
+<li>最关键的一步：先打透一个样板页，再横向铺开</li>
+<li>把意见钉在画面上，而不是塞进终端长段落</li>
+<li>点击原型与代码层：两种验证分别测什么</li>
+<li>对照表：三种「设计与代码往返」方式怎么选</li>
+<li>可以直接用的四段提示词模板</li>
+<li>动工前的检查清单</li>
+<li>放到你自己的项目里</li>
+<li>原文的局限与边界</li>
+<li>和读本相关篇怎么排</li>
+</ol></nav>
+
+<h2>01 三句话结论</h2>
+<p><b>第一，直接在代码里逐页搭建产品，最先丢掉的是「流程感」。</b>单看每一个页面似乎都能跑，但一旦涉及分支跳转、信任建立和前后文衔接（比如新手引导里要求用户绑定银行账户），没有一张把所有页面摊平并排的画布，很难看清用户究竟在哪一步产生犹豫。</p>
+<p><b>第二，Figma MCP 让画布不再只是「出发点」，也可以成为已有代码的「返修台」。</b>你不需要为了改版把线上页面手工重画一遍：通过 Figma 的模型上下文协议（MCP，Model Context Protocol）服务器，可以让 Codex 直接把正在运行的应用页面抓进画布、排成序列、读懂你钉在具体元素上的评论，并直接在画布上改图、连原型。</p>
+<p><b>第三，动生产代码前，先把「结构」和「手感」分开验证。</b>先在画布里用一个样板页跑通视觉和信息架构，再横向复制到其他分支；接着用静态点击原型（clickable prototype）核对路径，再转成代码层（code layer）测表单校验、无障碍（accessibility）和动效，最后才把定稿后的 Figma 链接交回 Codex 改真实仓库。</p>
+
+<h2>02 直接写代码的盲区：每页都对，连起来却断了</h2>
+<p>现在用 AI 做产品的人，包括很多会写一点代码的设计师，都有一个共同经历：想法一来，直接打开 Codex 或 Cursor 在代码里开干，Figma 根本没打开，或者早就停留在三个月前的旧稿上。</p>
+<p>作者 Oscar 演示的案例就是一个典型现场。他虚构了一个叫 Tally 的网页应用——自动把用户的银行流水同步到 Google Sheets、Airtable 或 Notion。产品数据暴露了一个棘手问题：大量用户在新手引导流程（onboarding flow）走到「绑定银行账户」这一步时直接流失了。</p>
+<p>为什么会流失？并不是按钮坏了，而是前面几页是当初在代码里「一页一页孤立写出来」的：系统在没说清楚「连上之后，你的数据会在目标工具里长什么样、能省什么事」之前，就急着让用户交出银行权限。要修这种跨页面的信任断层，你必须同时看到绑定前、选择目标工具、预览效果、绑定后这整条链路，而不是在代码编辑器里一个组件一个组件地盲改。</p>
+<div class="note"><p>这个痛点在 AI 编程时代反而比以前更常见。代码生成越快，大家越容易跳过整体信息架构（IA），陷入「每次对话只盯当前屏幕」的隧道视野。画布的价值从来不只是画高保真切图，而是提供一张能把十个状态、三条分支同时摊开对比的空间桌面。</p></div>
+
+<h2>03 五步反向回路：代码 → 画布 → 评论 → 原型 → 真代码</h2>
+<p>以前遇到「代码已经领先于设计稿」，设计师通常只有两个憋屈的选择：要么硬着头皮把线上十几个页面在 Figma 里手工重描一遍，要么放弃画布直接在代码里硬改样式。这篇文章展示的是一条第三路径——让 Coding Agent 充当两边的搬运工和初稿手，完整走完五步：</p>
+<table>
+<tr><th>阶段</th><th>谁来动手</th><th>在做什么</th><th>产出物</th></tr>
+<tr><td>1. 抓取现状</td><td>Codex + Figma MCP（<code>generate_figma_design</code>）</td><td>直接抓取现有运行中的引导页，按流程顺序排进 Figma 画布</td><td>可编辑的现有页面画框序列</td></tr>
+<tr><td>2. 参照与批注</td><td>人（设计师/开发者）</td><td>把外部优秀引导页截图摆在旁边对照，再用评论工具在问题元素上逐点留批注</td><td>带坐标、带具体修改意图的画布评论</td></tr>
+<tr><td>3. 样板改版与横向铺开</td><td>Codex + Figma MCP</td><td>读取评论，先重做 Airtable 连接页；人确认后，把同一套布局推广到 Google Sheets、Notion 等页</td><td>风格统一的新版多分支页面</td></tr>
+<tr><td>4. 串联与真实感验证</td><td>Codex（连原型）→ Figma Agent（转 Code Layer）</td><td>先自动把所有分支连成点击原型，再一键转成画布上可运行的真代码原型</td><td>可测路径、校验、动效的交互原型</td></tr>
+<tr><td>5. 回写生产代码</td><td>Codex + 团队 PR 评审</td><td>把定稿后的 Figma 文件链接交给 Codex，对照设计决策修改真实业务代码并提 PR</td><td>进入生产仓库的正式变更</td></tr>
+</table>
+<p>整条链路里，最反直觉但最省力的设计是<b>「不急着写生产代码」</b>。即使你手里握着能直接改仓库的 Codex，也先让它在画布上低成本地推翻、重排、试错，等全流程真正顺眼了再落库。</p>
+
+<h2>04 最关键的一步：先打透一个样板页，再横向铺开</h2>
+<p>Tally 的新手引导包含多个分支：用户选 Airtable、选 Google Sheets、选 Notion，后续的配置页各不相同。面对这类多分支页面，新手最容易犯的错是一口气让 Agent「把整个引导流程全部重做」，结果往往是每页都泛泛而改、风格各自漂移。</p>
+<p>Oscar 的做法非常克制，也最符合资深设计师的习惯：<b>先锁死一个最具代表性的样板页（Airtable 连接页）</b>。在这个页面上，他先摆上自己收集的优秀产品引导页截图做横向比较——它们留了什么、删了什么、怎样建立信任？然后集中火力把 Airtable 页面的核心问题改透：不再只丢一张干巴巴的空表格，而是给用户展示绑定后真实的 Airtable 看板预览，让用户一眼看懂「连上银行卡后，我的账单会变成这样」。</p>
+<p>直到 Airtable 这一页经过几轮迭代、让人满意了，他才让 Codex 以它为母版，把同一套布局语言和预览结构套用到 Google Sheets 和 Notion 的连接页上。原本 Google Sheets 页只是一个简陋的普通表格，套用样板后，立刻变成了贴近真实表格界面的沉浸预览。</p>
+<div class="note"><p>「先打透一页，再横向复用」对控制 AI 产出质量极其有效。你把 80% 的审美判断和信息取舍集中在第一页上，第一页本身就成了后面十页最精准的视觉上下文（visual context），比写两千字规范更管用。</p></div>
+
+<h2>05 把意见钉在画面上，而不是塞进终端长段落</h2>
+<p>这一步里有一个很容易被忽略的细节：Oscar 并不是回到命令行里写一大段「把顶部左边第二个卡片删掉、把中间那块放大一点」，而是直接用 Figma 的评论（comment）工具点在画布的具体元素上留短句。原文里举了三个极短的例子：<code>"Remove this section"</code>（删掉这一块）、<code>"Only present two options for the user"</code>（只给用户呈现两个选项）、<code>"Increase the size of the hero section"</code>（放大首屏主视觉区）。</p>
+<p>评论留完，他在 Codex 里只发了一句极短的指令：让它根据已有设计上的评论去重做 Airtable 连接页。因为 Figma MCP 同时向 Agent 暴露了画框结构和对应坐标上的评论，Agent 无需猜测「你说的那个区块到底指哪一块」。</p>
+<p>这种空间锚定（spatial anchoring）带来两个直接好处：</p>
+<ul>
+<li><b>消灭指代歧义：</b>在纯文字对话里描述界面位置非常耗神，钉在元素上的评论天然自带上下文节点。</li>
+<li><b>允许批量攒批注：</b>你可以顺着用户的浏览顺序，一口气在页面上钉五六条不同颗粒度的修改意见，再让 Agent 一次消化，而不是改一句、等一分钟、再改下一句。</li>
+</ul>
+
+<h2>06 点击原型与代码层：两种验证分别测什么</h2>
+<p>页面画完之后，文章把验证切成了两层，没有混为一谈：</p>
+<table>
+<tr><th>验证方式</th><th>怎么做出来</th><th>擅长测什么</th><th>测不出来什么</th></tr>
+<tr><td>静态点击原型（Clickable Prototype）</td><td>让 Codex 自动串联所有画框，补齐不同分支的蓝线跳转</td><td>全局路径有没有死胡同、分支逻辑是否完整、信息承接是否顺畅</td><td>真实输入体验、表单报错反馈、键盘焦点与无障碍、细腻动效</td></tr>
+<tr><td>画布代码层（Code Layer）</td><td>框选定稿画框与原型连线，让 Figma Agent 一键转成真代码原型</td><td>表单校验状态（validation states）、无障碍（accessibility）、过渡动画与真实交互手感</td><td>真实后端接口延迟、复杂权限与线上脏数据</td></tr>
+<tr><td>生产代码 PR（Production）</td><td>把最终 Figma 文件链接交回 Codex，结合业务代码库实现并评审</td><td>真实业务数据、状态持久化、性能与兼容性</td><td>探索成本高，不适合用来推翻大的布局方向</td></tr>
+</table>
+<p>这两步的衔接很巧妙：先用低成本的原型连线确认「路都通了」，再把画框、连线和页面元数据一起喂给 Figma Agent 生成代码层，在同一张画布上直接点、直接填、直接发给团队体验。等交互手感也确认无误，再进真实仓库写生产代码。</p>
+
+<h2>07 对照表：三种「设计与代码往返」方式怎么选</h2>
+<p>结合现在常见的三种 AI 协作方式，什么时候该用本文这套「代码拉回画布」的反向回路？</p>
+<table>
+<tr><th>工作方式</th><th>典型路径</th><th>适合的场景</th><th>主要风险</th></tr>
+<tr><td>传统正向法</td><td>先在 Figma 画全套 → 写代码</td><td>全新产品 0→1、多方品牌视觉定调</td><td>后期改代码后设计稿迅速过期，维护两套真相源成本高</td></tr>
+<tr><td>纯代码盲改法</td><td>直接在 Codex / Cursor 里逐页改代码</td><td>单页微调、样式修补、逻辑明确的小功能</td><td>容易陷入单页视角，跨页面流程断层、信息重复或风格走散</td></tr>
+<tr><td>本文：MCP 反向回路</td><td>抓现有代码回画布 → 评论改样板 → 连原型/代码层 → 回写代码</td><td>已有线上代码需要重整体验（如新手引导、结账、多步表单）</td><td>需要配置 Figma MCP，且非常复杂的动态业务态抓取后仍需人工整理</td></tr>
+</table>
+
+<h2>08 可以直接用的四段提示词模板</h2>
+<p>原文里给出了几句非常简短的真实指令（例如 <code>"Capture the onboarding flow pages into Figma, and arrange them in sequence."</code>）。如果你要在自己的项目里复现这套回路，可以按下面四段直接套用，把方括号里的内容换成你的项目即可：</p>
+<pre><code># 1. 把现有代码页面抓回 Figma 画布排成序列
+使用 Figma MCP 的 generate_figma_design，抓取当前应用中 [新手引导 / 结账] 流程的所有页面，
+按用户的操作先后顺序横向排布在同一个 Figma 画布上，并在每个画框上方标注对应路由名称。
+
+# 2. 读取画布评论，先打透单个样板页
+读取 Figma 文件 [粘贴链接] 中 [Airtable 连接页] 画框上的全部评论，
+逐条落实这些修改意见，重做这一页的布局与信息层级。
+保留现有品牌色与字体，先不要改动其他分支页面。
+
+# 3. 以定稿样板为母版，横向铺开到兄弟页面
+以画布上已经确认的 [Airtable 连接页] 为设计母版，
+把同样的版式结构、预览区块和视觉层级应用到 [Google Sheets / Notion] 连接页上，
+并根据各自工具的数据形态替换预览内容，不要照抄同一张假表格。
+
+# 4. 串联分支原型，并准备转代码层验证
+在 Figma 画布上把更新后的全套 [新手引导] 页面连成可点击原型，
+覆盖用户选择不同分支与返回上一步的所有路径。
+（完成后在 Figma 画布框选全部画框与连线，对 Figma Agent 说：
+"Convert this onboarding flow to a code layer."）</code></pre>
+<div class="note"><p>注意第 3 段里补上的那句「根据各自工具的数据形态替换预览内容」。这是让 AI 做出「真产品感」而不是「复制粘贴感」的分水岭——结构统一，但内容必须说人话、贴合对应场景。</p></div>
+
+<h2>09 动工前的检查清单</h2>
+<ol class="check">
+<li>先明确这次改版解决的是哪个真实流失点或断点，不要为了「整理设计稿」而把全站所有页面一次性抓进画布。</li>
+<li>确认你的 Coding Agent（如 Codex、Cursor）已经连上 Figma MCP 服务器，并且有目标文件的读写权限。</li>
+<li>抓回画布后，先花 15 分钟把 3–5 个你欣赏的同类产品流程截图摆在画框上方，标出它们做对了什么、刻意省掉了什么。</li>
+<li>用 Figma 评论钉意见时，尽量一条评论只说一件事，且写成可观察的动作（删掉、合并、放大、只留两个选项），避免只写「不够高级」。</li>
+<li>先只改一个核心分支的样板页，确认方向无误后再让 Agent 批量推广到其余兄弟页面。</li>
+<li>静态原型重点查「分支有没有断头路」，代码层重点查「输入校验、空状态、键盘切换与动效节奏」。</li>
+<li>最后把定稿 Figma 链接交回 Coding Agent 改生产代码时，明确告知哪些是新增视觉规范、哪些沿用仓库里现有的组件库。</li>
+</ol>
+
+<h2>10 放到你自己的项目里</h2>
+<p><b>个人作品集或内容站改版：</b>如果你平时直接用 AI 写静态站，站内有首页、列表页、详情页、关于页四五种模板，很容易改着改着各页间距和标题气质不再统一。可以每隔一两个月用 MCP 把线上几个核心页面抓回画布并排摊开，一眼就能看出哪一页的视觉节奏跳戏，钉完评论改完再推回仓库。</p>
+<p><b>给家人或身边人做的移动端小工具：</b>这类工具最怕「开发者自己觉得顺，家人点两下就迷路」。把手机宽度的 4–5 个核心步骤抓到画布上串成原型，甚至转成代码层直接发链接让家人真机点一遍，比在代码里反复猜哪里不好用快得多。</p>
+<p><b>团队 B2B 产品的多步表单与引导流：</b>当产品已经上线、但数据发现某一步转化率骤降时，设计师和前端可以共用这一张「抓回来的画布」：先摆数据、摆竞品参考、钉评论达成共识，再让 Agent 出改版和交互原型，把评审前置到写生产代码之前。</p>
+
+<h2>11 原文的局限与边界</h2>
+<ol>
+<li><b>案例是虚构且相对轻量的应用：</b>Tally 的引导流程页面干净、状态简单；真实业务里经常存在需要登录态、复杂异步数据、长弹窗套娃的页面，自动抓取回画布后往往需要手工清理图层结构。</li>
+<li><b>没有展开「设计系统组件绑定」的细节：</b>把线上页面抓回画布后，生成的是可编辑画框，但它们是否自动关联到团队已有的 Figma 组件库和变量（Variables），原文没有深讲；如果团队对组件一致性要求很高，回写代码前仍要结合 Code Connect 或本地组件规范核对。</li>
+<li><b>依赖 Figma 生态内的较新能力：</b>Figma MCP 支持包括 Codex、Cursor 在内的 30 个客户端，但画布上的代码层（Code Layers）仍处于演进期，且代码层产出的原型代码并不直接等于可合并的生产代码，最后一步仍需结合真实代码库重新实现与评审。</li>
+<li><b>没有量化改版效果：</b>作为 Workflow Lab 的方法演示，文章展示的是「怎么顺畅跑通流程」，并没有真实上线后的留存提升数据。</li>
+</ol>
+
+<h2>12 和读本相关篇怎么排</h2>
+<table>
+<tr><th>篇目</th><th>它解决的问题</th><th>和本篇的分工</th></tr>
+<tr><td>No.35 设计与代码之间：用 Agent 保持两边同步</td><td>设计与代码双向联动的大框架</td><td>那一篇讲双向同步的整体原则，本篇聚焦「已有代码领先于设计稿」时的反向抓回与改版实战</td></tr>
+<tr><td>No.43 代码与画布来回走：用 Codex + Figma MCP 做前端</td><td>Codex 与 Figma MCP 的基础配合</td><td>那一篇偏重从设计到前端代码的搭建，本篇把方向倒过来，从现有代码抓回画布重整流程</td></tr>
+<tr><td>No.51 画布上并排试代码原型：Figma Code Layers 工作流</td><td>在画布上用代码层做交互探索</td><td>那一篇深挖 Code Layers 本身的用法，本篇展示它怎样接在静态原型之后、生产代码之前</td></tr>
+<tr><td>No.65 先让上下文到场</td><td>在动手前把散落资料聚到画布</td><td>那一篇用 Specs 聚拢文字与架构上下文，本篇用 MCP 把线上页面和竞品参考聚到画布</td></tr>
+<tr><td>No.91 改过的毛病，别再改第二遍</td><td>把重复出现的评审意见沉淀成长期规则</td><td>本篇用一次性画布评论推动单次流程改版；如果某类评论反复出现，就按 No.91 升格进你的设计 Skill</td></tr>
+</table>
+
+<p><a class="readorig" href="https://www.figma.com/blog/workflow-lab-mcp/" target="_blank" rel="noopener">阅读原文 →</a></p>
+</article>
+</body></html>

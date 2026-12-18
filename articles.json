@@ -1987,5 +1987,27 @@
     "cover": "covers/design-skill-from-repeated-ui-fixes.svg",
     "accent": "#9C7A1C",
     "tint": "#ECE7DE"
+  },
+  {
+    "slug": "workflow-lab-code-to-canvas-mcp",
+    "title_zh": "先拉回画布，再动生产代码",
+    "title_en": "Workflow lab: From existing code to editable designs with MCP",
+    "author": "Oscar Watson-Smith",
+    "author_role": "Figma 开发者布道师（Developer Advocate）；原软件工程师，曾任 Datadog 与 Vanta 解决方案架构师",
+    "source": "https://www.figma.com/blog/workflow-lab-mcp/",
+    "date": "2026-12-14",
+    "added": "2026-12-18",
+    "cover": "covers/workflow-lab-code-to-canvas-mcp.svg",
+    "tags": [
+      "Figma MCP",
+      "Codex",
+      "代码回画布",
+      "新手引导",
+      "Code Layers"
+    ],
+    "dek": "直接写代码常丢掉全局视角：用 Figma MCP 把线上页面抓回画布，评完、串好、跑通，再让 Codex 改生产代码。",
+    "category": "AI 设计工作流",
+    "accent": "#246E52",
+    "tint": "#E0EBE6"
   }
 ]

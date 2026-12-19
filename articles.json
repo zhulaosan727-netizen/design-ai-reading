@@ -2009,5 +2009,26 @@
     "category": "AI 设计工作流",
     "accent": "#246E52",
     "tint": "#E0EBE6"
+  },
+  {
+    "slug": "openai-intelligent-ui-chatgpt",
+    "title_zh": "把审美写进默认值，让 AI 临场拼界面",
+    "title_en": "How we built Intelligent UI in ChatGPT",
+    "author": "Andrew Chen & Ethan Kay",
+    "author_role": "OpenAI 技术团队成员（Members of Technical Staff），ChatGPT 响应系统与 Intelligent UI 核心构建者",
+    "source": "https://openai.com/index/how-we-built-intelligent-ui/",
+    "date": "2026-12-18",
+    "added": "2026-12-19",
+    "category": "独特审美",
+    "tags": [
+      "生成式 UI",
+      "组件默认值",
+      "OpenAI",
+      "设计系统"
+    ],
+    "dek": "OpenAI 拆解 ChatGPT 生成式界面底层：放弃死板卡片与裸 HTML，靠零配置好默认值原语让 AI 一次画对。",
+    "cover": "covers/openai-intelligent-ui-chatgpt.svg",
+    "accent": "#B8383B",
+    "tint": "#F1E4E3"
   }
 ]

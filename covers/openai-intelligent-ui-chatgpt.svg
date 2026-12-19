@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#B8383B">
+  <!-- 读本 cover system v1 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.93 · 独特审美</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">DEFAULTS THAT COMPOSE</text>
+
+  <!-- Left top: rigid prebuilt cards (too inflexible) -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".42">
+    <rect x="110" y="180" width="184" height="62"/>
+    <rect x="110" y="254" width="184" height="62"/>
+    <path d="M128 205 H214 M128 222 H186 M128 279 H214 M128 296 H186" stroke-opacity=".35"/>
+    <rect x="252" y="198" width="24" height="24" stroke-opacity=".5"/>
+    <path d="M258 204 L270 216 M270 204 L258 216" stroke-opacity=".5"/>
+    <rect x="252" y="272" width="24" height="24" stroke-opacity=".5"/>
+    <path d="M258 278 L270 290 M270 278 L258 290" stroke-opacity=".5"/>
+  </g>
+  <text x="110" y="166" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">RIGID CARDS</text>
+
+  <!-- Left bottom: sprawling raw HTML soup (too slow & noisy) -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".42">
+    <rect x="110" y="406" width="184" height="142" stroke-dasharray="4 4"/>
+    <rect x="122" y="422" width="92" height="58"/>
+    <rect x="164" y="446" width="114" height="66"/>
+    <rect x="134" y="484" width="84" height="48"/>
+    <path d="M132 438 H198 M176 464 H262 M176 480 H244 M144 504 H206" stroke-opacity=".35"/>
+  </g>
+  <text x="110" y="392" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">RAW INLINE HTML</text>
+
+  <!-- Subtle converging paths from left extremes toward center primitives -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-dasharray="4 5" stroke-opacity=".35">
+    <path d="M294 248 C346 248, 356 320, 404 342"/>
+    <path d="M294 476 C346 476, 356 410, 404 388"/>
+  </g>
+
+  <!-- Center hero motif (accent): Default-styled low-level primitives -->
+  <text x="416" y="218" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#B8383B">PRIMITIVES · DEFAULTS</text>
+  <g fill="none" stroke="#B8383B" stroke-width="2">
+    <!-- 2x2 grid of modular primitives -->
+    <rect x="416" y="238" width="86" height="86"/>
+    <rect x="514" y="238" width="86" height="86"/>
+    <rect x="416" y="336" width="86" height="86"/>
+    <rect x="514" y="336" width="86" height="86"/>
+  </g>
+  <!-- minimal inner glyphs for box, text, control, state -->
+  <g fill="none" stroke="#B8383B" stroke-width="1.5" stroke-opacity=".85">
+    <!-- box -->
+    <rect x="434" y="256" width="50" height="50" stroke-dasharray="3 3"/>
+    <!-- text -->
+    <path d="M532 264 H582 M532 281 H572 M532 298 H558"/>
+    <!-- control (slider) -->
+    <path d="M432 379 H486"/>
+    <circle cx="468" cy="379" r="6" fill="#B8383B"/>
+    <!-- state (loop) -->
+    <circle cx="557" cy="379" r="18"/>
+    <circle cx="557" cy="379" r="4" fill="#B8383B"/>
+  </g>
+  <!-- Outer baseline frame ticks around primitives -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".45">
+    <path d="M406 238 V228 H416 M600 228 H610 V238 M406 422 V432 H416 M600 432 H610 V422"/>
+  </g>
+  <text x="508" y="458" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">BOX · TEXT · STATE · JSX</text>
+
+  <!-- Streaming arrow from primitives to bespoke composed UI -->
+  <g fill="none" stroke="#B8383B" stroke-width="2.2" stroke-linecap="round">
+    <path d="M610 330 H696"/>
+    <path d="M686 322 L698 330 L686 338"/>
+  </g>
+  <text x="654" y="314" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2" fill="#B8383B">STREAM</text>
+
+  <!-- Right: Composed bespoke native interface (streaming + interactive) -->
+  <text x="716" y="166" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">BESPOKE NATIVE UI</text>
+  <g fill="none" stroke="#1B2B26" stroke-width="1.8" stroke-opacity=".8">
+    <rect x="716" y="180" width="364" height="368"/>
+    <path d="M716 212 H1080" stroke-opacity=".35"/>
+  </g>
+  <!-- window dots -->
+  <g fill="#1B2B26" fill-opacity=".45">
+    <circle cx="736" cy="196" r="3"/>
+    <circle cx="750" cy="196" r="3"/>
+    <circle cx="764" cy="196" r="3"/>
+  </g>
+  <!-- Top half: two side-by-side comparison cards -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".75">
+    <rect x="740" y="232" width="150" height="122"/>
+    <rect x="906" y="232" width="150" height="122"/>
+    <path d="M758 260 H832 M758 282 H866 M758 302 H846 M758 326 H812" stroke-opacity=".55"/>
+    <path d="M924 260 H998 M924 282 H1032 M924 302 H1014 M924 326 H980" stroke-opacity=".55"/>
+  </g>
+  <!-- Middle: live interactive slider (accented, usable while streaming) -->
+  <g fill="none" stroke="#B8383B" stroke-width="2">
+    <rect x="740" y="374" width="316" height="58"/>
+    <path d="M766 403 H1030" stroke-opacity=".35" stroke-width="2"/>
+    <path d="M766 403 H936" stroke-width="2.6"/>
+    <circle cx="936" cy="403" r="8" fill="#E6E6E6" stroke="#B8383B" stroke-width="2.4"/>
+  </g>
+  <text x="1030" y="392" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#B8383B">LIVE STATE</text>
+
+  <!-- Bottom quarter: still streaming in (dashed incomplete block) -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-dasharray="5 5" stroke-opacity=".45">
+    <rect x="740" y="452" width="316" height="72"/>
+    <path d="M760 478 H964 M760 498 H892" stroke-dasharray="none" stroke-opacity=".4"/>
+  </g>
+  <!-- streaming cursor bar -->
+  <rect x="900" y="489" width="6" height="16" fill="#B8383B"/>
+
+  <!-- footer -->
+  <text x="60" y="714" font-family="Instrument Serif,serif" font-style="italic" font-size="30" fill="#1B2B26">How we built Intelligent UI in ChatGPT</text>
+  <text x="1140" y="714" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">OPENAI</text>
+</svg>

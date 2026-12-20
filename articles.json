@@ -2030,5 +2030,27 @@
     "cover": "covers/openai-intelligent-ui-chatgpt.svg",
     "accent": "#B8383B",
     "tint": "#F1E4E3"
+  },
+  {
+    "slug": "morphing-icons-with-claude",
+    "title_zh": "给 AI 立三条线的规矩，图标才会真正变形",
+    "title_en": "Morphing icons with Claude",
+    "author": "Benji Taylor",
+    "author_role": "SpaceX 旗下 X 与 SpaceXSI 设计负责人；前 Base 设计负责人、Family 钱包创始人，开源工具 Agentation / Stageshow 作者",
+    "source": "https://benji.org/morphing-icons-with-claude",
+    "date": "2026-01-13",
+    "added": "2026-12-20",
+    "tags": [
+      "动效",
+      "约束",
+      "微交互",
+      "Claude Code",
+      "品味"
+    ],
+    "dek": "AI 默认只会写淡入淡出；把图标硬约束成三条线段，它才开始懂什么是真正的物理变形。",
+    "category": "AI 设计工作流",
+    "cover": "covers/morphing-icons-with-claude.svg",
+    "accent": "#245B9E",
+    "tint": "#E2E9F1"
   }
 ]

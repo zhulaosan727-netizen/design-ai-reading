@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#245B9E">
+  <!-- 读本 cover system v1 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1"><path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/></g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.94 · AI 设计工作流</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">THREE LINES · ANY ICON</text>
+
+  <!-- Left: Source primitive (Hamburger = 3 parallel lines in coordinate box) -->
+  <text x="128" y="196" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">01 · SAME TOPOLOGY</text>
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".35">
+    <rect x="128" y="218" width="184" height="184" stroke-dasharray="4 4"/>
+    <path d="M220 218 V402 M128 310 H312" stroke-opacity=".16"/>
+  </g>
+  <!-- 3 crisp horizontal bars -->
+  <g stroke="#1B2B26" stroke-width="2.4" stroke-linecap="round" stroke-opacity=".78">
+    <line x1="168" y1="274" x2="272" y2="274"/>
+    <line x1="168" y1="310" x2="272" y2="310"/>
+    <line x1="168" y1="346" x2="272" y2="346"/>
+  </g>
+  <g fill="#1B2B26" fill-opacity=".55">
+    <circle cx="168" cy="274" r="3"/><circle cx="272" cy="274" r="3"/>
+    <circle cx="168" cy="310" r="3"/><circle cx="272" cy="310" r="3"/>
+    <circle cx="168" cy="346" r="3"/><circle cx="272" cy="346" r="3"/>
+  </g>
+  <text x="220" y="432" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">EXACTLY 3 SVG LINES</text>
+
+  <!-- Subtle trajectory guides from left into center morph field -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.3" stroke-dasharray="4 5" stroke-opacity=".3">
+    <path d="M312 274 C368 274, 386 242, 444 252"/>
+    <path d="M312 310 C368 310, 392 356, 466 364"/>
+    <path d="M312 346 C368 346, 398 440, 488 446"/>
+  </g>
+
+  <!-- Center hero motif (accent #245B9E): Coordinate morphing + rotation ring -->
+  <text x="600" y="158" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2.5" fill="#245B9E">COORDINATE MORPH · ROTATION GROUP</text>
+
+  <!-- Outer rotation reference circle & angle ticks (45° / 90°) -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.3" stroke-opacity=".28">
+    <circle cx="600" cy="375" r="186"/>
+    <circle cx="600" cy="375" r="132" stroke-dasharray="4 6"/>
+    <!-- 90 deg and 45 deg radial ticks -->
+    <path d="M600 179 V199 M600 551 V571 M404 375 H424 M776 375 H796"/>
+    <path d="M462 237 L476 251 M738 237 L724 251 M462 513 L476 499 M738 513 L724 499"/>
+  </g>
+
+  <!-- Ghost intermediate states of the 3 lines (thin ink) -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-linecap="round" stroke-opacity=".22">
+    <!-- intermediate step 1 -->
+    <line x1="518" y1="316" x2="672" y2="338"/>
+    <line x1="528" y1="372" x2="664" y2="372"/>
+    <line x1="538" y1="428" x2="652" y2="404"/>
+    <!-- intermediate step 2 -->
+    <line x1="534" y1="292" x2="684" y2="366"/>
+    <line x1="516" y1="380" x2="684" y2="378"/>
+    <line x1="548" y1="454" x2="668" y2="394"/>
+  </g>
+
+  <!-- Accented rotation arc (90° rotation group cue) -->
+  <g fill="none" stroke="#245B9E" stroke-width="1.8" stroke-linecap="round">
+    <path d="M600 189 A186 186 0 0 1 786 375"/>
+    <path d="M778 364 L786 376 L794 364"/>
+  </g>
+  <text x="752" y="242" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#245B9E">90° / 45°</text>
+
+  <!-- HERO ACCENT: 3 morphing lines forming an Arrow / Check dynamic geometry -->
+  <g fill="none" stroke="#245B9E" stroke-width="3.2" stroke-linecap="round">
+    <!-- line 1: shaft -->
+    <line x1="484" y1="375" x2="704" y2="375"/>
+    <!-- line 2: upper wing -->
+    <line x1="636" y1="307" x2="704" y2="375"/>
+    <!-- line 3: lower wing -->
+    <line x1="636" y1="443" x2="704" y2="375"/>
+  </g>
+  <!-- Endpoint nodes & collapsed center point indicator -->
+  <g fill="#E6E6E6" stroke="#245B9E" stroke-width="2.2">
+    <circle cx="484" cy="375" r="5"/>
+    <circle cx="704" cy="375" r="5.5"/>
+    <circle cx="636" cy="307" r="5"/>
+    <circle cx="636" cy="443" r="5"/>
+  </g>
+  <!-- Center collapsed-point marker (x1:7, y1:7) -->
+  <circle cx="600" cy="375" r="4" fill="#245B9E" fill-opacity=".25" stroke="#245B9E" stroke-width="1.4" stroke-dasharray="2 2"/>
+  <text x="600" y="600" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">UNUSED LINE → COLLAPSE TO (7,7)</text>
+
+  <!-- Trajectory guides from center to right target states -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.3" stroke-dasharray="4 5" stroke-opacity=".3">
+    <path d="M786 306 C824 294, 838 264, 868 264"/>
+    <path d="M786 444 C824 456, 838 486, 868 486"/>
+  </g>
+
+  <!-- Right: 2x2 Target states (all strictly 3 lines or 2 lines + collapsed center dot) -->
+  <text x="876" y="196" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">02 · 21 TARGET STATES</text>
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".42">
+    <rect x="876" y="218" width="96" height="96"/>
+    <rect x="984" y="218" width="96" height="96"/>
+    <rect x="876" y="326" width="96" height="96"/>
+    <rect x="984" y="326" width="96" height="96"/>
+  </g>
+  <!-- Box 1: Cross (2 lines + collapsed center) -->
+  <g stroke="#1B2B26" stroke-width="2.2" stroke-linecap="round" stroke-opacity=".78">
+    <line x1="902" y1="244" x2="946" y2="288"/>
+    <line x1="946" y1="244" x2="902" y2="288"/>
+  </g>
+  <circle cx="924" cy="266" r="2.5" fill="#245B9E"/>
+  <!-- Box 2: Play triangle (3 lines) -->
+  <g stroke="#1B2B26" stroke-width="2.2" stroke-linecap="round" stroke-opacity=".78">
+    <line x1="1014" y1="242" x2="1014" y2="290"/>
+    <line x1="1014" y1="242" x2="1056" y2="266"/>
+    <line x1="1014" y1="290" x2="1056" y2="266"/>
+  </g>
+  <!-- Box 3: Checkmark (2 lines + collapsed center) -->
+  <g stroke="#1B2B26" stroke-width="2.2" stroke-linecap="round" stroke-opacity=".78">
+    <line x1="898" y1="376" x2="916" y2="394"/>
+    <line x1="916" y1="394" x2="950" y2="354"/>
+  </g>
+  <circle cx="924" cy="374" r="2.5" fill="#245B9E"/>
+  <!-- Box 4: Pause (2 parallel bars + collapsed center) -->
+  <g stroke="#1B2B26" stroke-width="2.2" stroke-linecap="round" stroke-opacity=".78">
+    <line x1="1020" y1="350" x2="1020" y2="398"/>
+    <line x1="1044" y1="350" x2="1044" y2="398"/>
+  </g>
+  <circle cx="1032" cy="374" r="2.5" fill="#245B9E"/>
+
+  <!-- Sequencer strip below right 2x2 -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".5">
+    <rect x="876" y="446" width="204" height="44"/>
+    <path d="M910 446 V490 M944 446 V490 M978 446 V490 M1012 446 V490 M1046 446 V490" stroke-opacity=".28"/>
+  </g>
+  <rect x="944" y="446" width="34" height="44" fill="#245B9E" fill-opacity=".14" stroke="#245B9E" stroke-width="1.6"/>
+  <text x="978" y="514" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2" fill="#1B2B26" fill-opacity=".55">CUSTOM SEQUENCER</text>
+
+  <!-- footer -->
+  <text x="60" y="714" font-family="Instrument Serif,serif" font-style="italic" font-size="30" fill="#1B2B26">Morphing icons with Claude</text>
+  <text x="1140" y="714" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">BENJI.ORG</text>
+</svg>

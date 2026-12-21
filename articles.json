@@ -2052,5 +2052,27 @@
     "cover": "covers/morphing-icons-with-claude.svg",
     "accent": "#245B9E",
     "tint": "#E2E9F1"
+  },
+  {
+    "slug": "speculative-design-unreasonable-times",
+    "title_zh": "把界面做厚：AI 时代别再用聊天框糊弄复杂问题",
+    "title_en": "Speculative Design in Unreasonable Times",
+    "author": "Maggie Appleton",
+    "author_role": "GitHub Next 高级研究工程师（设计师 / 设计工程师）；前科研工具创始设计师，知名独立设计写作者与可视化思考者",
+    "source": "https://maggieappleton.com/unreasonable-times",
+    "date": "2026-12-09",
+    "added": "2026-12-21",
+    "tags": [
+      "厚界面",
+      "思辨设计",
+      "反聊天框",
+      "可塑软件",
+      "编排模式"
+    ],
+    "dek": "算力越便宜，界面越该做厚：别把人类困在纯文本聊天框里，用廉价 Agent 劳动力造专属可视化界面。",
+    "category": "独特审美",
+    "cover": "covers/speculative-design-unreasonable-times.svg",
+    "accent": "#6D3B8E",
+    "tint": "#EBE5EF"
   }
 ]

@@ -2074,5 +2074,27 @@
     "cover": "covers/speculative-design-unreasonable-times.svg",
     "accent": "#6D3B8E",
     "tint": "#EBE5EF"
+  },
+  {
+    "slug": "matt-ai-cant-see",
+    "title_zh": "AI 会描述画面，却还不会看见",
+    "title_en": "AI can’t see (yet)",
+    "author": "Matt Ström-Awn",
+    "author_role": "设计师、设计领导者与写作者；曾任 Stripe 设计总监、Copilot Money 设计负责人，W3C Design Tokens 社区组成员",
+    "source": "https://mattstromawn.com/writing/ai-cant-see/",
+    "date": "2026-12-19",
+    "added": "2026-12-22",
+    "tags": [
+      "视觉推理",
+      "感知机制",
+      "AI 评审",
+      "格式塔",
+      "世界模型"
+    ],
+    "dek": "模型擅长说出一张图「看起来怎样」，却不擅长推理空间关系；界面「对不对」，暂时还得由人眼来判断。",
+    "category": "独特审美",
+    "cover": "covers/matt-ai-cant-see.svg",
+    "accent": "#0F6E78",
+    "tint": "#DFEAEC"
   }
 ]

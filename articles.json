@@ -2096,5 +2096,27 @@
     "cover": "covers/matt-ai-cant-see.svg",
     "accent": "#0F6E78",
     "tint": "#DFEAEC"
+  },
+  {
+    "slug": "design-is-more-than-code",
+    "title_zh": "设计不止于代码：别让直接出稿吞掉思考",
+    "title_en": "Design is more than code",
+    "author": "Karri Saarinen",
+    "author_role": "Linear 联合创始人兼 CEO；曾任 Airbnb 首席设计师、Coinbase 设计系统负责人",
+    "source": "https://linear.app/now/design-is-more-than-code",
+    "date": "2025-12-19",
+    "added": "2026-12-23",
+    "tags": [
+      "问题定义",
+      "概念阶段",
+      "AI 工作流",
+      "设计意图",
+      "产品工艺"
+    ],
+    "dek": "直接用 AI 写进生产代码看似更快，却会悄悄蒸发「为什么做」的思考；好设计仍要走通问题、概念、执行三层。",
+    "category": "AI 设计工作流",
+    "cover": "covers/design-is-more-than-code.svg",
+    "accent": "#5A7A2E",
+    "tint": "#E5EAE0"
   }
 ]

@@ -1,0 +1,139 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>设计不止于代码：别让直接出稿吞掉思考 · 读本</title><link rel="stylesheet" href="../assets/style.css"></head><body class="article" style="--tint:#E5EAE0">
+<section class="opening"><div class="t"><a class="mono" href="../index.html">← 读本 · 目录</a><div><div class="mono">No. 97 · AI 设计工作流 / 问题定义 / 概念阶段 / 设计意图</div><h1>设计不止于代码：别让直接出稿吞掉思考</h1><div class="en">Design is more than code</div></div>
+<dl class="meta mono"><dt>作者</dt><dd>Karri Saarinen</dd><dt>身份</dt><dd>Linear 联合创始人兼 CEO；曾任 Airbnb 首席设计师、Coinbase 设计系统负责人</dd><dt>日期</dt><dd>2025-12-19</dd><dt>原文</dt><dd><a href="https://linear.app/now/design-is-more-than-code">linear.app/now ↗</a></dd></dl><a class="readorig" href="https://linear.app/now/design-is-more-than-code" target="_blank" rel="noopener">阅读原文 →</a></div>
+<figure class="cover"><img src="../covers/design-is-more-than-code.svg" alt="Design is more than code 封面"></figure>
+</section>
+<article class="body">
+
+<p>AI 编程工具普及以后，设计圈每隔几周就会重新吵起同一个问题：设计师到底该不该直接用代码做设计？支持者说，代码才是软件最终的真相（truth），画静态稿纯属浪费时间；反对者说，过早进入代码会被工程约束锁死。Linear 联合创始人兼 CEO Karri Saarinen 在这篇随笔里，先把这场争论往上一层抬：<strong>只盯着「该不该写代码」和「用什么工具」，其实把设计问题看窄了。</strong></p>
+
+<p>他真正担心的不是代码本身，也不是 AI 工具本身，而是一种正在蔓延的组织惯性——当「直接把想法生成进生产代码」变成默认流程，团队里留给<strong>质疑问题、探索概念、明确意图</strong>的空间就会悄悄蒸发。交付越来越快，但真正深思熟虑、有辨识度的产品却越来越少。</p>
+
+<div class="note"><p><strong>编者点评：</strong>这篇非常适合已经用 AI 独立搭过站点、又在复杂 B2B/企业级产品里做 UX 的设计师。它不反 AI，也不反代码——Karri 自己就在用 AI 代理写工具、搭原型。但它戳破了一个很隐蔽的陷阱：AI 降低了「做出来」的成本，却没有自动替你回答「为什么做、做成什么形态」。如果你发现自己用 AI 一小时改出十版页面、却越改越像普通模板，问题往往出在跳过了前两层思考。</p></div>
+
+<h2>1 为什么「要不要写代码」是个伪焦点</h2>
+
+<p>Karri 开篇指出，关于设计的讨论之所以容易吵成两极，是因为大家嘴里的「设计」根本不是同一件事。设计受产品类型、行业约束、客户背景和设计师个人特长的影响极大：</p>
+
+<ul>
+<li><strong>消费级产品（Consumer products）：</strong>用户动机难以预测，往往需要尽快把东西做出来做真实验证。</li>
+<li><strong>B2B 与企业级产品（Enterprise software）：</strong>业务语境更厚、干系人更多、可靠性与清晰度要求极高，很多关键决策恰恰来自对业务上下文的深挖，而不是先画一个按钮再说。</li>
+<li><strong>个人与团队环境：</strong>偏视觉的设计师习惯先用画面开路，懂代码的设计师会更早进入代码；哪怕是整天写代码的工程师，做复杂系统时也会先离开编辑器，去画架构图、权衡取舍（Tradeoffs）。</li>
+</ul>
+
+<p>因此，把所有设计都强行「大一统」进代码，并不是进步。真正要追问的是：在 AI 让执行变得极便宜的今天，<strong>设计师对产品最不可替代的贡献到底是什么？</strong>Karri 给出的回答很干脆：不是把按钮摆到屏幕上，而是看清问题、定出方向，让今天上线的每一个功能都成为通向产品愿景的审慎一步。</p>
+
+<h2>2 好设计的三层结构：问题、概念、执行</h2>
+
+<p>Karri 把自己的设计实践拆成三层——它们不是死板的瀑布流，而是不同抽象层级之间的来回移动。你可以先用下面这张对照表，看清每一层的核心任务与 AI 时代的常见失误：</p>
+
+<table>
+<tr><th>层级</th><th>核心问题</th><th>主要产出</th><th>AI 时代最容易踩的坑</th></tr>
+<tr><td><strong>第一层：设计问题（Designing the problem）</strong></td><td>这是真问题吗？不做会怎样？谁定义的？</td><td>一句各方对齐的问题陈述 + 干系人清单</td><td>把老板或需求文档里的「做个 XX 功能」当成前提，直接让 AI 生成页面</td></tr>
+<tr><td><strong>第二层：概念阶段（Conceptual stage）</strong></td><td>这个功能在产品体系里应该长成什么「形态」？</td><td>2–3 种结构方向对比 + 明确选定的设计意图</td><td>跳过形态推演，任由模型套用训练数据里最常见的默认交互（比如千篇一律的卡片列表或弹窗）</td></tr>
+<tr><td><strong>第三层：执行阶段（Execution stage）</strong></td><td>落在真实材料里怎么交互、怎么处理边界？</td><td>一次性草图代码、可运行原型、生产实现</td><td>在没有前两层上下文的情况下盲目迭代，看起来一直在优化，实际在朝无人选择的方向漂移</td></tr>
+</table>
+
+<h2>3 第一层：先质疑问题，再谈解法</h2>
+
+<p>Karri 提到一个在企业级项目里极其常见的现象：<strong>设计评审反复拉锯、方案越改越臃肿，往往不是因为设计做得不好，而是房间里的人脑子里装着不同的问题。</strong>当问题没对齐，最终方案就会变成好几个问题的折中拼盘，谁都不满意。</p>
+
+<p>他在实操中只用两个极朴素的动作来破局：</p>
+
+<ol>
+<li><strong>用自己的话把问题写下来：</strong>不照抄需求标题，而是写清现状痛点、不做会怎样、为什么现在必须做，同时列清所有关键干系人（Stakeholders）。</li>
+<li><strong>每次展示方案前，先复述问题：</strong>注意观察听众的反应。一旦有人皱眉、打断或补充「其实我们真正想解决的是……」，立刻停下方案讨论，先把问题重新对齐。</li>
+</ol>
+
+<p>举一个企业级场景的例子：假设产品经理提了一句「给会议调度后台加一个多维筛选栏」。如果你直接打开 AI 写代码，十分钟就能吐出一个带 8 个下拉框、日期区间和标签多选的漂亮筛选条。但如果你先追问一句「调度员每天到底在找什么」，很可能会发现他们 80% 的时间只是想看「接下来两小时内有冲突或设备异常的会议室」——真正该做的不是万能筛选器，而是一个默认高亮异常状态的「今日风险视图」。<strong>问题定偏了，AI 跑得越快，离好产品越远。</strong></p>
+
+<h2>4 第二层：用 Linear「Projects」看懂什么是概念阶段</h2>
+
+<p>问题对齐之后，不要急着调像素或写生产组件，先做<strong>概念阶段（Conceptual stage）</strong>的形态推演。Karri 拿 Linear 自己设计 <strong>Projects（项目）</strong> 功能的过程当案例，把这一步讲得非常透彻。</p>
+
+<p>团队很早就知道软件公司需要「项目」功能，但他们没有直接画列表页，而是先回到本质追问：公司为什么需要把任务打包成项目，而不是一条条接着做？研究下来，项目的本质是组织管理工作流的自然抽象，承载着<strong>归属（Ownership）、跨团队协作、可预期性（Predictability）与可见性（Visibility）</strong>。在 Linear 的产品愿景里，产品是由项目交付出来的，团队围绕项目运转、上线时也按项目庆祝——它可能是工作中最重要的核心单位。</p>
+
+<p>看清这一层之后，Linear 在不碰屏幕像素的前提下，先比较了三种完全不同的概念形态：</p>
+
+<table>
+<tr><th>概念形态</th><th>底层抽象</th><th>优点</th><th>为什么 Linear 没选 / 选了它</th></tr>
+<tr><td><strong>巨型任务 + 子任务</strong></td><td>Project 只是大一点的 Issue</td><td>数据结构最省事，复用现有列表</td><td>模糊了「执行动作」和「阶段目标」的边界，难以承载进度与路线图</td></tr>
+<tr><td><strong>文件夹 / 标签集合</strong></td><td>Project 是 Issue 的松散分组</td><td>灵活，一条任务可归入多个标签</td><td>把核心交付单位降级成了分类标签，承载不了状态、决策背景与时间线</td></tr>
+<tr><td><strong>独立一等实体（First-class entity）</strong></td><td>Project 与 Issue 并列且关联</td><td>拥有独立形态，可清晰表达状态、原因、用户反馈、优先级与更大计划的关联</td><td><strong>最终选定：</strong>最符合「项目是组织核心工作单元」的产品愿景</td></tr>
+</table>
+
+<p>注意看这个决策的分量：一旦选定「独立一等实体」，后面所有的导航层级、详情页结构、时间线视图、权限模型都会顺理成章地长出来；而且这个阶段可以用文字、草纸、白板、设计工具，也可以用极轻的草图代码——<strong>媒介不重要，重要的是在被工程细节绑架之前，先选定服务于愿景的形态。</strong></p>
+
+<h2>5 第三层：用 LLM 的语言重新理解「前期设计」与「代码执行」</h2>
+
+<p>等方向足够笃定，才进入<strong>执行阶段（Execution stage）</strong>。Karri 并不排斥代码——相反，他认为贴近最终材料（Code）来把概念做成真东西至关重要；在动手过程中，材料「反推（fights back）」时，设计师甚至要带着新发现回到前面修正概念。他也特别肯定用<strong>一次性草图代码（Throwaway code）</strong>或自建小工具去探索，因为甩掉了生产代码的包袱，代码本身也能成为低成本的探索媒介。</p>
+
+<p>整篇文章最点睛的一段，是 Karri 用大语言模型（LLM）的工作方式给三层结构做了一个精准类比：</p>
+
+<blockquote>「Think of it in LLM terms. The design work you do before is the goal, context, and prompt you’re building for the agent to address the problem. The execution work is where you guide the agent through specific decisions.」<br>——Karri Saarinen，《Design is more than code》</blockquote>
+
+<p>把这句话翻译成每天用 AI 写界面的实战逻辑，就是：</p>
+
+<ul>
+<li><strong>问题定义 + 概念推演 = 给 AI 代理准备的「目标、上下文与系统提示词」。</strong>你前期想得越透，代理的第一版产出就越有独特骨相，而不是泛泛的「AI 味模板」。</li>
+<li><strong>代码执行 = 在真实材料里引导代理做具体决策。</strong>当代理生成出可交互页面，遇到文案溢出、状态切换卡顿、布局失衡这些材料阻力时，你手里有前两层积累的判断依据，知道哪些地方该坚持、哪些地方该妥协。</li>
+</ul>
+
+<div class="note"><p><strong>编者点评：</strong>很多设计师用 AI 写前端时，会把 90% 的时间花在反复微调「按钮圆角、阴影深浅、卡片边距」上，最后成品依然平庸。Karri 这个 LLM 类比一针见血：那些只是执行层的微调；如果你给模型的「目标与概念形态」本身就是模糊的，微调再多也只是在默认分布里打转。真正拉开审美与产品辨识度差距的，往往是你写进第一份简报里的形态选择。</p></div>
+
+<h2>6 可直接复用的模板：AI 开工前 10 分钟「问题与概念简报」</h2>
+
+<p>原文也回应了最现实的反问：「我们赶着上线，哪有时间走完这一套？」Karri 的回答是：<strong>这不是耗时的问题，这套思考完全可以很快，关键是有没有刻意做。</strong>下面这份简报模板，把原文三层结构压缩成开工前 10 分钟能填完的 Markdown，你可以直接贴给 Claude Code、Cursor 或 Codex 作为第一轮上下文：</p>
+
+<pre><code># Problem &amp; Concept Brief（AI 开工前 10 分钟简报）
+
+## 1. 问题定义（先对齐，不写解法）
+- 真实痛点：用户现在卡在哪一步？不做这件事会有什么后果？
+- 业务语境与干系人：谁会用？谁会审？各自最在意什么指标？
+- 本次明确「不做」的范围：避免方案演变成多个问题的折中拼盘。
+
+## 2. 概念形态推演（至少列 2 个备选，再选 1 个）
+- 备选 A（最省事的默认做法）：……｜为什么放弃：……
+- 备选 B（本轮选定的形态）：……｜为什么最贴合产品愿景：……
+- 关键信息对象：页面里哪些东西是一等实体，哪些只是附属属性？
+
+## 3. 执行与材料约束（交给 AI 代理的施工边界）
+- 本轮目标：[探索用一次性草图代码 / 可合入的生产模块]
+- 必须验证的真实状态：空状态、长文案、高频操作路径、异常/冲突提示
+- 禁止落入的平庸默认：不要用无意义装饰卡片 / 不要把核心操作藏进二级菜单
+</code></pre>
+
+<h2>7 一张自查清单：判断自己是不是被「快交付」带偏了</h2>
+
+<p>在把一个新需求丢给 AI 生成页面之前，花两分钟过一遍下面五条：</p>
+
+<ol>
+<li><strong>我能用两句话说清「不做会怎样」吗？</strong>说不清，说明问题还没立住。</li>
+<li><strong>在写第一行代码前，我比较过至少两种不同的产品形态吗？</strong>如果脑子里只有一个样子，多半是在惯性套模板。</li>
+<li><strong>我分得清「草图代码」和「生产代码」吗？</strong>探索期别背生产包袱，先用一次性原型试错。</li>
+<li><strong>评审遇到分歧时，我先确认「对方反对的是解法，还是对问题理解不同」了吗？</strong>先对齐问题，能省掉一半返工。</li>
+<li><strong>这个改动上线后，会让产品更接近我们的长期愿景，还是只是多堆了一个功能？</strong></li>
+</ol>
+
+<h2>8 这篇文章的边界与提醒</h2>
+
+<p>Karri 的判断建立在 Linear 这种强愿景、重工艺（Craft）的产品团队经验上，读的时候有两点值得留意：</p>
+
+<ul>
+<li><strong>极早期从 0 到 1 的探路项目：</strong>有时用户自己也不知道痛点在哪，先用 AI 快速做出两三个可点原型丢到真实用户手里「撞一撞」，本身就是理解问题的一部分——「先想问题」不等于关起门来写十页文档。</li>
+<li><strong>概念推演要防过度抽象：</strong>Karri 自己也强调「可以很快」，如果因为追求完美概念而迟迟不接触真实材料，反而会失去代码与交互带来的反馈。</li>
+</ul>
+
+<h2>9 和读本相关篇怎么排</h2>
+
+<table>
+<tr><th>篇目</th><th>它解决的问题</th><th>和本篇的分工</th></tr>
+<tr><td>No.06 Linear 设计团队怎么用 AI</td><td>拆解 Linear 内部在日常设计中如何引入 AI 工具</td><td>No.06 看团队实操切片，本篇是创始人对「为什么不能把设计等同于写代码」的底层定调</td></tr>
+<tr><td>No.88 Karri 做 Pino 邮件客户端</td><td>看 Karri 本人如何用 AI 代理把一个新交互想法做成可用产品</td><td>No.88 是执行层实战案例，本篇解释他在动手之前是怎么立问题与选形态的</td></tr>
+<tr><td>No.92 用 MCP 把现有代码搬回 Figma 画布</td><td>用工具打通代码与画布，让探索和收敛能自由切换</td><td>No.92 给的是跨媒介工具链路，本篇提醒你别被媒介本身主导思考</td></tr>
+<tr><td>No.96 AI 会描述画面，却还不会看见</td><td>解释为什么视觉空间判断仍要由人眼把关</td><td>No.96 守住「视觉判断」的人类阵地，本篇守住「问题与概念定义」的人类阵地</td></tr>
+</table>
+
+<p><a class="readorig" href="https://linear.app/now/design-is-more-than-code" target="_blank" rel="noopener">阅读原文 →</a></p>
+</article>
+</body></html>

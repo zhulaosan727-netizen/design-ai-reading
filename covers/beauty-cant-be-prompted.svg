@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#A85D22">
+  <!-- 读本 cover system v1 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1">
+    <path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/>
+  </g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.98 · 提示词与 Skill</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">MAHLSTICK ≠ PAINTER</text>
+
+  <!-- Subtle architectural divider -->
+  <line x1="600" y1="130" x2="600" y2="620" stroke="#1B2B26" stroke-opacity=".12" stroke-width="1" stroke-dasharray="3 6"/>
+
+  <!-- LEFT: Underlying Structural Grid ("the grid in the middle") -->
+  <text x="130" y="158" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">01 · UNDERLYING GRID</text>
+
+  <!-- Outer square frame -->
+  <rect x="150" y="195" width="360" height="360" fill="none" stroke="#1B2B26" stroke-opacity=".75" stroke-width="1.8"/>
+
+  <!-- Modular 4x4 grid subdivisions -->
+  <g stroke="#1B2B26" stroke-opacity=".22" stroke-width="1">
+    <line x1="240" y1="195" x2="240" y2="555"/>
+    <line x1="330" y1="195" x2="330" y2="555"/>
+    <line x1="420" y1="195" x2="420" y2="555"/>
+    <line x1="150" y1="285" x2="510" y2="285"/>
+    <line x1="150" y1="375" x2="510" y2="375"/>
+    <line x1="150" y1="465" x2="510" y2="465"/>
+  </g>
+
+  <!-- Diagonal construction lines & inner proportion circle -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".35" stroke-width="1.2" stroke-dasharray="4 4">
+    <line x1="150" y1="195" x2="510" y2="555"/>
+    <line x1="510" y1="195" x2="150" y2="555"/>
+    <circle cx="330" cy="375" r="135"/>
+  </g>
+
+  <!-- Distilled geometric mark held by the grid -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".82" stroke-width="2">
+    <circle cx="330" cy="375" r="90"/>
+    <path d="M240 465 L330 285 L420 465 Z"/>
+  </g>
+  <!-- Grid precision nodes -->
+  <g fill="#1B2B26" fill-opacity=".75">
+    <circle cx="330" cy="285" r="3.5"/>
+    <circle cx="240" cy="465" r="3.5"/>
+    <circle cx="420" cy="465" r="3.5"/>
+    <circle cx="330" cy="375" r="3.5"/>
+  </g>
+  <!-- Micro alignment ticks (1px sensitivity) -->
+  <g stroke="#1B2B26" stroke-opacity=".45" stroke-width="1">
+    <line x1="142" y1="195" x2="147" y2="195"/>
+    <line x1="142" y1="375" x2="147" y2="375"/>
+    <line x1="142" y1="555" x2="147" y2="555"/>
+    <line x1="150" y1="563" x2="150" y2="568"/>
+    <line x1="330" y1="563" x2="330" y2="568"/>
+    <line x1="510" y1="563" x2="510" y2="568"/>
+  </g>
+
+  <!-- RIGHT: Mahlstick (accent) + Deliberate Painter's Arc (ink) -->
+  <text x="660" y="158" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">02 · STEADYING BAR &amp; EYE</text>
+
+  <!-- Reference baseline arcs (faint plausible attempts) -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".18" stroke-width="1.2" stroke-dasharray="5 5">
+    <path d="M670 475 C740 380 860 355 1030 275"/>
+    <path d="M670 500 C760 430 890 385 1030 310"/>
+  </g>
+
+  <!-- Deliberate human brushstroke trajectory (crisp ink curve with inflection tension) -->
+  <path d="M665 450 C725 270 835 235 905 335 C948 396 995 368 1055 245" fill="none" stroke="#1B2B26" stroke-opacity=".85" stroke-width="2.2"/>
+
+  <!-- Control-point tangents showing intentional judgment -->
+  <g stroke="#1B2B26" stroke-opacity=".38" stroke-width="1">
+    <line x1="665" y1="450" x2="725" y2="270"/>
+    <line x1="905" y1="335" x2="845" y2="250"/>
+    <line x1="905" y1="335" x2="960" y2="412"/>
+  </g>
+  <g fill="#E6E6E6" stroke="#1B2B26" stroke-opacity=".8" stroke-width="1.6">
+    <circle cx="665" cy="450" r="4.5"/>
+    <circle cx="905" cy="335" r="4.5"/>
+    <circle cx="1055" cy="245" r="4.5"/>
+  </g>
+
+  <!-- THE MAHLSTICK (single accent element: steadies the hand, paints nothing) -->
+  <g>
+    <!-- Diagonal rest rod -->
+    <line x1="590" y1="560" x2="1020" y2="215" stroke="#A85D22" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- Parallel subtle highlight guide -->
+    <line x1="600" y1="568" x2="1028" y2="225" stroke="#A85D22" stroke-opacity=".32" stroke-width="1" stroke-dasharray="3 4"/>
+    <!-- Padded tip resting against the upper canvas edge -->
+    <circle cx="1020" cy="215" r="10" fill="#E6E6E6" stroke="#A85D22" stroke-width="2.6"/>
+    <circle cx="1020" cy="215" r="3.5" fill="#A85D22"/>
+    <!-- Contact rest point where the hand steadies -->
+    <circle cx="805" cy="387.5" r="6" fill="#A85D22"/>
+  </g>
+
+  <!-- Subtle caption tags inside art frame -->
+  <text x="822" y="422" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#A85D22">MAHLSTICK (SKILL)</text>
+  <text x="665" y="592" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".48">STEADIES THE BRUSH · PAINTS NOTHING</text>
+
+  <!-- Footer -->
+  <text x="60" y="712" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">Beauty Can’t Be Prompted</text>
+  <text x="1140" y="712" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">raphaelsalaja.com</text>
+</svg>

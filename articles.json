@@ -2118,5 +2118,26 @@
     "cover": "covers/design-is-more-than-code.svg",
     "accent": "#5A7A2E",
     "tint": "#E5EAE0"
+  },
+  {
+    "slug": "beauty-cant-be-prompted",
+    "title_zh": "美不能被 Prompt 出来：Skill 只能稳住手",
+    "title_en": "Beauty Can't Be Prompted",
+    "author": "Raphael Salaja",
+    "author_role": "Design Engineer, Warp（前 Lovable、Variant；Userinterface Wiki 作者）",
+    "source": "https://www.raphaelsalaja.com/library/beauty-cant-be-prompted",
+    "date": "2026-11-29",
+    "added": "2026-12-24",
+    "tags": [
+      "Skills",
+      "审美",
+      "工艺",
+      "提示词"
+    ],
+    "dek": "Warp 设计工程师拆穿 Skill 囤积热：再好的指令也只是画家的腕枕木，稳得住手，替不了你的眼睛。",
+    "category": "提示词与 Skill",
+    "cover": "covers/beauty-cant-be-prompted.svg",
+    "accent": "#A85D22",
+    "tint": "#F0E6DF"
   }
 ]

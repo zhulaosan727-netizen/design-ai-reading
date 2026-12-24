@@ -1,0 +1,115 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>美不能被 Prompt 出来：Skill 只能稳住手 · 读本</title><link rel="stylesheet" href="../assets/style.css"></head><body class="article" style="--tint:#F0E6DF">
+<section class="opening"><div class="t"><a class="mono" href="../index.html">← 读本 · 目录</a><div><div class="mono">No. 98 · 提示词与 Skill / 审美判断 / 工艺 / Agent Skills</div><h1>美不能被 Prompt 出来：Skill 只能稳住手</h1><div class="en">Beauty Can’t Be Prompted</div></div>
+<dl class="meta mono"><dt>作者</dt><dd>Raphael Salaja</dd><dt>身份</dt><dd>Design Engineer, Warp（前 Lovable、Variant；Userinterface Wiki 作者）</dd><dt>日期</dt><dd>2026-11-29</dd><dt>原文</dt><dd><a href="https://www.raphaelsalaja.com/library/beauty-cant-be-prompted">raphaelsalaja.com ↗</a></dd></dl><a class="readorig" href="https://www.raphaelsalaja.com/library/beauty-cant-be-prompted" target="_blank" rel="noopener">阅读原文 →</a></div>
+<figure class="cover"><img src="../covers/beauty-cant-be-prompted.svg" alt="Beauty Can't Be Prompted 封面"></figure>
+</section>
+<article class="body">
+
+<p>2026 年下半年，围绕编程代理（Coding Agent）最火的集体习惯之一，就是四处搜罗和囤积 <strong>Agent Skills</strong>——按 Vercel 在 2026 年 9 月披露的数据，<code>skills.sh</code> 注册表上线仅七个月，收录的 Skill 数量就突破了一百万，比当年 GitHub 达到一百万仓库快了近四倍。很多人电脑里躺着几十上百个写界面、写文案、做动效的 Skill，甚至还有「专门用来写 Skill 的 Skill」。</p>
+
+<p>然而，长期以极致交互细节闻名的 Warp 设计工程师 Raphael Salaja（他本人就是热门 UI Agent Skills 与 Userinterface Wiki 的作者），却在这篇极短却极锋利的随笔里泼了一盆冷水：<strong>大家把顺序搞反了。</strong>人们花大量精力去寻找能让 Agent 变强的 Skill，却越来越少花时间锤炼让自己变强的本事——可一旦离开人的理解底座，再长的指令文件也做不出真正动人的界面。</p>
+
+<div class="note"><p><strong>编者点评：</strong>这篇之所以分量很重，是因为它不是出自反 AI 的保守派，而是出自每天都在写 Skill、用 Agent 干活的一线设计工程师。对已经用 AI 搭过不少页面、手头也攒了不少提示词模板的资深 UX 来说，它点破了一个特别真实的体感：大家用的是同一个前沿模型，装的是同一批热门前端审美 Skill，最后做出来的东西为什么还是高下立判？差距不在那几百行 Markdown，而在你按下「接受」之前，眼睛到底能不能看出哪里不对劲。</p></div>
+
+<h2>1 指令只能长在理解之上，不能替代理解</h2>
+
+<p>Raphael 对「Skill 囤积热」提出了一个非常根本的拆解：<strong>Skill 本质上是一组指令（Instructions），而指令只有叠加在知识与判断力之上才有效。</strong>如果下面没有底座，指令就无处落脚。</p>
+
+<p>他举了一个最常见也最扎心的场景：假设你给 Agent 装了一个「做出更好 UI」的 Skill，但运行它的人自己并不知道什么叫好 UI。于是 Agent 按照它对「好 UI」的统计印象吐出一版页面，运行者一看「挺工整的、挺像成品的」，直接点头通过。整个闭环里没有任何人能分辨「像那么回事」和「真正出色」之间的差别，也就没有任何人会喊停、会打回、会追问。</p>
+
+<blockquote><p>“A pile of words doesn’t make something good. It makes something plausible.”</p><p>（堆砌文字做不出好作品，只能做出「看起来像那么回事」的东西。）—— Raphael Salaja</p></blockquote>
+
+<p>这恰恰解释了为什么在模型能力飙升的今天，整个软件行业的视觉与交互下限反而让人觉得在下滑：过去产品必须依赖那些在细节上磨过很多年的人，团队天然有一条质量底线；现在 AI 生成的结果第一眼就显得「已经完成了（looks finished）」，于是大量未经真正推敲的界面直接被推上了线。优秀作品并没有变少，而是被海量的「差不多先生」淹没了。</p>
+
+<h2>2 核心隐喻：Skill 是腕枕木（Mahlstick），不是画家</h2>
+
+<p>为了说清人与 Skill 的真实关系，Raphael 没有讲空泛的大道理，而是借用了荷兰画家维米尔（Johannes Vermeer）的两件作品，给出了一组极有画面感的对照：</p>
+
+<ul>
+<li><strong>底层的结构网格（The grid in the middle）：</strong>他把维米尔的《戴珍珠耳环的少女》一路抽象压缩成一枚极简图标——之所以缩到那么小依然成立、依然有辨识度，不是靠最后一层润色，而是靠藏在中间那套严密的几何网格。界面同理，真正撑住观感的是底下看不见的比例、节奏与结构理解。</li>
+<li><strong>画家的腕枕木（Mahlstick / Maulstick）：</strong>在维米尔的《绘画艺术》（<em>The Art of Painting</em>）里，画家右手下方撑着一根顶端包着软垫的细木棍。这根棍子在当时非常普通，几乎每个画家都有，作用也完全一样——托住手腕、防止手掌蹭花未干的颜料、让运笔更稳。但它永远不可能告诉维米尔：光线应该落在衣袖的哪一寸，墙上的地图又该留出多少阴影。</li>
+</ul>
+
+<blockquote><p>“A skill can hold the brush steady. It can’t be the painter.”</p><p>（Skill 能帮你把画笔托稳，但它成不了画家。）—— Raphael Salaja</p></blockquote>
+
+<p>把这层隐喻落回我们的日常界面工作，其实就变成了一张非常清晰的分工表。Raphael 并不反对使用 Skill——他自己每天都在用，而且认为好的 Skill 作为<strong>护栏（Guardrails）</strong>非常有价值。关键在于分清「托稳手腕」和「决定往哪画」的边界：</p>
+
+<table>
+<tr><th>维度</th><th>Skill 能帮你稳住什么（护栏 / 腕枕木）</th><th>必须由你的眼睛决定的什么（画家本人）</th></tr>
+<tr><td><strong>视觉与排版</strong></td><td>守住字体阶梯、8px 间距网格、对比度底线、别乱用廉价渐变</td><td>这一屏的呼吸感够不够？标题和留白之间的张力对不对？</td></tr>
+<tr><td><strong>交互与动效</strong></td><td>套用合理的缓动曲线（Easing）、防止布局抖动、补齐焦点与禁用态</td><td>菜单是不是晚开了两三帧？两个相邻转场的物理性格是不是互相打架？</td></tr>
+<tr><td><strong>图标与细节</strong></td><td>统一描边粗细、尺寸规格与对齐规则</td><td>这枚图标在视觉重心上是不是偏高了 1px，需要打破数学居中做光学补偿（Optical alignment）？</td></tr>
+<tr><td><strong>信息与取舍</strong></td><td>按既定组件规范快速生成列表、表单、状态标签</td><td>这个场景里哪些信息应该藏进阴影、哪些应该打亮？这步操作是不是根本多余？</td></tr>
+</table>
+
+<h2>3 为什么「看起来像成品」比「明显很丑」更危险</h2>
+
+<p>对有经验的 UX 设计师来说，早期 AI 生成的丑页面其实不可怕——一眼就能看出问题，顺手就改了。真正棘手的是今天加上各种前端审美 Skill 之后的产出：<strong>它没有硬伤，却也没有灵魂。</strong></p>
+
+<p>举一个企业级产品或工具类网页里常见的例子：假设你用 Agent 配合一套精致的 UI Skill 生成一个「会议室调度面板」。第一眼看过去，字号层级清楚、圆角统一、卡片阴影克制、按钮带微动效，放在演示稿里甚至能拿高分。但如果你真正盯进去操作三分钟，受过训练的眼睛会立刻抓出一连串「说不上大错、却浑身别扭」的毛病：</p>
+
+<ul>
+<li><strong>时序失谐（Timing mismatch）：</strong>侧边详情抽屉用弹性曲线（Spring）滑出，里面的筛选下拉框却用线性淡入（Linear fade），两种运动语言像拼装车。</li>
+<li><strong>假层级（False hierarchy）：</strong>为了「看起来丰富」，每张状态卡片都塞进了图标、副标题、徽章和时间戳，真正需要一眼扫到的「冲突告警」反而被淹没在工整的排版里。</li>
+<li><strong>光学失衡（Optical misalignment）：</strong>按钮里的播放三角形或右箭头严格按几何中心居中，肉眼看却偏左偏高，显得发紧。</li>
+<li><strong>无意图克制：</strong>因为 Skill 里写了「保持极简、多留白」，Agent 把高频操作也藏进了二级菜单，牺牲了真实工作流的密度与效率。</li>
+</ul>
+
+<p>这些地方，模型靠自己几乎永远不会主动修正——因为在它的概率分布里，这套界面已经足够「Plausible（合乎情理）」。能把它从 75 分的工业半成品推到 95 分的，只有你过去多年盯着屏幕磨出来的肌肉记忆。</p>
+
+<h2>4 人机双人舞（Tandem）：把 Skill 用成趁手护栏的四步法</h2>
+
+<p>Raphael 把理想的工作方式称为 <strong>Tandem（双人协作）</strong>：<strong>你贡献理解，Agent 贡献速度。</strong>如果你手头已经攒了不少设计类 Skill，不妨按下面四步重新编排用法，让 Skill 回到「腕枕木」的位置：</p>
+
+<ol>
+<li><strong>精简到 3–5 个真正读透的 Skill：</strong>删掉那些你从没打开看过源码的「收藏夹 Skill」。你必须知道自己加载的每条规则在约束什么，否则它替你做了决定你都不知道。</li>
+<li><strong>先定「光影与重心」，再放 Agent 跑代码：</strong>在让 Agent 生成页面前，自己先用三句话定死本屏的视觉主角、克制区（该藏进阴影的部分）和交互性格，不要把方向权交给通用审美 Skill。</li>
+<li><strong>把「感觉不对」翻译成可执行的微观诊断：</strong>接受或打回产出时，强迫自己不用「再高级一点」这类模糊词，而是指出具体帧数、像素偏移、节奏冲突或信息主次。</li>
+<li><strong>把反复出现的个人判断沉淀进自己的私有 Skill：</strong>真正好用的 Skill 不是从排行榜抄来的万能咒语，而是你把自己在真实项目里改过三次以上的细节偏好，提炼成专属于你的护栏。</li>
+</ol>
+
+<p>下面这份<strong>「护栏式」界面复审提示词模板</strong>，可以直接用在 Agent 跑完第一版页面之后，强迫它配合你的眼睛做精修，而不是替你瞎猜「更好看」：</p>
+
+<pre><code>当前页面已通过基础规范，现在进入细节精修阶段，请严格按我的视觉判断修改，不要自行重做布局或套用通用模板：
+
+1. 主次与光影：
+   - 本屏唯一的视觉焦点是【填入核心元素，如：异常冲突告警条】，其余辅助指标降低对比度（opacity / muted token），退到背景层。
+2. 光学与对齐：
+   - 检查【按钮内图标 / 标题与徽章】的光学居中，若视觉偏高或偏左，允许做 0.5–1px 的光学补偿，不要死守几何居中。
+3. 动效节奏：
+   - 统一【抽屉 / 下拉菜单 / 状态切换】的时长与缓动曲线，取消任何让人感觉「晚半拍」的冗余延迟（delay &gt; 50ms 需说明理由）。
+4. 输出方式：
+   - 改完后列出你实际调整的 3–5 个具体数值变化，方便我逐项目视验收。</code></pre>
+
+<h2>5 一张自查清单：你是在用 Skill 加速，还是在拿它当拐杖？</h2>
+
+<p>下次准备往项目里再装一个「顶级 UI 设计 Skill」之前，先花一分钟过一遍这五条：</p>
+
+<ol>
+<li><strong>我完整读过这个 Skill 的内容吗？</strong>如果连里面写了什么规则都没看过，你只是在盲盒抽卡。</li>
+<li><strong>去掉这个 Skill，我能说出好坏的标准吗？</strong>说不出来，说明现在最该补的不是新 Skill，而是拆解几个真正优秀的真实产品。</li>
+<li><strong>最近三次用 Agent 生成页面，我有因为「差一两个像素或两三帧」主动打回吗？</strong>如果次次都是一遍过，警惕自己正在被「看起来像成品」麻痹。</li>
+<li><strong>我有没有把自己在评审中总结出的具体品味，写回自己的规则文件里？</strong>只有长在自己理解上的 Skill 才会越用越顺手。</li>
+<li><strong>这份界面交出去时，我能清楚解释每一处留白、动效和层级的意图吗？</strong>解释不出的地方，往往就是把画家身份让渡给工具的地方。</li>
+</ol>
+
+<h2>6 编者补充：这篇随笔的一点边界</h2>
+
+<p>Raphael 的观点非常清醒，但在不同成长阶段的设计师眼里，有一点值得补充：<strong>对刚入门或跨界做界面的人来说，高质量的开源 Skill 并非毫无用处——它可以是一份「可拆解的活教材」。</strong></p>
+
+<p>问题不在于「能不能先借用高手的 Skill」，而在于你怎么对待它：如果你把它当成黑盒魔法，期待一键出美学奇迹，那它就会像 Raphael 警告的那样，让你停留在「看起来像那么回事」的平庸区；但如果你每次用完都拆开对比——看它为什么限制了色板数量、为什么把字重拉开、为什么压低了次级信息对比度——它反而能帮你更快建立起属于自己的「底层网格」。</p>
+
+<h2>7 和读本相关篇怎么排</h2>
+
+<table>
+<tr><th>篇目</th><th>它解决的问题</th><th>和本篇的分工</th></tr>
+<tr><td>No.01 用 Skills 改进前端设计</td><td>Anthropic 拆解 AI 界面的「分布收敛」问题，并给出一份约 400 token 的前端审美 Skill</td><td>No.01 教你如何打造一根好用的「腕枕木」，本篇提醒你别把腕枕木当成画家本身</td></tr>
+<tr><td>No.89 喜欢哪里，要说得出来</td><td>探讨设计品味（Taste）如何通过拆解、命名与长期观察后天习得</td><td>本篇指出「没有底座的 Skill 撑不起美」，No.89 正好回答底座和品味该怎么练</td></tr>
+<tr><td>No.90 短提示，要带证据回来</td><td>Emil Kowalski 分享让 Agent 做出高工艺界面的实用短提示与核验习惯</td><td>No.90 给的是「怎么下指令」的实操手法，本篇讲的是下指令之前人的眼睛为何不可替代</td></tr>
+<tr><td>No.96 AI 会描述画面，却还不会看见</td><td>从技术机理说明为什么视觉空间判断仍要由人眼把关</td><td>No.96 从模型能力边界立论，本篇从创作者的 Skill 使用习惯与工艺自觉切入</td></tr>
+<tr><td>No.97 设计不止于代码：别让直接出稿吞掉思考</td><td>Karri Saarinen 提醒别让 AI 极速出代码吞掉「问题定义」与「概念探索」</td><td>No.97 守住前期问题与概念的思考空间，本篇守住落地阶段对美与细节的最后一道眼力</td></tr>
+</table>
+
+<p><a class="readorig" href="https://www.raphaelsalaja.com/library/beauty-cant-be-prompted" target="_blank" rel="noopener">阅读原文 →</a></p>
+</article>
+</body></html>

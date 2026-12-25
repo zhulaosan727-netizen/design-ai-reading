@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" data-accent="#B0357A">
+  <!-- 读本 cover system v1 -->
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1">
+    <path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/>
+  </g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.99 · AI 设计工作流</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">JUDGMENT IN, REPETITION OUT</text>
+
+  <!-- LEFT: request queue, loose slips waiting -->
+  <text x="120" y="160" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">01 · REQUESTS</text>
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".7" stroke-width="1.6">
+    <rect x="120" y="200" width="150" height="64"/>
+    <rect x="120" y="284" width="150" height="64"/>
+    <rect x="120" y="368" width="150" height="64"/>
+    <rect x="120" y="452" width="150" height="64"/>
+  </g>
+  <g stroke="#1B2B26" stroke-opacity=".4" stroke-width="1.4">
+    <path d="M136 222H236M136 236H210"/>
+    <path d="M136 306H226M136 320H244"/>
+    <path d="M136 390H240M136 404H200"/>
+    <path d="M136 474H220M136 488H246"/>
+  </g>
+  <!-- flow lines into the machine -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".55" stroke-width="1.5">
+    <path d="M270 232H330"/>
+    <path d="M270 316H330"/>
+    <path d="M270 400H330"/>
+    <path d="M270 484H330"/>
+  </g>
+
+  <!-- CENTER: the vending machine / infrastructure -->
+  <text x="360" y="160" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">02 · SYSTEM</text>
+  <rect x="340" y="185" width="300" height="400" rx="6" fill="none" stroke="#1B2B26" stroke-opacity=".8" stroke-width="2"/>
+  <!-- approved 10/10 exemplar stored inside, the single accent -->
+  <rect x="372" y="215" width="236" height="150" fill="none" stroke="#B0357A" stroke-width="2.6"/>
+  <g stroke="#B0357A" stroke-opacity=".85" stroke-width="1.8">
+    <path d="M392 245H520"/>
+    <path d="M392 268H560"/>
+    <path d="M392 291H500"/>
+  </g>
+  <rect x="392" y="312" width="70" height="30" fill="none" stroke="#B0357A" stroke-width="1.8"/>
+  <circle cx="576" cy="330" r="12" fill="none" stroke="#B0357A" stroke-width="1.8"/>
+  <text x="372" y="392" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#B0357A">10/10 EXAMPLE</text>
+  <!-- checks row -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".7" stroke-width="1.6">
+    <rect x="372" y="420" width="64" height="44"/>
+    <rect x="458" y="420" width="64" height="44"/>
+    <rect x="544" y="420" width="64" height="44"/>
+  </g>
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".75" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M390 442l8 8 16-18"/>
+    <path d="M476 442l8 8 16-18"/>
+    <path d="M562 442l8 8 16-18"/>
+  </g>
+  <text x="372" y="492" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".5">SIZE · FONT · OVERFLOW</text>
+  <!-- output slot -->
+  <rect x="372" y="515" width="236" height="40" fill="none" stroke="#1B2B26" stroke-opacity=".7" stroke-width="1.6"/>
+  <line x1="392" y1="535" x2="588" y2="535" stroke="#1B2B26" stroke-opacity=".45" stroke-width="1.4"/>
+
+  <!-- RIGHT: consistent outputs -->
+  <text x="720" y="160" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">03 · ON-BRAND OUTPUT</text>
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".55" stroke-width="1.5">
+    <path d="M640 358H700"/>
+  </g>
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".75" stroke-width="1.7">
+    <rect x="720" y="200" width="180" height="120"/>
+    <rect x="920" y="200" width="180" height="120"/>
+    <rect x="720" y="345" width="180" height="120"/>
+    <rect x="920" y="345" width="180" height="120"/>
+  </g>
+  <g stroke="#1B2B26" stroke-opacity=".45" stroke-width="1.4">
+    <path d="M738 228H830M738 246H860"/>
+    <path d="M938 228H1030M938 246H1060"/>
+    <path d="M738 373H830M738 391H860"/>
+    <path d="M938 373H1030M938 391H1060"/>
+  </g>
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".6" stroke-width="1.4">
+    <rect x="738" y="270" width="46" height="26"/>
+    <rect x="938" y="270" width="46" height="26"/>
+    <rect x="738" y="415" width="46" height="26"/>
+    <rect x="938" y="415" width="46" height="26"/>
+  </g>
+
+  <!-- feedback loop: hand-crafted work returns to the system, routed outside the machine -->
+  <path d="M1010 465V612H300V560H340" fill="none" stroke="#1B2B26" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M332 554L342 560L332 566" fill="none" stroke="#1B2B26" stroke-opacity=".7" stroke-width="1.5"/>
+  <text x="560" y="604" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".5">BEST WORK FEEDS BACK</text>
+
+  <!-- Footer -->
+  <text x="60" y="712" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">Brand as Infrastructure</text>
+  <text x="1140" y="712" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">pauljun.substack.com</text>
+</svg>

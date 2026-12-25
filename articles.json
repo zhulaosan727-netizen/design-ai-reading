@@ -2139,5 +2139,27 @@
     "cover": "covers/beauty-cant-be-prompted.svg",
     "accent": "#A85D22",
     "tint": "#F0E6DF"
+  },
+  {
+    "slug": "brand-as-infrastructure",
+    "title_zh": "品牌即基础设施：把重复交给机器，把时间还给判断",
+    "title_en": "Brand as Infrastructure",
+    "author": "Paul Jun",
+    "author_role": "Ramp 品牌负责人（Head of Brand, Ramp）",
+    "source": "https://pauljun.substack.com/p/brand-as-infrastructure",
+    "date": "2026-11-17",
+    "added": "2026-12-25",
+    "tags": [
+      "品牌系统",
+      "AI 工作流",
+      "Agent",
+      "设计产能",
+      "Ramp"
+    ],
+    "dek": "Ramp 品牌负责人拆解内部代理：判断留给人，重复交给软件，把省下的时间用来做系统做不出的作品。",
+    "category": "AI 设计工作流",
+    "cover": "covers/brand-as-infrastructure.svg",
+    "accent": "#B0357A",
+    "tint": "#F0E4E9"
   }
 ]

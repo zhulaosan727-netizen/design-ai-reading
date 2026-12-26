@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" data-accent="#1E6A8A">
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1">
+    <path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/>
+  </g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.100 · AI 设计工作流</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">THICKER INTERFACES</text>
+
+  <!-- LEFT: human world, spatial and social -->
+  <text x="110" y="150" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">01 · HUMAN WORLD</text>
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".75" stroke-width="1.6">
+    <rect x="110" y="190" width="210" height="150"/>
+    <circle cx="155" cy="430" r="28"/>
+    <circle cx="250" cy="455" r="28"/>
+    <circle cx="185" cy="530" r="28"/>
+  </g>
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".55" stroke-width="1.4">
+    <path d="M132 230H250"/>
+    <path d="M132 252H286"/>
+    <path d="M150 290L190 268L230 300L286 250"/>
+    <path d="M178 418L226 440"/>
+    <path d="M168 454L176 504"/>
+    <path d="M236 478L204 512"/>
+  </g>
+  <text x="110" y="600" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".5">SPACE · GESTURE · PEOPLE</text>
+
+  <!-- thin passage, the keyhole -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="4 5">
+    <path d="M330 250H430"/>
+    <path d="M330 470H430"/>
+  </g>
+  <text x="338" y="238" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".45">THIN</text>
+
+  <!-- CENTER: thick boundary object, the accent -->
+  <text x="455" y="150" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">02 · BOUNDARY OBJECT</text>
+  <rect x="430" y="185" width="340" height="390" fill="none" stroke="#1E6A8A" stroke-width="2.6"/>
+  <rect x="448" y="203" width="304" height="354" fill="none" stroke="#1E6A8A" stroke-opacity=".45" stroke-width="1.3"/>
+  <g fill="none" stroke="#1E6A8A" stroke-width="1.8">
+    <circle cx="530" cy="300" r="26"/>
+    <circle cx="670" cy="270" r="26"/>
+    <circle cx="600" cy="400" r="26"/>
+    <circle cx="520" cy="490" r="22"/>
+    <circle cx="690" cy="485" r="22"/>
+  </g>
+  <g fill="none" stroke="#1E6A8A" stroke-opacity=".8" stroke-width="1.6">
+    <path d="M556 294L644 276"/>
+    <path d="M546 322L584 380"/>
+    <path d="M656 292L616 378"/>
+    <path d="M582 418L536 472"/>
+    <path d="M622 416L676 468"/>
+    <path d="M542 492H668"/>
+  </g>
+  <text x="470" y="545" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1E6A8A">SEE · TOUCH · DECIDE</text>
+
+  <!-- RIGHT: agent world, walls of text -->
+  <text x="830" y="150" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">03 · AGENT WORLD</text>
+  <g stroke="#1B2B26" stroke-opacity=".7" stroke-width="1.5">
+    <path d="M840 200H1080"/>
+    <path d="M840 224H1040"/>
+    <path d="M840 248H1090"/>
+    <path d="M840 272H1010"/>
+    <path d="M840 296H1068"/>
+    <path d="M840 320H1032"/>
+    <path d="M840 344H1084"/>
+    <path d="M840 368H1000"/>
+    <path d="M840 392H1056"/>
+    <path d="M840 416H1076"/>
+    <path d="M840 440H1024"/>
+    <path d="M840 464H1090"/>
+    <path d="M840 488H1048"/>
+    <path d="M840 512H1064"/>
+    <path d="M840 536H1016"/>
+  </g>
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="4 5">
+    <path d="M770 250H830"/>
+    <path d="M770 470H830"/>
+  </g>
+  <text x="840" y="600" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".5">VECTORS · TOKENS · TEXT</text>
+
+  <text x="60" y="712" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">Planning with Agents</text>
+  <text x="1140" y="712" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">maggieappleton.com</text>
+</svg>

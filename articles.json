@@ -2161,5 +2161,26 @@
     "cover": "covers/brand-as-infrastructure.svg",
     "accent": "#B0357A",
     "tint": "#F0E4E9"
+  },
+  {
+    "slug": "planning-with-agents-thicker-interfaces",
+    "title_zh": "看得见的计划",
+    "title_en": "Planning with Agents: Divided Worlds, Boundary Objects, and Thicker Interfaces",
+    "author": "Maggie Appleton",
+    "author_role": "GitHub Next 设计师、工程师与研究员",
+    "source": "https://maggieappleton.com/planning-agents",
+    "date": "2026-09-14",
+    "added": "2026-12-26",
+    "tags": [
+      "规划界面",
+      "边界对象",
+      "Agent",
+      "设计决策"
+    ],
+    "dek": "计划只能定向。让 Agent 多做翻译，把判断留给人的眼睛。",
+    "category": "AI 设计工作流",
+    "cover": "covers/planning-with-agents-thicker-interfaces.svg",
+    "accent": "#1E6A8A",
+    "tint": "#E0EAEF"
   }
 ]

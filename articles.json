@@ -2182,5 +2182,26 @@
     "cover": "covers/planning-with-agents-thicker-interfaces.svg",
     "accent": "#1E6A8A",
     "tint": "#E0EAEF"
+  },
+  {
+    "slug": "sauce-someone-made-it",
+    "title_zh": "像有人做过",
+    "title_en": "Sauce",
+    "author": "Raphael Salaja",
+    "author_role": "Warp 设计工程师（前 Lovable、Variant；Userinterface Wiki 作者）",
+    "source": "https://www.raphaelsalaja.com/library/sauce",
+    "date": "2026-10-29",
+    "added": "2026-12-27",
+    "tags": [
+      "审美",
+      "风格",
+      "AI 默认界面",
+      "观点"
+    ],
+    "dek": "得体已经很便宜。能被认出来的，是守住的观点。",
+    "category": "独特审美",
+    "cover": "covers/sauce-someone-made-it.svg",
+    "accent": "#3E4C9A",
+    "tint": "#E4E7F2"
   }
 ]

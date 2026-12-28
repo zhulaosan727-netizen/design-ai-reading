@@ -2203,5 +2203,26 @@
     "cover": "covers/sauce-someone-made-it.svg",
     "accent": "#3E4C9A",
     "tint": "#E4E7F2"
+  },
+  {
+    "slug": "what-the-model-misses",
+    "title_zh": "模型漏掉的细节",
+    "title_en": "What the Model Misses",
+    "author": "Raphael Salaja",
+    "author_role": "Warp 设计工程师（前 Lovable、Variant；Userinterface Wiki 作者）",
+    "source": "https://www.raphaelsalaja.com/library/what-the-model-misses",
+    "date": "2026-09-14",
+    "added": "2026-12-28",
+    "tags": [
+      "审美",
+      "AI 默认界面",
+      "细节",
+      "复查"
+    ],
+    "dek": "第一稿能用，不等于值得上线。差别藏在间距、动效和文案里。",
+    "category": "独特审美",
+    "cover": "covers/what-the-model-misses.svg",
+    "accent": "#C46A2B",
+    "tint": "#F0E5E0"
   }
 ]

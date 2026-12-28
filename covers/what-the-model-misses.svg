@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" data-accent="#C46A2B">
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1">
+    <path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/>
+  </g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.102 · 独特审美</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">THE PASS AFTER THE DRAFT</text>
+
+  <!-- first result: working structure, uneven gaps -->
+  <text x="168" y="168" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#1B2B26" fill-opacity=".5">FIRST RESULT</text>
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".72" stroke-width="1.6">
+    <rect x="168" y="196" width="300" height="118" rx="18"/>
+    <rect x="168" y="326" width="300" height="118" rx="4"/>
+    <rect x="168" y="464" width="300" height="118" rx="28"/>
+  </g>
+  <g stroke="#1B2B26" stroke-opacity=".38" stroke-width="1.2">
+    <path d="M196 236H390M196 258H348"/>
+    <path d="M196 366H390M196 388H340"/>
+    <path d="M196 504H390M196 526H356"/>
+  </g>
+  <!-- uneven gap ticks -->
+  <g stroke="#1B2B26" stroke-opacity=".55" stroke-width="1.2">
+    <path d="M492 314V326"/>
+    <path d="M486 314H498M486 326H498"/>
+    <path d="M492 444V464"/>
+    <path d="M486 444H498M486 464H498"/>
+  </g>
+  <text x="508" y="326" font-family="IBM Plex Mono,monospace" font-size="12" fill="#1B2B26" fill-opacity=".55">12</text>
+  <text x="508" y="460" font-family="IBM Plex Mono,monospace" font-size="12" fill="#1B2B26" fill-opacity=".55">20</text>
+  <text x="196" y="612" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".45">12 · 20 · 9</text>
+
+  <!-- divider -->
+  <path d="M600 180V600" stroke="#1B2B26" stroke-opacity=".16" stroke-width="1"/>
+
+  <!-- the pass: one gap, one radius -->
+  <text x="700" y="168" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2" fill="#C46A2B">AFTER THE PASS</text>
+  <g fill="none" stroke="#C46A2B" stroke-width="2">
+    <rect x="700" y="196" width="300" height="112" rx="8"/>
+    <rect x="700" y="324" width="300" height="112" rx="8"/>
+    <rect x="700" y="452" width="300" height="112" rx="8"/>
+  </g>
+  <g stroke="#C46A2B" stroke-width="1.5" stroke-opacity=".85">
+    <path d="M728 236H922M728 256H880"/>
+    <path d="M728 364H922M728 384H880"/>
+    <path d="M728 492H922M728 512H880"/>
+  </g>
+  <g stroke="#C46A2B" stroke-width="1.4">
+    <path d="M1024 308V324"/>
+    <path d="M1018 308H1030M1018 324H1030"/>
+    <path d="M1024 436V452"/>
+    <path d="M1018 436H1030M1018 452H1030"/>
+  </g>
+  <text x="1040" y="322" font-family="IBM Plex Mono,monospace" font-size="12" fill="#C46A2B">16</text>
+  <text x="1040" y="450" font-family="IBM Plex Mono,monospace" font-size="12" fill="#C46A2B">16</text>
+  <text x="700" y="612" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="1.5" fill="#C46A2B">ONE GAP · ONE RADIUS</text>
+
+  <text x="60" y="712" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">What the Model Misses</text>
+  <text x="1140" y="712" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">raphaelsalaja.com</text>
+</svg>

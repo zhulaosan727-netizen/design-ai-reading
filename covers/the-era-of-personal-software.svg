@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" data-accent="#438A4C">
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1">
+    <path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/>
+  </g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.103 · AI 设计工作流</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">MADE FOR ONE</text>
+
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".75" stroke-width="1.6">
+    <rect x="255" y="173" width="34" height="34" rx="2"/><rect x="307" y="173" width="34" height="34" rx="2"/><path d="M341 190 C402.5 190, 402.5 232, 464 232" stroke-opacity=".55"/><rect x="255" y="255" width="34" height="34" rx="2"/><rect x="307" y="255" width="34" height="34" rx="2"/><path d="M341 272 C388.5 272, 388.5 305, 436 305" stroke-opacity=".55"/><rect x="255" y="337" width="34" height="34" rx="2"/><rect x="307" y="337" width="34" height="34" rx="2"/><path d="M341 354 C388.5 354, 388.5 362, 436 362" stroke-opacity=".55"/><rect x="255" y="419" width="34" height="34" rx="2"/><rect x="307" y="419" width="34" height="34" rx="2"/><path d="M341 436 C388.5 436, 388.5 420, 436 420" stroke-opacity=".55"/><rect x="255" y="501" width="34" height="34" rx="2"/><rect x="307" y="501" width="34" height="34" rx="2"/><path d="M341 518 C402.5 518, 402.5 492, 464 492" stroke-opacity=".55"/><rect x="911" y="173" width="34" height="34" rx="2"/><rect x="859" y="173" width="34" height="34" rx="2"/><path d="M859 190 C798.5 190, 798.5 232, 738 232" stroke-opacity=".55"/><rect x="911" y="255" width="34" height="34" rx="2"/><rect x="859" y="255" width="34" height="34" rx="2"/><path d="M859 272 C811.5 272, 811.5 305, 764 305" stroke-opacity=".55"/><rect x="911" y="337" width="34" height="34" rx="2"/><rect x="859" y="337" width="34" height="34" rx="2"/><path d="M859 354 C811.5 354, 811.5 362, 764 362" stroke-opacity=".55"/><rect x="911" y="419" width="34" height="34" rx="2"/><rect x="859" y="419" width="34" height="34" rx="2"/><path d="M859 436 C811.5 436, 811.5 420, 764 420" stroke-opacity=".55"/><rect x="911" y="501" width="34" height="34" rx="2"/><rect x="859" y="501" width="34" height="34" rx="2"/><path d="M859 518 C798.5 518, 798.5 492, 738 492" stroke-opacity=".55"/>
+  </g>
+
+  <!-- individual habits and needs -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".75" stroke-width="1.8">
+    <circle cx="535" cy="282" r="34"/>
+    <circle cx="535" cy="282" r="12"/>
+    <path d="M610 232V316M638 254V316M666 210V316M694 272V316"/>
+    <path d="M480 366H720M480 394H674M480 422H700"/>
+    <rect x="510" y="460" width="112" height="48" rx="24"/>
+    <circle cx="674" cy="484" r="24"/>
+  </g>
+
+  <!-- the single custom boundary shaped around one person's use -->
+  <path d="M498 174H704Q738 174 738 208V272H764V452H738V516Q738 548 706 548H498Q464 548 464 516V452H436V272H464V208Q464 174 498 174Z" fill="none" stroke="#438A4C" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <text x="600" y="600" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">SHARED PARTS · PERSONAL FORM</text>
+
+  <text x="60" y="712" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">The era of personal software</text>
+  <text x="1140" y="712" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">Jakub Krehel</text>
+</svg>

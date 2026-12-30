@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" data-accent="#9C2F3E">
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1">
+    <path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/>
+  </g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.104 · 独特审美</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">PLAY THE INSTRUMENT</text>
+
+  <!-- The Machine: a regular geometric resonator frame with uniform averaged lines -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".75" stroke-width="1.6">
+    <rect x="440" y="220" width="320" height="240" rx="2"/>
+    <path d="M440 268H760M440 316H760M440 364H760M440 412H760" stroke-opacity=".35"/>
+    <path d="M520 220V460M600 220V460M680 220V460" stroke-opacity=".22"/>
+  </g>
+
+  <!-- 1. UNDER: passive sagged line beneath the machine -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".55" stroke-width="1.6">
+    <path d="M440 508 Q600 536 760 508"/>
+    <path d="M520 460V518M600 460V522M680 460V518" stroke-dasharray="4 5" stroke-opacity=".45"/>
+  </g>
+
+  <!-- 2. BESIDE: cultivating arcs conversing on the left flank -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".75" stroke-width="1.6">
+    <path d="M396 244 C344 268, 344 412, 396 436"/>
+    <path d="M352 214 C284 252, 284 428, 352 466" stroke-opacity=".55"/>
+    <path d="M308 184 C224 236, 224 444, 308 496" stroke-opacity=".35"/>
+    <circle cx="396" cy="340" r="4" fill="#1B2B26" fill-opacity=".75" stroke="none"/>
+  </g>
+
+  <!-- 3. INTO: human nodes woven into the machine's grid -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".75" stroke-width="1.7">
+    <circle cx="520" cy="268" r="7"/>
+    <circle cx="600" cy="364" r="7"/>
+    <circle cx="680" cy="316" r="7"/>
+    <path d="M527 272 L593 360 M607 360 L673 320"/>
+  </g>
+
+  <!-- 4. BEYOND (Accent): an expressive played waveform breaking out of the average and stopping cleanly at a deliberate bar -->
+  <g fill="none" stroke="#9C2F3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M440 340 C505 340, 525 256, 600 256 C675 256, 705 424, 780 340 C830 284, 875 248, 932 248"/>
+    <line x1="956" y1="196" x2="956" y2="484"/>
+    <circle cx="956" cy="248" r="8" fill="#E6E6E6"/>
+  </g>
+
+  <text x="600" y="600" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">UNDER · BESIDE · INTO · BEYOND</text>
+
+  <text x="60" y="712" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">Beyond the Machine</text>
+  <text x="1140" y="712" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">Frank Chimero</text>
+</svg>

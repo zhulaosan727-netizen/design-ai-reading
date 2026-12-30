@@ -2245,5 +2245,26 @@
     "cover": "covers/the-era-of-personal-software.svg",
     "accent": "#438A4C",
     "tint": "#E2EBE2"
+  },
+  {
+    "slug": "beyond-the-machine",
+    "title_zh": "把 AI 当乐器，而不是替身",
+    "title_en": "Beyond the Machine",
+    "author": "Frank Chimero",
+    "author_role": "独立品牌设计师、创意总监，Studio Frank 创始人，《The Shape of Design》作者",
+    "source": "https://frankchimero.com/blog/2025/beyond-the-machine/",
+    "date": "2025-10-20",
+    "added": "2026-12-30",
+    "tags": [
+      "审美",
+      "提示词",
+      "AI 协作",
+      "判断力"
+    ],
+    "dek": "工具拿来用，乐器需要弹。用四个站位守住手艺与分寸。",
+    "category": "独特审美",
+    "cover": "covers/beyond-the-machine.svg",
+    "accent": "#9C2F3E",
+    "tint": "#F1E4E4"
   }
 ]

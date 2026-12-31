@@ -2266,5 +2266,26 @@
     "cover": "covers/beyond-the-machine.svg",
     "accent": "#9C2F3E",
     "tint": "#F1E4E4"
+  },
+  {
+    "slug": "give-your-agent-a-laboratory",
+    "title_zh": "别只写愿望，给你的 Agent 建一座实验室",
+    "title_en": "Give your agent a laboratory",
+    "author": "Brian Lovin",
+    "author_role": "软件设计师，现于 Notion 从事 AI 产品设计，Design Details 播客联合主播",
+    "source": "https://brianlovin.com/writing/give-your-agent-a-laboratory",
+    "date": "2026-01-14",
+    "added": "2026-12-31",
+    "tags": [
+      "提示词",
+      "Skill",
+      "反馈闭环",
+      "MCP"
+    ],
+    "dek": "别再催 Agent「做好看点」：先给它装上测量与自检工具，再把跑通的闭环沉淀成 Skill。",
+    "category": "提示词与 Skill",
+    "cover": "covers/give-your-agent-a-laboratory.svg",
+    "accent": "#96731E",
+    "tint": "#ECE7DE"
   }
 ]

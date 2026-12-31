@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" data-accent="#96731E">
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1">
+    <path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/>
+  </g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.105 · 提示词与 Skill</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">FEEDBACK LOOP AS PROMPT</text>
+
+  <!-- Left: Reference Spec / Target Calibration Frame -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".75" stroke-width="1.6">
+    <rect x="285" y="220" width="180" height="250" rx="2"/>
+    <path d="M285 270H465M285 320H465M285 370H465M285 420H465" stroke-opacity=".25"/>
+    <path d="M330 220V470M375 220V470M420 220V470" stroke-opacity=".22"/>
+    <!-- Target crosshairs at corners -->
+    <path d="M273 220H281M285 208V216M469 220H477M465 208V216M273 470H281M285 474V482M469 470H477M465 474V482" stroke-opacity=".5"/>
+    <!-- Reference inner geometry -->
+    <rect x="311" y="250" width="128" height="38" rx="2"/>
+    <rect x="311" y="304" width="58" height="126" rx="2" stroke-opacity=".55"/>
+    <rect x="381" y="304" width="58" height="126" rx="2" stroke-opacity=".55"/>
+  </g>
+
+  <!-- Right: Stepping Iteration Passes Converging Toward Exact Spec -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5">
+    <!-- Pass 1 (outermost, drifted) -->
+    <rect x="720" y="200" width="210" height="290" rx="2" stroke-opacity=".2" stroke-dasharray="5 6"/>
+    <!-- Pass 2 -->
+    <rect x="726" y="207" width="198" height="276" rx="2" stroke-opacity=".35" stroke-dasharray="4 4"/>
+    <!-- Pass 3 -->
+    <rect x="731" y="214" width="188" height="262" rx="2" stroke-opacity=".55"/>
+    <!-- Pass 4 (converged frame) -->
+    <rect x="735" y="220" width="180" height="250" rx="2" stroke-opacity=".8"/>
+    <rect x="761" y="250" width="128" height="38" rx="2" stroke-opacity=".75"/>
+    <rect x="761" y="304" width="58" height="126" rx="2" stroke-opacity=".55"/>
+    <rect x="831" y="304" width="58" height="126" rx="2" stroke-opacity=".55"/>
+  </g>
+
+  <!-- Center: Measurement Scale & Ruler Ticks -->
+  <g fill="none" stroke="#1B2B26" stroke-opacity=".45" stroke-width="1.3">
+    <line x1="480" y1="345" x2="720" y2="345" stroke-dasharray="3 5"/>
+    <path d="M510 338V352M540 341V349M570 341V349M600 334V356M630 341V349M660 341V349M690 338V352"/>
+  </g>
+
+  <!-- Accent: The Closed Self-Verification Laboratory Loop (Measure -> Diff -> Fix -> Verify) -->
+  <g fill="none" stroke="#96731E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top inspection arc: Implementation -> Compare against Reference -->
+    <path d="M825 220 C825 136, 375 136, 375 220"/>
+    <!-- Arrowhead arriving at Reference -->
+    <path d="M367 208 L375 220 L383 208"/>
+    <!-- Bottom refinement arc: Reference Diff -> Patch Implementation -->
+    <path d="M375 470 C375 554, 825 554, 825 470"/>
+    <!-- Arrowhead arriving at Implementation -->
+    <path d="M817 482 L825 470 L833 482"/>
+    <!-- Central calibration reticle locked on zero-diff -->
+    <circle cx="600" cy="345" r="32" fill="#E6E6E6"/>
+    <circle cx="600" cy="345" r="13"/>
+    <circle cx="600" cy="345" r="3.5" fill="#96731E" stroke="none"/>
+    <path d="M600 301V319M600 371V389M556 345H574M626 345H644"/>
+  </g>
+
+  <text x="600" y="608" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">INSTRUMENT · DIAGNOSE · ITERATE · VERIFY</text>
+
+  <text x="60" y="712" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">Give your agent a laboratory</text>
+  <text x="1140" y="712" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">Brian Lovin</text>
+</svg>

@@ -1,0 +1,90 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>别只写愿望，给你的 Agent 建一座实验室 · 读本</title><link rel="stylesheet" href="../assets/style.css"></head><body class="article" style="--tint:#ECE7DE">
+<section class="opening"><div class="t"><a class="mono" href="../index.html">← 读本 · 目录</a><div><div class="mono">No. 105 · 提示词与 Skill / 反馈闭环 / MCP</div><h1>别只写愿望，给你的 Agent 建一座实验室</h1><div class="en">Give your agent a laboratory</div></div>
+<dl class="meta mono"><dt>作者</dt><dd>Brian Lovin</dd><dt>身份</dt><dd>软件设计师，现于 Notion 从事 AI 产品设计，Design Details 播客联合主播</dd><dt>日期</dt><dd>2026-01-14</dd><dt>原文</dt><dd><a href="https://brianlovin.com/writing/give-your-agent-a-laboratory">brianlovin.com ↗</a></dd></dl><a class="readorig" href="https://brianlovin.com/writing/give-your-agent-a-laboratory" target="_blank" rel="noopener">阅读原文 →</a></div>
+<figure class="cover"><img src="../covers/give-your-agent-a-laboratory.svg" alt="Give your agent a laboratory 封面"></figure>
+</section>
+<article class="body">
+<p>用 AI 写页面、调样式、修交互一两年后，大多数设计师都会遇到同一个让人泄气的瞬间：你在对话框里写「把这个页面改得更简洁」「把性能提上去」「照着这个 Figma 稿还原一下」，Agent 干了三十秒就自信宣布完成。你打开浏览器一看——间距歪了、字重不对、旧交互被顺手改坏，或者它干脆停下来问你：「麻烦你刷新一下页面，看看现在好点了吗？」</p>
+<p>很多人以为这是因为模型还不够聪明，或者自己形容词写得不够华丽。软件设计师 Brian Lovin（现于 Notion 从事 AI 产品设计，前 GitHub 资深设计师）在 2026 年 1 月的短文《Give your agent a laboratory》里给出了一个更锋利的诊断：<strong>问题不在你说了什么愿景，而在你没给 Agent 一双能自己验收成果的眼睛。</strong>与其反复微调措辞，不如换一种提示词心智模型——动手改任何一行代码之前，先让 Agent 给自己建一座<strong>实验室（laboratory）</strong>。</p>
+
+<h2>1 从「愿望式提示词」转向「反馈闭环」</h2>
+<p>Lovin 开篇就抛出了一个极简但分量很重的判断：到了 2026 年，编程与设计 Agent 的实际产出上限，几乎完全取决于它的<strong>反馈闭环（feedback loop）</strong>质量。</p>
+<blockquote><p>“coding agents are only as good as their feedback loop.”</p><p>—— Brian Lovin，《Give your agent a laboratory》</p></blockquote>
+<p>如果你只丢给 Agent 一个开放式目标（「让它更快」「把设计简化」「找找 Bug」），又没有给它可运行的测量手段，它天然会走向三种偷懒结局：干几步就提前收工、频繁把人工检查推回给你，或者在盲改里修好东墙、拆了西墙。要打破这种僵局，核心是把「下达愿望」改写成「搭建自检环境」：</p>
+<table>
+<tr><th>对比维度</th><th>愿望式提示词（Wish Prompt）</th><th>实验室式提示词（Laboratory Prompt）</th></tr>
+<tr><td>第一句指令</td><td>直接要求改代码、改视觉、提速度</td><td>先禁止动代码，要求搭建基准测量工具（harness）</td></tr>
+<tr><td>验收方式</td><td>依赖人肉打开浏览器、肉眼找茬、再截图反馈</td><td>通过 Chrome DevTools MCP、测试脚本或截图比对自动验收</td></tr>
+<tr><td>修改节奏</td><td>一把梭哈改十个文件，出错说不清是谁引起的</td><td>列出假设清单，每次只改一项、复测一项、有效才提交</td></tr>
+<tr><td>人的角色</td><td>替 Agent 当「人肉浏览器」和「测试员」</td><td>当实验室总设计师：补齐工具缺口，处理架构级分叉决策</td></tr>
+</table>
+<p>Lovin 给了一条非常值得贴在显示器边上的<strong>人工干预警戒线</strong>：只要 Agent 在中途开口让你手动做某件事（比如「请你跑一下页面截图给我」「请你点开控制台看下报错」），立刻停下来，别顺手帮它做完，而是反问一句——<em>我现在缺了哪个 MCP、脚本或权限，才让它必须来麻烦我？</em>把那块工具补齐，后面几十轮迭代就全都省下来了。</p>
+
+<h2>2 四阶段实验协议：先测基线，再动手术</h2>
+<p>在原文的第一个案例里，Lovin 示范了如何把一句「应用太慢了，全面审计一下代码让它变快」，改写成一套严密的四阶段协议。哪怕你不是专职后端工程师，这套结构照样适用于个人网站首屏加载优化、动效掉帧排查或构建产物瘦身：</p>
+<ol>
+<li><strong>插桩建基线（Instrumentation）</strong>：动任何业务代码之前，先造一把尺子。脚本类任务写计时工具；浏览器端页面则直接调用 Chrome DevTools MCP 插入 <code>console.time</code> 标记并抓取性能追踪（performance trace），把关键路径的初始耗时记下来当基线（baseline）。</li>
+<li><strong>诊断立假设（Diagnosis）</strong>：盯着基线数据挑出前 3 到 5 个真正拖后腿的瓶颈。对每一个瓶颈，写清楚「为什么慢」的假设以及打算尝试的改动，并用联网搜索排查所依赖框架的已知坑点。</li>
+<li><strong>单变量迭代（Iteration）</strong>：一次只验证一个假设——改完立刻重跑基准测试、对比基线数据。只有实打实变快且不破坏现有测试的改动才保留，并且<strong>每成功一项就单独 commit 一次</strong>，方便后续按需挑选（cherry-pick）或安全回滚。</li>
+<li><strong>可视化交付报告（Report）</strong>：收尾时顺手生成一份带图表的前后对比 HTML 报告，把时间花在了哪、每步省回了多少毫秒清清楚楚摊开给你看。</li>
+</ol>
+<div class="note"><p>对有前端基础、平时自己用 AI 维护作品集或独立站点的设计师来说，这套四阶段协议最大的红利在于「去神秘化」。过去一提性能优化或疑难 Bug，非专职开发往往会被迫手动钻进 DevTools 火焰图里大海捞针；而只要把 Chrome DevTools MCP 接给 Agent，它自己就能打点、抓 trace、做控制变量实验，你只需要在最后审阅那份带对比图表的 HTML 报告，并决定哪些涉及大架构的改动值得继续投入。</p></div>
+
+<h2>3 Figma 到代码的「视觉零误差」精修循环</h2>
+<p>如果说第一个案例偏向工程调试，原文的第二个案例则正中 UI 设计师的日常痛点：<strong>如何让 Agent 真正高保真地还原 Figma 设计稿，而不是交出一份「远看像、近看全是毛刺」的半成品？</strong></p>
+<p>大多数人写给 Agent 的提示词只有一句：「用 Figma MCP 实现这个设计稿：<code>{figma url}</code>。」Lovin 的改写方法里，藏着一句极其反直觉却无比诚实的心理预设——<strong>明确告诉 Agent：第一稿一定会是错的，这完全正常（Build a first pass. It will be wrong. That's expected）。</strong></p>
+<p>一旦卸下「一次生成完美」的幻想，真正的重头戏才开始：把 Figma MCP（读源稿）和 Chrome DevTools MCP（看渲染结果与真实计算样式）接成一条闭环，逼着 Agent 自己当自己的视觉走查员，一轮轮把差距磨到零。</p>
+<blockquote><p>“Be obsessive about the details—the gap between ‘close enough’ and ‘correct’ is where polish lives.”</p><p>—— Brian Lovin，《Give your agent a laboratory》</p></blockquote>
+<p>结合 Lovin 给出的 8 项比对维度，编者整理了下面这张<strong>「视觉走查实验室」核对表</strong>，列出 AI 做第一稿时最爱敷衍的盲区，以及闭环里该如何盯死它：</p>
+<table>
+<tr><th>核对维度</th><th>Agent 第一稿常见偷懒表现</th><th>实验室自检要求（写进提示词）</th></tr>
+<tr><td>间距（Spacing）</td><td>随意套用 Tailwind 常见值，忽略设计稿的真实节奏</td><td>逐区块读取 DOM 计算样式与 Figma Auto Layout 数值比对</td></tr>
+<tr><td>色彩（Color）</td><td>拿近似灰或默认主题色糊弄，暗色/弱文字对比度走样</td><td>核对精确色值、透明度及边框/文字层级对比</td></tr>
+<tr><td>排版（Typography）</td><td>漏掉字距（letter-spacing）、行高或特定字重</td><td>同时比对 font-family、font-size、font-weight、line-height</td></tr>
+<tr><td>圆角（Radius）</td><td>嵌套容器统一写死 <code>rounded-lg</code>，内外圆角不共心</td><td>检查卡片、按钮、输入框与嵌套元素的具体圆角半径</td></tr>
+<tr><td>阴影（Shadows）</td><td>默认套厚重的通用投影，破坏轻盈质感</td><td>逐项核对多层阴影的偏移、模糊半径与低不透明度</td></tr>
+<tr><td>描边（Borders）</td><td>漏掉 1px 细线或用错分割线颜色深度</td><td>放大截屏检查边框粗细、方向与悬停态变化</td></tr>
+<tr><td>对齐（Alignment）</td><td>图标与文字基线偏 1–2px，多列元素视觉重心漂移</td><td>用网格参照线与截屏叠加核对文字基线与图标居中</td></tr>
+<tr><td>响应式（Responsive）</td><td>只顾桌面端宽屏，窄屏下折行错位或溢出裁切</td><td>在多个视口宽度下分别截屏自检，确认无横向溢出</td></tr>
+</table>
+<p>下面这份可直接复制的<strong>「Figma → 代码视觉实验室」提示词模板</strong>，由编者依据原文结构本地化扩写，适合在 Claude Code、Cursor 等支持 Figma MCP + Chrome DevTools MCP 的环境里直接使用：</p>
+<pre><code>任务：高保真实现这份 Figma 设计稿：{figma_url}
+
+【阶段 1：先读透，再出第一稿】
+1. 通过 Figma MCP 拉取设计稿，先完整分析版面层级、组件结构、间距系统与视觉 token，不要急着写代码。
+2. 写出第一版实现。默认第一稿一定存在视觉偏差，这是正常起点，不要就此宣布完成。
+
+【阶段 2：视觉精修闭环（持续循环直到零明显差异）】
+1. 用 Chrome DevTools MCP 打开本地预览，截取当前实现画面，并直接检查关键元素的真实 CSS 计算属性。
+2. 将截屏与计算属性逐项对照 Figma 源稿。
+3. 列出你发现的每一处差异，必须覆盖这 8 项：
+   - 间距（spacing） / 色彩（color） / 排版（typography） / 圆角（radius）
+   - 阴影（shadows） / 描边（borders） / 对齐（alignment） / 响应式行为（responsive）
+4. 逐条修复，每修完一处就回到浏览器重新截屏验证，确认没有误伤相邻模块。
+
+【护栏】
+- 持续循环直到找不出任何视觉差异。「差不多」与「真正准确」之间的缝隙，正是质感所在。
+- 如果设计稿中存在歧义、缺失状态，或按规范无法直接实现，立刻停下来向我提问，不要擅自猜测。</code></pre>
+
+<h2>4 别过早封装 Skill：先练手感，再让对话长出 Skill</h2>
+<p>文章最后五条简短的随笔笔记，恰恰是资深玩家最容易共鸣的「防踩坑指南」。很多团队一听说 Skill 或 Slash Command 好用，第一天就急着把还没跑通的设想写进一大堆规则文件里，结果反而把工作流锁死了。Lovin 给出了更务实的演进顺序：</p>
+<ul>
+<li><strong>按任务分量配脚手架（Scaffold proportionally）</strong>：不是每次改个按钮颜色都要写四百字实验室提示词。脚手架的厚度取决于任务对严谨度的要求——小修小补直说即可，核心页面和棘手性能问题才搭完整实验室。如果嫌打字长，配合语音听写工具（如 Monologue）口述约束会快得多。</li>
+<li><strong>先攒轮次，再固化 Skill（Reps before formalization）</strong>：了解你的 Agent 如何调用 Skills、Commands 和 Subagents 很重要，但<strong>千万别过早形式化</strong>。你得先靠足够多的真实对话（reps）摸出当前模型的脾气与边界（model feel），知道它通常在哪一步偷懒、哪句约束最管用。</li>
+<li><strong>用「对话收尾指令」一键沉淀 Skill</strong>：当你通过几轮真实打磨，终于把某套工作流跑顺了，别手动从零整理文档——直接在对话结尾让 Agent 复盘整场协作，把它自己封装成 Skill。编者将 Lovin 原文里的收尾提示词整理为可直接粘贴的中文版：</li>
+</ul>
+<pre><code>把我们这次对话里学到的全部经验整理出来——包括我一路调整提示词的方式、你最终跑通问题的排查与验证步骤——在 ./.claude/skills 目录下创建一个新的 Skill。给它起一个清晰的名称和触发描述，确保以后遇到同类任务时，你可以直接完整复用这套工作流。</code></pre>
+<p>下次打开编辑器准备派活给 Agent 之前，花 30 秒过一遍这份 <strong>5 项实验室自检清单</strong>：</p>
+<ul>
+<li><strong>自检工具到位了吗？</strong>Agent 能不能自己看到浏览器画面、跑通测试或抓取性能数据，而不是等我手动帮它看？</li>
+<li><strong>基线先立住了吗？</strong>在允许它改代码之前，有没有先记录「改之前是什么状态」？</li>
+<li><strong>单步可回退吗？</strong>是不是要求它一次只验证一个假设，并通过小步 commit 隔离风险？</li>
+<li><strong>歧义护栏写上了吗？</strong>有没有明确要求它「遇到设计稿模糊或架构级改动时停下来问我，而不是自己脑补」？</li>
+<li><strong>值得沉淀成 Skill 吗？</strong>如果这套来回折腾的闭环已经跑通了两次以上，收尾时别忘了让它顺手写进 Skill 目录。</li>
+</ul>
+<div class="note"><p>回头看过去一年「提示词工程」的演变，重心正在悄悄转移：早期的技巧大多在研究怎么用更精准的形容词去「哄」模型吐出好结果；而到了 Agent 时代，真正拉开差距的，是你有没有能力为模型设计一个<strong>带尺子、带镜子、带护栏的微型实验室</strong>。对资深 UX 设计师来说，这其实是一个天然主场——你最擅长的本来就是定义验收标准、拆解视觉细节、发现「差不多」和「真正对味」之间那 2 像素的差距。把这种挑剔翻译成自检循环，再在跑顺之后固化成自己的 Skill 库，AI 才真正从「需要时刻盯梢的实习生」，变成能替你打磨细节的可靠搭档。</p></div>
+
+<p><a class="readorig" href="https://brianlovin.com/writing/give-your-agent-a-laboratory" target="_blank" rel="noopener">阅读原文 →</a></p>
+</article>
+</body>
+</html>

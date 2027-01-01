@@ -2287,5 +2287,26 @@
     "cover": "covers/give-your-agent-a-laboratory.svg",
     "accent": "#96731E",
     "tint": "#ECE7DE"
+  },
+  {
+    "slug": "ai-for-creative-work",
+    "title_zh": "别急着要一张图，先让 AI 给你一台生成器",
+    "title_en": "AI for Creative Work",
+    "author": "Emil Kowalski",
+    "author_role": "设计工程师（Design Engineer），现运营面向设计师与工程师的「AI for UI」；曾在 Linear 和 Vercel 参与产品与营销界面的视觉设计，也是 Sonner、Vaul 等开源组件的作者",
+    "source": "https://emilkowal.ski/ui/ai-for-creative-work",
+    "date": "2026",
+    "date_note": "原文页面未标注具体日期",
+    "added": "2027-01-01",
+    "tags": [
+      "生成式探索",
+      "视觉语言",
+      "Skill"
+    ],
+    "dek": "说不清想要哪张图时，别逼 AI 一次画完：先让它做一台带旋钮的生成器，再从变体里挑。",
+    "category": "AI 设计工作流",
+    "cover": "covers/ai-for-creative-work.svg",
+    "accent": "#3D4F9F",
+    "tint": "#E4E8F2"
   }
 ]

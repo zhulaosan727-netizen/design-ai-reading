@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" data-accent="#C0562A">
+  <rect width="1200" height="750" fill="#E6E6E6"/>
+  <g stroke="#1B2B26" stroke-opacity=".12" stroke-width="1">
+    <path d="M60 0V750M1140 0V750M0 90H1200M0 660H1200"/>
+  </g>
+  <text x="60" y="62" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26">读本 · NO.107 · AI 设计工作流</text>
+  <text x="1140" y="62" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="3" fill="#1B2B26" fill-opacity=".6">THE HANDOFF IS THE WORK</text>
+
+  <!-- four stages, each complete in itself -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.6" stroke-opacity=".75">
+    <rect x="118" y="230" width="170" height="230"/>
+    <rect x="368" y="230" width="170" height="230"/>
+    <rect x="618" y="230" width="170" height="230"/>
+    <rect x="868" y="230" width="170" height="230"/>
+    <path d="M142 278H264M142 306H248M142 334H256"/>
+    <path d="M392 278H514M392 306H490M392 334H506"/>
+    <circle cx="453" cy="400" r="28"/>
+    <path d="M453 372V400L474 412"/>
+    <path d="M642 278H764M642 306H740M642 334H752"/>
+    <rect x="656" y="368" width="94" height="58"/>
+    <path d="M892 278H1014M892 306H996M892 334H1006"/>
+    <path d="M910 400L932 422L1004 360"/>
+  </g>
+
+  <!-- broken handoffs -->
+  <g fill="none" stroke="#1B2B26" stroke-width="1.5" stroke-opacity=".55" stroke-dasharray="5 7">
+    <path d="M288 345H368"/>
+    <path d="M538 345H618"/>
+    <path d="M788 345H868"/>
+  </g>
+  <g fill="#E6E6E6" stroke="#1B2B26" stroke-width="1.4" stroke-opacity=".7">
+    <circle cx="328" cy="345" r="7"/>
+    <circle cx="578" cy="345" r="7"/>
+    <circle cx="828" cy="345" r="7"/>
+  </g>
+
+  <!-- one small contract carried across the gaps -->
+  <g fill="none" stroke="#C0562A" stroke-width="1.8">
+    <path d="M250 500C360 548 470 548 560 512C670 468 790 470 910 512"/>
+    <rect x="536" y="486" width="52" height="66"/>
+    <path d="M548 506H576M548 520H572M548 534H568"/>
+  </g>
+  <circle cx="562" cy="512" r="4" fill="#C0562A"/>
+
+  <text x="203" y="492" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".6">RESEARCH</text>
+  <text x="453" y="492" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".6">EXPLORE</text>
+  <text x="703" y="492" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".6">SPEC</text>
+  <text x="953" y="492" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="1.5" fill="#1B2B26" fill-opacity=".6">BUILD</text>
+  <text x="600" y="612" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="2" fill="#1B2B26" fill-opacity=".6">ONE SMALL ARTIFACT BETWEEN STAGES</text>
+
+  <text x="60" y="712" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="30" fill="#1B2B26">Connecting the tools is becoming the work</text>
+  <text x="1140" y="712" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" fill="#1B2B26" fill-opacity=".6">Karl Koch</text>
+</svg>

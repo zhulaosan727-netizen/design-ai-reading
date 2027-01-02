@@ -2308,5 +2308,25 @@
     "cover": "covers/ai-for-creative-work.svg",
     "accent": "#3D4F9F",
     "tint": "#E4E8F2"
+  },
+  {
+    "slug": "connecting-the-tools-is-becoming-the-work",
+    "title_zh": "工具都很快之后，真正要设计的是它们之间的交接",
+    "title_en": "Connecting the tools is becoming the work",
+    "author": "Karl Koch",
+    "author_role": "DuckDuckGo 设计工程师（Design Engineer），正在该司建立设计工程实践；同时做面向设计工程的技能与课程",
+    "source": "https://karlkoch.me/writing/connecting-the-tools-is-becoming-the-work",
+    "date": "2026-11-22",
+    "added": "2027-01-02",
+    "tags": [
+      "交接",
+      "设计规格",
+      "设计工作流"
+    ],
+    "dek": "每一段都很快，质量却卡在人把决定从这一段搬到下一段。",
+    "category": "AI 设计工作流",
+    "cover": "covers/connecting-the-tools-is-becoming-the-work.svg",
+    "accent": "#C0562A",
+    "tint": "#F1E5E1"
   }
 ]
